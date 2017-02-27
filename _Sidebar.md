@@ -4,7 +4,7 @@
 
  - [QuickStart guide](/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
  - [FAQ](/ShikOfTheRa/scarab-osd/wiki/FAQ)
- - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA)
+ - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
 
 
 # Contributing
