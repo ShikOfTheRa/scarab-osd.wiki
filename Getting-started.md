@@ -6,10 +6,10 @@ Installing MWOSD onto your hardware
 * Download Arduino IDE
 * Open Arduino IDE and configure Arduino Baord/Processor/Com port
 * Open arduino IDE and browse to / load MWOSD.INO from MW_OSD folder
-* Select config.h tab from within Arduino and select by adding removing "//" at minimum:
-* OSD Hardware
-* Controller Software
-* Aircraft Type
+* Select config.h tab from within Arduino
+* define OSD Hardware by removing "//" from beginning of line for your HARDWARE 
+* define Flight Controller by removing "//" from beginning of line for your CONTROLLER 
+* define Aircraft Type  by removing "//" from beginning of line for your AIRCRAFT TYPE 
 * Click Sketch and Upload from Arduino menu
 
 Configuring MWOSD
