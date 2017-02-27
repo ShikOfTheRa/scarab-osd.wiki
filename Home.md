@@ -26,12 +26,12 @@ You can help continuing with improvements by donating just a couple of dollars t
 #Support or Contact
 Support for MWOSD comes from the growing community of users and supporters. Their feedback and assistance is recognised and essential to the success of MWOSD.
 Before calling on their support, please help yourself and check the documentation first:
-* * * * * Wiki
-* * * * * Install Guide
-* * * * * User Guide
-* * * * * Calibration
-* * * * * FAQ
-* * * * * Full documentation list
+* Wiki
+* Install Guide
+* User Guide
+* Calibration
+* FAQ
+* Full documentation list
 
 If you are still unable to resolve your issue, please raise your issue at the FPV lab community support and we’ll help you sort it out.
 
