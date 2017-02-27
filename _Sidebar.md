@@ -1,4 +1,4 @@
-# [Home](ShikOfTheRa/scarab-osd/wiki)
+# [Home](home)
 
 # Getting Started
 
