@@ -4,9 +4,8 @@ To connect hardware, it can be carried out like this:
 
 https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/MWOSD%20NAZA%20connection.png
 
-See other guides for installing Arduino and uploading MWOSD:
 
-https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/FirmwareFlashing.md
+See other guides for installing Arduino and uploading MWOSD:
 
 # Step 1: prepare your config.h file
 
