@@ -2,10 +2,12 @@
 
 [Naza connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/MWOSD%20NAZA%20connection.png)
 
+
 ##Installing and configuring 
 See wiki guides general installation instructions
 
-## NAZA specifi configuration - config.h file
+
+## NAZA specific configuration - config.h file
 
 ### Select the GPS chip type by removing the comments:
 * //#define NAZA
