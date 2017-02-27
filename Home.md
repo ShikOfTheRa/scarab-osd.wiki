@@ -14,9 +14,8 @@ It also provides support for traditional GPS based OSD functionality
 The latest consumer release of MWOSD is available from the [downloads page](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md) or ZIP download link icon on www.mwosd.com
  and is free and available under GPL terms.
 
-#MWOSD configurator
-A cross platform configurator for use within google chrome is available here:
-[MWOSD chrome GUI configurator](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf?hl=en).
+#MWOSD GUI configurator
+The old gui has been replaced by a new faster and much more reliable cross platform configurator for use within google chrome and is available at the [MWOSD GUI configurator google chrome store](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf?hl=en).
 This is not open source and is made available to MWOSD users at a nominal cost to cover development time and free up MWOSD developers to work on the main code. A proportion  of income is donated to MWOSD developers.
 
 #Support continued development of MWOSD
