@@ -11,8 +11,8 @@ It also provides support for traditional GPS based OSD functionality
 
 
 #MWOSD firmware for OSD
-The latest consumer release of MWOSD is available from the ZIP download link icon on www.mwosd.com
- and is free and available under GPL terms. Donations for development time are gratefully accepted to assist with costs to kepe the project live.
+The latest consumer release of MWOSD is available from the [downloads page](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md) or ZIP download link icon on www.mwosd.com
+ and is free and available under GPL terms.
 
 #MWOSD configurator
 A cross platform configurator for use within google chrome is available here:
