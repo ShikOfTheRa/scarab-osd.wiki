@@ -19,10 +19,10 @@ Configuring MWOSD
 * Connect and amend settings as you require.
 * First time use of OSD will require fonts to be uploaded
 
- 
-MOWOSDfirmware is available [here](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md)
-MWOSD GUI configurator is available [here](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf?hl=en)
-Arduino IDE is available available [here](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
+Software links 
+* MOWOSD firmware is available [here](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md)
+* MWOSD GUI configurator is available [here](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf?hl=en)
+* Arduino IDE is available available [here](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
 
 Arduino IDE should be configured from tools menu as follows:
 * Board = Arduino Pro or Pro Mini
