@@ -1,4 +1,3 @@
-#QUICK overview guide
 
 Installing MWOSD onto your hardware 
 * Connect OSD via USB and install any drivers necessary 
