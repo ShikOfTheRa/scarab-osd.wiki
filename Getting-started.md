@@ -1,22 +1,22 @@
 #Getting started - quick overview guide
 
 Installing MWOSD onto your hardware 
-Connect OSD via USB and install any drivers necessary 
-Download MWOSD software
-Download Arduino IDE
-Open Arduino IDE and configure Arduino Baord/Processor/Com port
-Open arduino IDE and browse to / load MWOSD.INO from MW_OSD folder
-Select config.h tab from within Arduino and select by adding removing "//" at minimum:
-OSD Hardware
-Controller Software
-Aircraft Type
-Click Sketch and Upload from Arduino menu
+* Connect OSD via USB and install any drivers necessary 
+* Download MWOSD software
+* Download Arduino IDE
+* Open Arduino IDE and configure Arduino Baord/Processor/Com port
+* Open arduino IDE and browse to / load MWOSD.INO from MW_OSD folder
+* Select config.h tab from within Arduino and select by adding removing "//" at minimum:
+* OSD Hardware
+* Controller Software
+* Aircraft Type
+* Click Sketch and Upload from Arduino menu
 
 Configuring MWOSD
-Download MWOSD configurator
-Select correct com port and baud rate
-Default baud is 115200. For APM/PIXHAWK it is 57600
-Connect and amend settings as you require.
+* Download MWOSD configurator
+* Select correct com port and baud rate
+* Default baud is 115200. For APM/PIXHAWK it is 57600
+* Connect and amend settings as you require.
 
  
 #Getting started - quick overview guide
