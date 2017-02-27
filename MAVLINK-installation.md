@@ -1,29 +1,26 @@
-# How to setup for PIXHAWK / APM / MAVLINK OSD
+##Hardware connectivity
+
+[APM/PIXHAWK/MAVLINK connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/MWOSD%20NAZA%20connection.png)
 
 
-See other guides for installing Arduino and uploading MWOSD:
+##Installing and configuring 
+See wiki guides general installation instructions
 
-https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/FirmwareFlashing.md
 
-# Step 1: prepare your config.h file
+## APM/PIXHAWK/MAVLINK specific configuration - config.h file
 
-## Select the GPS chip type by removing the comments:
+
+## NAZA specific configuration - config.h file
+
+### Select the GPS chip type by removing the comments:
 * //#define PIXHAWK
 
-## Select the aircraft type:
+### Select the aircraft type:
 * //#define ROTORCRAFT
 * //#define FIXEDWING
 
-# Step 2: Upload 
-https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/FirmwareFlashing.md
 
-# Step 3: Change GUI speed to match OSD - usually 57600
-
-# Step 4: Upload fontfile using GUI
-
-# Step 5: Configure OSD using GUI
-
-# Step 6: Configure the MAVLINK settings
+## Configure the MAVLINK settings
   * Connect to Mission Planner
   * Go to config/tuning
   * Locate parameters in parameter list
