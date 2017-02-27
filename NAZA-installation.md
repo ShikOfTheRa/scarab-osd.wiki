@@ -1,11 +1,11 @@
 ##Hardware connectivity
 
-[ddd](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/MWOSD%20NAZA%20connection.png)
+[Naza connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/MWOSD%20NAZA%20connection.png)
 
+##Installing and configuring 
+See wiki guides general installation instructions
 
-See other guides for installing Arduino and uploading MWOSD:
-
-## Step 1: prepare your config.h file
+## NAZA specifi configuration - config.h file
 
 ### Select the GPS chip type by removing the comments:
 * //#define NAZA
@@ -21,10 +21,3 @@ See other guides for installing Arduino and uploading MWOSD:
 //#define NAZAMODECONTROL           // Enables NAZA mode control display using a PWM signal into OSD RSSI pin.
 
 //#define HIDEARMEDSTATUS           // Enable to hide ARMED / DISARMED status
-
-## Step 2: Upload 
-https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/FirmwareFlashing.md
-
-## Step 3: Upload fontfile using GUI
-
-## Step 4: Configure OSD using GUI
