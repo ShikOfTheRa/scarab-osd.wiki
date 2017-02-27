@@ -3,6 +3,9 @@ MWOSD is a FREE Multipurpose Open Source OSD software solution for use primarily
 It provides direct support for a popular UAV flight controllers
 It also provides support for traditional GPS based OSD functionality
 
+#Getting started
+Please use the links to teh right of this page to get started
+
 #MWOSD firmware for OSD
 The latest consumer release of MWOSD is available from the [downloads page](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md) or ZIP download link icon on www.mwosd.com
  and is free and available under GPL terms.
