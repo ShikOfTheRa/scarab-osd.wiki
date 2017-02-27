@@ -33,8 +33,10 @@ Before calling on their support, please help yourself and check the documentatio
 * FAQ
 * Full documentation list
 
-If you are still unable to resolve your issue, please raise your issue at the FPV lab community support and we’ll help you sort it out.
+If you are still unable to resolve your issue, please raise your issue at the [FPV Lab community support](http://fpvlab.com/forums/showthread.php?34250-MWOSD-for-MULTIWII-NAZE32-BASEFLIGHT-HARIKIRI) and we’ll help you sort it out.
 
 #Beta test programme
-Please join in and help by testing and providing feedback on the latest enhancements
-Latest releases
+Please join in and help by testing and providing feedback on the [latest development](https://github.com/ShikOfTheRa/scarab-osd)
+
+#Full release downloads are available here:
+[MWOSD downloads page](http://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md)
