@@ -1,8 +1,6 @@
-# How to setup for NAZA OSD
+##Hardware connectivity
 
-To connect hardware, it can be carried out like this:
-
-https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/MWOSD%20NAZA%20connection.png
+[ddd](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/MWOSD%20NAZA%20connection.png)
 
 
 See other guides for installing Arduino and uploading MWOSD:
