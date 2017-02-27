@@ -7,16 +7,16 @@ https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/MWOSD%
 
 See other guides for installing Arduino and uploading MWOSD:
 
-# Step 1: prepare your config.h file
+## Step 1: prepare your config.h file
 
-## Select the GPS chip type by removing the comments:
+### Select the GPS chip type by removing the comments:
 * //#define NAZA
 
-## Select the aircraft type:
+### Select the aircraft type:
 * //#define ROTORCRAFT
 * //#define FIXEDWING
 
-## Optional Considerations:
+### Optional Considerations:
 
 /********************       NAZA Settings         ************************/
 
@@ -24,9 +24,9 @@ See other guides for installing Arduino and uploading MWOSD:
 
 //#define HIDEARMEDSTATUS           // Enable to hide ARMED / DISARMED status
 
-# Step 2: Upload 
+## Step 2: Upload 
 https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/FirmwareFlashing.md
 
-# Step 3: Upload fontfile using GUI
+## Step 3: Upload fontfile using GUI
 
-# Step 4: Configure OSD using GUI
+## Step 4: Configure OSD using GUI
