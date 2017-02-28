@@ -1,4 +1,4 @@
-# [Home](home)
+# [MWOSD wiki home](home)
 
 # Getting Started
 
