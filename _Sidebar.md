@@ -6,6 +6,9 @@
  - [Detailed guide](/ShikOfTheRa/scarab-osd/wiki/Detailed-guide)
  - [Calibration](/ShikOfTheRa/scarab-osd/wiki/Calibration)
  - [FAQ](/ShikOfTheRa/scarab-osd/wiki/FAQ)
+
+# Installation
+
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
  - [APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [PIXHAWK installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
