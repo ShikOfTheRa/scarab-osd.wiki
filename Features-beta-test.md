@@ -1,4 +1,4 @@
-Enhancement requests completed and available for testing: Issue status: Currently no known issues
+Enhancement requests completed and available for testing:
 
 ***
 
