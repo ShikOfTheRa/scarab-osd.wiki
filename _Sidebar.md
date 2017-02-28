@@ -12,9 +12,9 @@
 
 # Features
 
- - [Released](/ShikOfTheRa/scarab-osd/wiki/Feature-Current)
- - [In development](/ShikOfTheRa/scarab-osd/wiki/Feature-Test)
- - [Future Roadmap](/ShikOfTheRa/scarab-osd/wiki/Feature-Roadmap)
+ - [Released](/ShikOfTheRa/scarab-osd/wiki/Feature-Released)
+ - [Under beta test](/ShikOfTheRa/scarab-osd/wiki/Feature-Test)
+ - [Request Roadmap](/ShikOfTheRa/scarab-osd/wiki/Feature-Roadmap)
 
 
 # Contributing
