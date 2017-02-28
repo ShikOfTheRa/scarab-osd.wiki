@@ -45,9 +45,6 @@ Vendors who have supported us through provision of hardware:
 <br>
 (Please check the above websites and support them)  
 
-Credits for the many who developed this software for the Multiwii community:<br>
-Please report any missing names and apologies if not already included...<br>
-
 ***
 
 Current code contributors:<br>  
@@ -83,4 +80,4 @@ Pawelsky (DJI decoders)<br>
 KipK (LTM)<br>
 
 
-Please report any missing names and apologies if not already included...
+Please add any missing names...<br>
