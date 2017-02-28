@@ -1,4 +1,7 @@
-## Enhancement requests for future releases: ##
+Enhancement requests for future releases:
+
+***
+
 
 Wind direction indicator
 
