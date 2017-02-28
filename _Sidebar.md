@@ -11,6 +11,7 @@
 
 # Installation
 
+ - [NAZE32 full system installation](/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20NAZE32%20connection.PNG)
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
  - [APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [PIXHAWK installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
