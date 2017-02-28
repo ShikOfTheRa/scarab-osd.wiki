@@ -10,6 +10,12 @@
  - [PIXHAWK installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
 
 
+# Features
+
+ - [Features](/ShikOfTheRa/scarab-osd/wiki/Features-current)
+ - [Roadmap](/ShikOfTheRa/scarab-osd/wiki/Features-Roadmap)
+
+
 # Contributing
 
  - [Developer guide](/ShikOfTheRa/scarab-osd/wiki/Developer-guide)
