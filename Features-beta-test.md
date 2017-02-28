@@ -1,8 +1,13 @@
-Issue status: Currently no known issues
+Enhancement requests completed and available for testing: Issue status: Currently no known issues
 
-NOTE: This contains important bugfixes that may impact previous test releases since 1.6 
-NOTE: Users of test releases are strongly encouraged to update.
-NOTE: This is release for testers / early adopters of changes. It has not undergone extensive testing
+***
+
+NOTE: This contains important bugfixes that may impact previous test releases since 1.6  
+ 
+NOTE: Users of test releases are strongly encouraged to update.  
+
+NOTE: This is release for testers / early adopters of changes. It has not undergone extensive testing  
+
 
 Summary of changes in test releases since last main release:
 
