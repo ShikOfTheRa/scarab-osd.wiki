@@ -1,9 +1,3 @@
-
-## Bugfixes / Enhancements intended for 1.8: ##
-
-
----
-
 ## Enhancement requests for future releases: ##
 
 Wind direction indicator
