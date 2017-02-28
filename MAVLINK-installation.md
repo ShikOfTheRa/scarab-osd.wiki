@@ -2,11 +2,11 @@
 
 [APM/PIXHAWK/MAVLINK connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20MINIM%20for%20APM%20PIXHAWK%20pinout.jpg)
 
-
+***
 ##Installing and configuring 
 See wiki guides for general installation instructions
 
-
+***
 ## APM/PIXHAWK/MAVLINK specific configuration - config.h file
 ### Select the GPS chip type by removing the comments:
 * //#define PIXHAWK
