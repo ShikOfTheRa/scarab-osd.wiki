@@ -3,6 +3,7 @@
 # Getting Started
 
  - [QuickStart guide](/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
+ - [Detailed guide](/ShikOfTheRa/scarab-osd/wiki/Detailed-guide)
  - [FAQ](/ShikOfTheRa/scarab-osd/wiki/FAQ)
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
  - [APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
