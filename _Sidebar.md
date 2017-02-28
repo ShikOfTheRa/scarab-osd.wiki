@@ -4,7 +4,7 @@
 
  - [QuickStart installation guide](/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
  - [Detailed installation guide](/ShikOfTheRa/scarab-osd/wiki/Detailed-guide)
- - [Using MWOSD guide](/ShikOfTheRa/scarab-osd/wiki/User-guide)
+ - [User guide 1.6](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.6)
  - [Calibration](/ShikOfTheRa/scarab-osd/wiki/Calibration)
  - [Camera compatibility](/ShikOfTheRa/scarab-osd/wiki/compatibility)
  - [FAQ](/ShikOfTheRa/scarab-osd/wiki/FAQ)
