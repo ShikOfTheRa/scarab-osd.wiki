@@ -9,7 +9,7 @@ See wiki guides general installation instructions
 
 ## NAZA specific configuration - config.h file
 
-### Select the GPS chip type by removing the comments:
+### Select NAZA controller tye:
 * //#define NAZA
 
 ### Select the aircraft type:
