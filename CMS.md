@@ -1,6 +1,9 @@
 # CMS and Canvas Mode Guide
 
-Starting with Betaflight v3.1.0, flight controller (FC) will have a Configuration Menu System that operates across number of different display devices, such as FC-integrated OSD, external OSD that understands new MSP_DISPLAYPORT message, OLED display and radio telemetry screen. MWOSD supports the CMS with CANVAS extension.
+Starting with Betaflight v3.1.0, flight controller (FC) will have a Configuration Menu System that will enable access to many of the configurable items theat are not available directly through MWOSD 
+These operate across number of different display devices, such as FC-integrated OSD, external OSD that understands new MSP_DISPLAYPORT message, OLED display and radio telemetry screen. MWOSD supports the CMS with CANVAS extension.  
+
+
 
 ## FC configuration
 
@@ -9,15 +12,20 @@ FC firmware must be built with `CMS` and `USE_MSP_DISPLAYPORT` or equivalent opt
 BetaFlight v3.1.0 for targets F3, F4 and F7 (except for those with FC-integrated-SPI-connected OSD) all have these turned on, and ready for CMS running on top of MWOSD.
 
 
+
 ## MWOSD configuration
 
 In `Config.h`, `CANVAS_SUPPORT` option must be enabled.
 
 `BETAFLIGHT` option, will do this automatically (for v3.1.0 as of 2016-10-26).
 
+
+
 ## Caveats
 
 ### Dual Menu Chaos
+
+This should no longer be an issue or concern to users due to closer integration however is reference and awareness
 
 When the FC-side CMS is enabled, you are going to have two menu systems; one in the FC and one in MWOSD. It would certainly an awful experience if you activate both menus simultaneously.
 
