@@ -12,8 +12,8 @@
 
 # Features
 
- - [Features](/ShikOfTheRa/scarab-osd/wiki/Features-current)
- - [Roadmap](/ShikOfTheRa/scarab-osd/wiki/Features-Roadmap)
+ - [Features](/ShikOfTheRa/scarab-osd/wiki/Feature-Current)
+ - [Roadmap](/ShikOfTheRa/scarab-osd/wiki/Feature-Roadmap)
 
 
 # Contributing
