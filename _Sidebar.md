@@ -20,4 +20,4 @@
 # Contributing
 
  - [Developer guide](/ShikOfTheRa/scarab-osd/wiki/Developer-guide)
- - [Feature Roadmap](/ShikOfTheRa/scarab-osd/wiki/Feature-Roadmap)
+ - [Credits](/ShikOfTheRa/scarab-osd/wiki/Credits)
