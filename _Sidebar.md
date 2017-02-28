@@ -1,4 +1,4 @@
-# [wiki home](MWOSD-wiki)
+# [wiki home](/ShikOfTheRa/scarab-osd/wiki/MWOSD-wiki)
 
 # Getting Started
 
