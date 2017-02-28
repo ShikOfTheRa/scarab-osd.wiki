@@ -28,3 +28,4 @@
 
  - [Developer guide](/ShikOfTheRa/scarab-osd/wiki/Developer-guide)
  - [Credits](/ShikOfTheRa/scarab-osd/wiki/Credits)
+ - [Donations](/ShikOfTheRa/scarab-osd/wiki/Donating)
