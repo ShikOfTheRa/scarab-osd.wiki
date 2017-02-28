@@ -1,6 +1,6 @@
 ##Hardware connectivity
 
-[Naza connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/MWOSD%20NAZA%20connection.png)
+[Naza connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20NAZA%20connection.png)
 
 ***
 
