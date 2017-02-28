@@ -17,7 +17,7 @@ Configuring MWOSD
 * Select correct com port and baud rate
 * Default baud is 115200. For APM/PIXHAWK it is 57600
 * Connect and amend settings as you require.
-* First time use of OSD will require fonts to be uploaded
+* OSD will require fonts to be uploaded from GUI 
 
 Software links 
 * MOWOSD firmware is available [here](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md)
