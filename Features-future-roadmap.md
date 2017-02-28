@@ -2,7 +2,6 @@ Enhancement requests for future releases:
 
 ***
 
-
 Wind direction indicator
 
 FRSY implemenation for receiver side OSD
