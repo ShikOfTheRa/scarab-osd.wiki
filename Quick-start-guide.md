@@ -1,10 +1,11 @@
 
 Installing MWOSD onto your hardware 
+* Download [MW OSD software](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md) of your choice.
+* Download [Arduino](http://arduino.cc/en/Main/Software)
+* Download the [Chrome configurator GUI](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf)
 * Connect OSD via USB and install any drivers necessary 
-* Download MWOSD software
-* Download Arduino IDE
 * Open Arduino IDE and configure Arduino Board/Processor/Com port
-* Open arduino IDE and browse to / load MWOSD.INO from MW_OSD folder
+* From within Arduino IDE, and browse to / load MWOSD.INO from MW_OSD folder
 * Select config.h tab from within Arduino
 * define OSD Hardware by removing "//" from beginning of line for your HARDWARE 
 * define Flight Controller by removing "//" from beginning of line for your CONTROLLER 
