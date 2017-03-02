@@ -6,8 +6,8 @@
 <Li>GUI - configuration options<br>
 <Li>GUI - FC emulator<br>
 <Li>GUI - layout editor<br>
-<Li>OSD - additional configuration settings<br>
 <Li>OSD - accessing the built in OSD menu<br>
+<Li>OSD - additional configuration settings<br>
 <Li>LINKS - helpful FPV community reference info<br>
 
 <hr />
@@ -15,29 +15,21 @@
 
 <h3>Controls and communication</h3>
 
-<b>Comm settings</b>
-<li>Toggle between com ports and baud rates. Selected values Are indicated above.</li>
+<b>Comm port - </b>
+<li>Select the communications port for the OSD</li>
 
 <b>Baud Rate</b>
-<li>Hidden option. Click "Comm settings" to access and change </li>
+<li>Default baudrate is 115200 except for Mavlink based systems (APM/PIXHAWK) which are 57600</li>
 
-<h3>DISK</h3>
-
-<b>Load</b>
-<li>Loads previously saved configuration file from disk </li>
-
-<b>Save</b>
-<li>Saves current configuration to disk </li>
-
-<h3>Font Tools</h3>
+<h3>FONT Tools</h3>
 
 <b>Edit Font</b>
 <li>Editor for currently loaded font file </li>
 
-<b>Upload</b>
+<b>Write Font</b>
 <li>Uploads fontfile from the GUI into the OSD </li>
 
-<b>Browse</b>
+<b>Load Font</b>
 <li>Browse for an alternative font file to load into the GUI </li>
 
 <h3>OSD Controls</h3>
@@ -48,7 +40,7 @@
 <b>Write</b>
 <li>Updates the OSD with values set in the GUI </li>
 
-<b>Reset</b>
+<b>Default</b>
 <li>Resets the board to OSD default settings </li>
 
 <b>Restart</b>
