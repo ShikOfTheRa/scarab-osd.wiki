@@ -140,7 +140,6 @@ throttle with a Multicopter<br>
 <li>Using FC OSD switch - choose to enable screen switching by FC OSD switch function<br>
 <li>Using RC channel - choose to enable screen switching by a RC channel<br>
 <li>OSD ch - in RC channel mode specifies channel used to switch screen<br>
-<br>
 
 <hr />
 <h2>GUI - additional configuration settings</h2>
@@ -184,15 +183,13 @@ SAVE Layout<br>
 Enable SWITCHES<br>
 <li>Click this to set all display switches on - useful when OSD disconnected and to assist in planning layouts<br>
 <li>NOTE - when complete, select EXIT to avoid saving switch settings<br>
-<br>
-
 
 
 <hr />
 <h2>GUI - FC emulator</h2>
 <li>Use this to simulate a MSP class flight controller connected to your OSD (Betaflight, Cleanflight, iNav etc.)<br>
 <li>Primarily used for OSD developemnt<br>
-<br>
+
 
 <hr />
 <h2>OSD - accessing the built in OSD menu</h2>
