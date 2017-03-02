@@ -142,30 +142,6 @@ throttle with a Multicopter<br>
 <li>OSD ch - in RC channel mode specifies channel used to switch screen<br>
 <br>
 <hr />
-<h2>GUI - FC emulator</h2>
-
-<li>Use this to simulate Multiwii controller connected to your OSD<br>
-<li>View real time the impact of changes on your OSD<br>
-<li>View a simulated OSD screen on the computer - no cam / rx / screen needed<br>
-<br>
-<b>Simulator control</b>
-<li>Enables the OSD simulator<br>
-<br>
-<b>Simulate the following</b>
-<li>Multiwii sensors - mag / baro / gps<br>
-<li>Multiwii flight modes - acro / horizon / angle / RTH / HOLD<br>
-<li>Multiwii status - arm /camstab / home / OSD SW<br>
-<li>Clear flight screen using OSD SW<br>
-<li>Vario<br>
-<li>Main battery voltages (simulated from multiwii FC)<br>
-<li>RSSI (simulated from multiwii FC)<br>
-<li>GPS data - distance / altitude / speed / satellites / heading home<br>
-<li>Heading<br>
-<li>RC command input<br>
-<li>Pitch and Roll<br>
-<li>Individual lipo cell status (requires FRSKY sensor / MWC patch)<br>
-
-
 
 <hr />
 <h2>GUI - additional configuration settings</h2>
@@ -213,6 +189,11 @@ CANCEL<br>
 <li>Click this to reload last saved HUD layouts<br>
 <li>Cancel any current edits.<br>
 
+
+<h2>GUI - FC emulator</h2>
+<li>Use this to simulate a MSP class flight controller connected to your OSD (Betaflight, Cleanflight, iNav etc.)<br>
+<li>Primarily used for OSD developemnt<br>
+<br>
 
 <hr />
 <h2>OSD - accessing the built in OSD menu</h2>
