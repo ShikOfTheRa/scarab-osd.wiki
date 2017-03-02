@@ -141,55 +141,54 @@ throttle with a Multicopter<br>
 <li>Using RC channel - choose to enable screen switching by a RC channel<br>
 <li>OSD ch - in RC channel mode specifies channel used to switch screen<br>
 <br>
-<hr />
 
 <hr />
 <h2>GUI - additional configuration settings</h2>
 <b>Understanding the concept of how it works</b>
 <li>Any 3 can be uploaded to OSD<br>
-<li>Use the layout editor to create a layout that is available to the OSD to use.<br>
-<li>Fields can be enabled or disabled.<br>
-<li>Fields can be moved around.<br>
-<li>Note that if a feature is disabled by the switches on the GUI or OSD menu, this overrides all screen layouts on the OSD.<br>
-<li>Up to 256 individual HUD layouts can be created within the GUI<br>
+<li>Use the layout editor to create a layout that is available to the OSD to use<br>
+<li>Fields can be enabled or disabled<br>
+<li>Fields can be moved around<br>
 <li>The layout defines the fields available to view<br>
-<li>GUI switches or OSD menu can be used to optionally turn on/off fields available. Turning off disables field on OSD irrespective of the layout settings.<br>
+<li>GUI tab switches or OSD menu can be used to optionally turn on/off fields available. Turning off disables field on OSD layouts irrespective of the layout settings<br>
 <br>
-<b>Buttons and what they do</b>
 
-+/- HUD:0<br>
-<li>Shows the current HUD selected for edit<br>
-<li>Click buttons to select the HUD you wish to edit<br>
-<br>
-+/- "field" e.g. "Sat Indicator"<br>
-<li>Shows the current HUD field selected to edit<br>
-<li>Click buttons to select the HUD field you wish to edit<br>
-<br>
-Enabled/Disabled<br>
-<li>Shows if the field is available to display<br>
-<li>Click buttons to enable or disable<br>
-<br>
+<b>Controls and what they do</b>
+
 UP/DOWN/LEFT/RIGHT<br>
 <li>Click buttons to move the selected field<br>
 <br>
-SWITCHES<br>
+TOGGLE<br>
+<li>Enables/disables the field on the selected layout. Current status displayed<br>
+<br>
+TX LOW/MID/HIGH channel control<br>
+<li>Will be enabled when using RC channel enabled in Layout tab<br>
+<li>Layout assigned to Low / Mid High switch setting<br>
+<li>Layouts can be changed using drop down arrow<br>
+<li>Approximate simulated layout can be displayed by selecting the radio button associated with the TX switch position<br>
+<br>
+OSD SWITCH control<br>
+<li>Will be enabled when using FC OSW SW enabled in Layout tab<br>
+<li>Layout assigned to normal / OSD Switch setting<br>
+<li>Layouts can be changed using drop down arrow<br>
+<li>Approximate simulated layout can be displayed by selecting the radio button associated with the TX switch position<br>
+<br>
+WRITE to OSD<br>
+<li>Click this to save any edits made to HUD layouts<br>
+<li>ALSO updates the OSD<br>
+<br>
+SAVE Layout<br>
+<li>Click this to save any edits made to HUD layouts<br>
+<li>ALSO updates the OSD<br>
+<br>
+Enable SWITCHES<br>
 <li>Click this to set all display switches on - useful when OSD disconnected and to assist in planning layouts<br>
 <li>NOTE - when complete, select EXIT to avoid saving switch settings<br>
 <br>
-ADD<br>
-<li>Click this to add an extra hud if you want to leave the existing ones unmodified.<br>
-<li>A fresh permanent HUD will be created identical to HUD0<br>
-<br>
-WRITE<br>
-<li>Click this to save any edits made to HUD layouts<br>
-<li>ALSO updates the OSD<br>
-<li>NOTE - not needed for ADD unless changes are made to teh added layout<br>
-<br>
-CANCEL<br>
-<li>Click this to reload last saved HUD layouts<br>
-<li>Cancel any current edits.<br>
 
 
+
+<hr />
 <h2>GUI - FC emulator</h2>
 <li>Use this to simulate a MSP class flight controller connected to your OSD (Betaflight, Cleanflight, iNav etc.)<br>
 <li>Primarily used for OSD developemnt<br>
@@ -209,22 +208,18 @@ To navigate the OSD:<br>
 
 <hr />
 <h2>OSD - additional configuration settings</h2>
-<b>config.h</b>
-Further settings are available in config.h due to :
+<b>config.h</b><br>
+Further settings are available in config.h due to :<br>
 <li>memory constraints to leave enabled permanently<br>
 <li>rarely used<br>
 <li>not yet moved to the GUI<br>
 <br>
 <b>def.h</b>
-Advanced settings are available in def.h. Primarily for developers
+Advanced settings are available in def.h.<br>
+<li>Primarily for developers<br>
 <hr />
 
 <h2>LINKS - helpful FPV community reference info</h2>
-Further settings are available in config.h due to :
-  memory constraints to leave enabled permanently
-  rarely used
-  not yet moved to the GUI
-<br>
 
 <b>How to - [video guide to the OSD menu from DEET]
 (http://youtu.be/pd_PXnG_PkI)</b>
