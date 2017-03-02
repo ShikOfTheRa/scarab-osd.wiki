@@ -9,7 +9,7 @@ See wiki guides for general installation instructions
 ***
 ## APM/PIXHAWK/MAVLINK specific configuration - config.h file
 ### Select the GPS chip type by removing the comments:
-* //#define PIXHAWK
+* //#define PIXHAWK or //#define APM
 
 ### Select the aircraft type:
 * //#define ROTORCRAFT
