@@ -8,6 +8,7 @@
 1. GUI - FC emulator
 1. GUI - layout editor
 1. OSD - additional configuration settings  
+1. LINKS - helpful community reference / training videos and guides  
 
 <hr />
 <h2>OSD - accessing the built in OSD menu</h2>
@@ -20,19 +21,6 @@ To navigate the OSD:<br>
 <li>PITCH/ROLL sticks are used to navigate<br>
 <li>YAW stick is used to adjust / change values<br>
 <br>
-
-<b>How to - [video guide to the OSD menu from DEET]
-(http://youtu.be/pd_PXnG_PkI)</b>
-
-<b>How to - [connecting to CLEANFLIGHT FC from Tr3TopFlyer]
-(https://drive.google.com/file/d/0B2MInRUrbpWxUjdmdXJIWkRZY0k/view?usp=sharing)</b>
-
-<b>How to - [flash the MW OSD firmware to your OSD]
-(https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/FirmwareFlashing.md)</b>
-
-<b>How to - [alternative way to access frsky via telemtry from Jindalee10368] 
-(http://vk4ghz.com/mwosd-display-rssi-via-spare-radio-channel/)</b>
-
 
 <hr />
 <h2>GUI - controls</h2>
@@ -253,13 +241,35 @@ CANCEL<br>
 <br>
 <br>
 <hr />
+
 <h2>OSD - additional configuration settings</h2>
+<b>config.h</b>
+Further settings are available in config.h due to :
+<li>memory constraints to leave enabled permanently<br>
+<li>rarely used<br>
+<li>not yet moved to the GUI<br>
+<br>
+<b>def.h</b>
+Advanced settings are available in def.h. Primarily for developers
+<hr />
+
+<h2>LINKS - helpful community reference / training videos and guides</h2>
 Further settings are available in config.h due to :
   memory constraints to leave enabled permanently
   rarely used
   not yet moved to the GUI
 <br>
-<h2>Advanced settings</h2>
-Advanced settings are available in def.h. Primarily for developers
+
+<b>How to - [video guide to the OSD menu from DEET]
+(http://youtu.be/pd_PXnG_PkI)</b>
+
+<b>How to - [connecting to CLEANFLIGHT FC from Tr3TopFlyer]
+(https://drive.google.com/file/d/0B2MInRUrbpWxUjdmdXJIWkRZY0k/view?usp=sharing)</b>
+
+<b>How to - [flash the MW OSD firmware to your OSD]
+(https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/FirmwareFlashing.md)</b>
+
+<b>How to - [alternative way to access frsky via telemtry from Jindalee10368] 
+(http://vk4ghz.com/mwosd-display-rssi-via-spare-radio-channel/)</b>
 
 
