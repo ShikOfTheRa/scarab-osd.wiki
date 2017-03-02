@@ -1,7 +1,16 @@
 ---
 
-# MW OSD quick reference guide - MWOSD R1.6 #
+## User Guide - Index
 
+1. OSD - accessing the built in OSD menu
+1. GUI - controls
+1. GUI - configuration options
+1. GUI - FC emulator
+1. GUI - layout editor
+1. OSD - additional configuration settings  
+
+<hr />
+<h2>OSD - accessing the built in OSD menu</h2>
 To access the inbuilt OSD menu, with the FC DISARMED:
 <li>THROTTLE MIDDLE<br>
 <li>YAW RIGHT<br>
@@ -26,7 +35,7 @@ To navigate the OSD:<br>
 
 
 <hr />
-<h1>MW OSD GUI quick reference guide</h1>
+<h2>GUI - controls</h2>
 
 <h3>Controls and communication</h3>
 
@@ -70,7 +79,7 @@ To navigate the OSD:<br>
 <li>Restarts the OSD - recommended after saving changes </li>
 
 <hr />
-<h2>Configuration</h2>
+<h2>GUI - configuration options</h2>
 
 <b>Voltage</b>
 <li>Display Voltage - select if you wish to display voltage on OSD<br>
@@ -172,7 +181,7 @@ throttle with a Multicopter<br>
 <li>Diagnostic - turns diagnostic values off / on<br>
 <br>
 <hr />
-<h2>Simulator</h2>
+<h2>GUI - FC emulator</h2>
 
 <li>Use this to simulate Multiwii controller connected to your OSD<br>
 <li>View real time the impact of changes on your OSD<br>
@@ -196,7 +205,7 @@ throttle with a Multicopter<br>
 <li>Individual lipo cell status (requires FRSKY sensor / MWC patch)<br>
 <br>
 <hr />
-<h2>Layout Editor</h2>
+<h2>GUI - additional configuration settings</h2>
 <b>Understanding the concept of how it works</b>
 <li>Any 3 can be uploaded to OSD<br>
 <li>Use the layout editor to create a layout that is available to the OSD to use.<br>
@@ -244,7 +253,7 @@ CANCEL<br>
 <br>
 <br>
 <hr />
-<h2>Further settings</h2>
+<h2>OSD - additional configuration settings</h2>
 Further settings are available in config.h due to :
   memory constraints to leave enabled permanently
   rarely used
