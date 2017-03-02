@@ -1,7 +1,5 @@
 ---
 
-# MW OSD quick reference guide - MWOSD R1.6 #
-
 To access the inbuilt OSD menu, with the FC DISARMED:
 <li>THROTTLE MIDDLE<br>
 <li>YAW RIGHT<br>
