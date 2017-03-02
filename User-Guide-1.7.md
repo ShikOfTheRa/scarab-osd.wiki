@@ -2,25 +2,13 @@
 
 ## User Guide - Index
 
-1. OSD - accessing the built in OSD menu
-1. GUI - controls
-1. GUI - configuration options
-1. GUI - FC emulator
-1. GUI - layout editor
-1. OSD - additional configuration settings  
-1. LINKS - helpful community reference / training videos and guides  
-
-<hr />
-<h2>OSD - accessing the built in OSD menu</h2>
-To access the inbuilt OSD menu, with the FC DISARMED:
-<li>THROTTLE MIDDLE<br>
-<li>YAW RIGHT<br>
-<li>PITCH FULL<br>
-<br>
-To navigate the OSD:<br>
-<li>PITCH/ROLL sticks are used to navigate<br>
-<li>YAW stick is used to adjust / change values<br>
-<br>
+<Li>GUI - controls<br>
+<Li>GUI - configuration options<br>
+<Li>GUI - FC emulator<br>
+<Li>GUI - layout editor<br>
+<Li>OSD - additional configuration settings<br>
+<Li>OSD - accessing the built in OSD menu<br>
+<Li>LINKS - helpful FPV community reference info<br>
 
 <hr />
 <h2>GUI - controls</h2>
@@ -167,7 +155,9 @@ throttle with a Multicopter<br>
 <b>Debug</b>
 <li>Debug - displays debug values for FC/OSD developers<br>
 <li>Diagnostic - turns diagnostic values off / on<br>
-<br>
+
+
+
 <hr />
 <h2>GUI - FC emulator</h2>
 
@@ -191,7 +181,9 @@ throttle with a Multicopter<br>
 <li>RC command input<br>
 <li>Pitch and Roll<br>
 <li>Individual lipo cell status (requires FRSKY sensor / MWC patch)<br>
-<br>
+
+
+
 <hr />
 <h2>GUI - additional configuration settings</h2>
 <b>Understanding the concept of how it works</b>
@@ -237,11 +229,21 @@ WRITE<br>
 CANCEL<br>
 <li>Click this to reload last saved HUD layouts<br>
 <li>Cancel any current edits.<br>
-<br>
-<br>
-<br>
-<hr />
 
+
+<hr />
+<h2>OSD - accessing the built in OSD menu</h2>
+To access the inbuilt OSD menu, with the FC DISARMED:
+<li>THROTTLE MIDDLE<br>
+<li>YAW RIGHT<br>
+<li>PITCH FULL<br>
+<br>
+To navigate the OSD:<br>
+<li>PITCH/ROLL sticks are used to navigate<br>
+<li>YAW stick is used to adjust / change values<br>
+
+
+<hr />
 <h2>OSD - additional configuration settings</h2>
 <b>config.h</b>
 Further settings are available in config.h due to :
@@ -253,7 +255,7 @@ Further settings are available in config.h due to :
 Advanced settings are available in def.h. Primarily for developers
 <hr />
 
-<h2>LINKS - helpful community reference / training videos and guides</h2>
+<h2>LINKS - helpful FPV community reference info</h2>
 Further settings are available in config.h due to :
   memory constraints to leave enabled permanently
   rarely used
