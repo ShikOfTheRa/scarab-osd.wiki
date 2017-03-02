@@ -15,11 +15,12 @@
 
 <h3>Controls and communication</h3>
 
-<b>Comm port - </b>
+<b>Comm port</b>
 <li>Select the communications port for the OSD</li>
 
 <b>Baud Rate</b>
-<li>Default baudrate is 115200 except for Mavlink based systems (APM/PIXHAWK) which are 57600</li>
+<li>Unless specified the default baudrate is 115200</li>
+<li>The default for Mavlink based systems (APM/PIXHAWK) is 57600</li>
 
 <h3>FONT Tools</h3>
 
@@ -67,17 +68,19 @@ throttle with a Multicopter<br>
 <li>x100 mAh Alarm - use this to set alarm warning for bat capacity. 10 = 1000mah<br>
 <li>Amp Alarm - use this to set alarm warning for Current draw<br>
 <li>CAL Button - use this if you have a HW current sensor to set correct values<br>
-<li> !!NOTE !! - remeber to select 5v reference whn using OSD hardware sensor<br>
+<li> !!NOTE !! - remember to select 5v reference if using analog RSSI<br>
+<li>!! NOTE !! See guide for how to calibrate<br>
 <br>
 <b>RSSI</b>
 <li>Display RSSI - select this if you wish to display RSSI on the OSD.<br>
 <li>If neither FC or PWM are selected, the OSD will use ANALOGUE RSSI from a RX directly connected to the OSD<br>
 <li>Use FC - select this if you wish to to use the RSSI value from the Flight Controller instead of the OSD. The FC must configured to support this<br>
 <li>Use PWM - select this if you wish to use the PWM RSSI value from a RX connected directly to the OSD<br> 
-<li>Use PWM - (with RCRSSI configured in config.h) select this if you want to use a RC channel 0-7 for RSSI<br>
+<li>To use an RC channel, select "Use PWM" and configure RCRSSI in config.h<br>
 <li>RSSI alarm - set this to the value at which you require the RSSI value to start to flash<br>
 <li>SET (Min) - click this to calibrate RSSI minimum value with TX turned off<br>
 <li>SET (Max) - click this to calibrate RSSI maximum value with TX turned on<br>
+<li> !!NOTE !! - remember to select 5v reference if using analog RSSI<br>
 <li>!! NOTE !! See guide for how to calibrate<br>
 <br>
 <b>Reference Voltage</b>
@@ -88,20 +91,22 @@ throttle with a Multicopter<br>
 <b>Display Callsign</b>
 <li>You must select this if you wish to use callsign display<br>
 <li>Enter the callsign in the Box. Use UPPER CASE and NUMERIC only<br>
+<li>Further configuration options are available in config.h<br>
 <br>
 <b>Other</b>
 <li>Select Metric or Imperial units for display and measurements<br>
 <li>Select NTSC or PAL to match your Camera<br>
-<li>Display Throttle position - shows throttle as a percentage value<br>
-<li>Display Battery Status - shows battery icon as a fuel guage<br>
+<li>Display Throttle value - shows throttle value<br>
+<li>Throttle display type - shows PWM throttle value or %<br>
+<li>Battery Health icon - shows battery icon as a fuel gauge<br>
 <li>Reset stats after arm - enable this only if you want to show measurements over a single flight instead of whilst battery connected<br>
 <br>
 <b>Display</b>
 <li>Display Flight mode - shows ACRO/HORIZON/RTH/HOLD icon<br>
-<li> - FM sensors - shows if acc/baro/mag are enabled<br>
+<li> - Sensors active - also shows sensors if enabled - acc/baro/mag<br>
 <li>Display Gimbal - shows icon when gimbal is activated<br>
 <li>Display Vario - shows climb / descend rate<br>
-<li>Display BARO ALT - shows the altitude from Barometer<br>
+<li>Display Altitude - shows the altitude from prime altitude source BARO is used else GPS<br>
 <li>Display Timer - displays flight / on timer<br>
 <br>
 <b>HUD</b>
@@ -111,11 +116,12 @@ throttle with a Multicopter<br>
 <li> - SB scrolling - sidebars scroll in direction of change for altitude and speed<br>
 <li> - SB direction - indicator arrows for alternative indicator of direction of change for altitude and speed<br>
 <br>
-<br>
 <b>GPS settings</b>
 <li>Display GPS - enables sats / direction to home arrow,/ Distance / Speed<br>
 <li> - GPS co-ords - displays GPS co-ords<br>
 <li> - GPS altitude - display GPS altitude<br>
+<li> - Angle to home - displays angle to home in degrees relative to direction heading<br>
+
 <li> - MAPMode 0 - disabled<br>
 <li> - MAPMode 1 - map center = aircraft, relative home position displayed on map<br>
 <li> - MAPMode 2 - map center = home, relative aircraft position displayed on map<br>
@@ -125,31 +131,16 @@ throttle with a Multicopter<br>
 <li>Display Compass - displays compass / heading indicator<br>
 <li>Display Heading - displays heading in -180 +180 degrees<br>
 <li> - Heading 360 - displays heading in alternative 0-360 degrees<br>
-<li>Display angle to home - displays angle to home in degrees relative to direction heading<br>
-<br>
-<b>Time Settings</b>
-<li>Display GPS time - displays the UTC time from satellite<br>
-<li>Time zone offset - corrects UTC time to local time in hours<br>
-<li>Timezone +/-  determines if offset is forward or back<br>
-<li>DST Minutes - corrects for daylight time<br>
-<li>!! NOTE !! Support MultiWii only - and requires specific load<br>
 <br>
 <b>Alarms</b>
 <li>Distance Alarm - use this to set alarm warning for max altitude. Value is <b>100<br></b><li>Altitude Alarm - use this to set alarm warning for max altitude. Value is <b>10<br></b><li>Speed Alarm    - use this to set alarm warning for max speed<br>
 <li>Timer  Alarm   - use this to set alarm warning for timer (in minutes)<br>
 <br>
 <b>LAYOUT</b>
-<li>Using OSD - choose to use FC OSD switch - or RC channel to switch screens<br>
+<li>Using FC OSD switch - choose to enable screen switching by FC OSD switch function<br>
+<li>Using RC channel - choose to enable screen switching by a RC channel<br>
 <li>OSD ch - in RC channel mode specifies channel used to switch screen<br>
-<li>HUD - LOW/MID/HIGH - layouts selected for RC switch option<br>
-<li>HUD - Default / OSD SW - layouts selected for FC OSD_SWITCH option<br>
 <br>
-<b>Debug</b>
-<li>Debug - displays debug values for FC/OSD developers<br>
-<li>Diagnostic - turns diagnostic values off / on<br>
-
-
-
 <hr />
 <h2>GUI - FC emulator</h2>
 
