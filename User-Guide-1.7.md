@@ -177,7 +177,12 @@ WRITE to OSD<br>
 <br>
 SAVE Layout<br>
 <li>Click this to save any edits made to HUD layouts<br>
-<li>ALSO updates the OSD<br>
+<br>
+SAVE settings to file<br>
+<li>Saves the HUD layouts to file for backup<br>
+<br>
+LOAD settings from file<br>
+<li>Loads HUD layouts from a previously backed up file<br>
 <br>
 Enable SWITCHES<br>
 <li>Click this to set all display switches on - useful when OSD disconnected and to assist in planning layouts<br>
@@ -187,7 +192,7 @@ Enable SWITCHES<br>
 <hr />
 <h2>GUI - FC emulator</h2>
 <li>Use this to simulate a MSP class flight controller connected to your OSD (Betaflight, Cleanflight, iNav etc.)<br>
-<li>Primarily used for OSD developemnt<br>
+<li>Primarily used for OSD development<br>
 
 
 <hr />
