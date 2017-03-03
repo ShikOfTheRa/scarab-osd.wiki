@@ -4,8 +4,8 @@
 
 <Li>GUI - controls<br>
 <Li>GUI - configuration options<br>
+<Li>GUI - configurable screen layouts<br>
 <Li>GUI - FC emulator<br>
-<Li>GUI - layout editor<br>
 <Li>OSD - accessing the built in OSD menu<br>
 <Li>OSD - additional configuration settings<br>
 <Li>LINKS - helpful FPV community reference info<br>
@@ -142,7 +142,7 @@ throttle with a Multicopter<br>
 <li>OSD ch - in RC channel mode specifies channel used to switch screen<br>
 
 <hr />
-<h2>GUI - additional configuration settings</h2>
+<h2>GUI - configurable screen layouts</h2>
 <b>Understanding the concept of how it works</b>
 <li>Any 3 can be uploaded to OSD<br>
 <li>Use the layout editor to create a layout that is available to the OSD to use<br>
@@ -173,8 +173,7 @@ OSD SWITCH control<br>
 <li>Approximate simulated layout can be displayed by selecting the radio button associated with the TX switch position<br>
 <br>
 WRITE to OSD<br>
-<li>Click this to save any edits made to HUD layouts<br>
-<li>ALSO updates the OSD<br>
+<li>Click this to upload to layouts and settings to OSD<br>
 <br>
 SAVE Layout<br>
 <li>Click this to save any edits made to HUD layouts<br>
