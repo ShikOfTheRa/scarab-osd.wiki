@@ -39,7 +39,7 @@
 <li>Reads values from OSD into the GUI </li>
 
 <b>Write</b>
-<li>Updates the OSD with values set in the GUI </li>
+<li>Updates the OSD with values set in the GUI (excludes screen layouts) </li>
 
 <b>Default</b>
 <li>Resets the board to OSD default settings </li>
