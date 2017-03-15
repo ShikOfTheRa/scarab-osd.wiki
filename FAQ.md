@@ -222,7 +222,17 @@ HARAKIRI USERS - ensure protocol set as follows:
   * Try following setup link
   * https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Mavlink%20setup.md
   
-
+---
+30 Unable to load MWOSD GUI configurator from the google chrome store
+  * Unfortunately Google has not made its services available in your country. The following approach can be used to make it appear that you are in another country.
+  * Download TunnelBear from the Google Chrome Store. 
+  * Launch the app and create an account.
+  * You'll see the switch to turn TunnelBear on and a map of the world. Simply tap a tunnel anywhere on the globe (suggest US) and wait for the bear to tunnel its way there.
+  * If you get a connection request, agree to it.
+  * Once TunnelBear has created a connection to your new location, you can install MWOSD.
+Note : If the store still says it's not available in your country, you may have to clear clear the cache for the Chrome
+Note : Upgrades may require you to re-run TunnelBear
+  
 ---
 SPECIAL NOTE - POWER ISSUES  
   Poor quality voltage supply can significantly impact the the reliability of your the system. This ranges from high voltage spikes that will cause your FC or OSD to fail completely to low voltage brownouts that will cause your FC or OSD to hang. All are bad, but all can be avoided.
