@@ -2,6 +2,8 @@ Enhancement requests for future releases:
 
 ***
 
+Code improvement - AHI memeory and performance
+
 Wind direction indicator
 
 FRSY implemenation for receiver side OSD
