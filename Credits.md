@@ -55,6 +55,12 @@ Current code contributors:<br>
 
 ***
 
+GUI images:<br>  
+
+[Steve Clark Aviation Photograhpy](http://http://stevehclarkphotography.co.uk/collections/the+aviation+collection)  
+
+***
+
 Historic contributors:<br>  
 Gary Moscardini - Shikra<br>
 Jean Gabriel Maurice - Johhnygab<br>
