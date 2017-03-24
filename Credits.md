@@ -50,7 +50,7 @@ Please check the above websites and support them
 
 GUI images:<br>  
 
-[Steve H Clark Aviation Photography](http://http://stevehclarkphotography.co.uk/collections/the+aviation+collection)  
+[Steve H Clark Aviation Photography](http://stevehclarkphotography.co.uk/collections/the+aviation+collection)  
 <br>
 If you like all things that fly - check out his aviation photos and artworks  
 
