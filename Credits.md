@@ -66,7 +66,7 @@ Gary Moscardini - Shikra<br>
 Jean Gabriel Maurice - Johhnygab<br>
 Itai Nahshon - Itai<br>
 Carlo Nebuloni - Carlonb<br>
-Ross Power - Power67 for introduction of main GUI<br>
+Ross Power - Power67 for introduction of legacy GUI<br>
 Henrique - Katawentos<br>
 Hayden Thring - Haydent<br>
 Liam O'Brien - LIMA2317<br>
