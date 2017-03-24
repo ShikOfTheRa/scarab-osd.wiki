@@ -56,7 +56,7 @@ If you like all things that fly - check out his aviation photos and artworks
 
 ***
 
-Current code contributors:<br>  
+Current OSD code contributors:<br>  
 
 [Github scarab osd contributors](https://github.com/ShikOfTheRa/scarab-osd/graphs/contributors)  
 
@@ -64,6 +64,11 @@ Current code contributors:<br>
 
 ***
 
+Current GUI configurator contributors:<br>  
+
+Petr Čada  - error414<br>
+
+***
 Historic contributors:<br>  
 Gary Moscardini - Shikra<br>
 Jean Gabriel Maurice - Johhnygab<br>
