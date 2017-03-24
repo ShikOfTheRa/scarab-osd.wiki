@@ -1,9 +1,9 @@
 MWOSD is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version. See http://www.gnu.org/licenses/
 
 Exceptions:<br>
-Where there are exceptions, these take precedence over the GPL licencing approach:<br>
+Where there are exceptions, these take precedence over the GPL licence:<br>
 Elements of the code provided by Pawelsky (DJI specific) are not for commercial use. See headers in individual files for further details<br>
-Libraries used and typically provided by compilers may have licening terms stricter than that of GNU 3<br>
+Libraries used and typically provided by compilers may have licecning terms stricter than that of GNU 3<br>
 
 ***
 
@@ -48,6 +48,18 @@ Please check the above websites and support them
 
 ***
 
+MWOSD Repository owner:<br>  
+
+Gary Moscardini - aka Shiki  
+
+***
+
+GUI configurator:<br>  
+
+Petr Čada  - aka error414<br>
+
+***
+
 GUI images:<br>  
 
 [Steve H Clark Aviation Photography](http://stevehclarkphotography.co.uk/collections/the+aviation+collection)  
@@ -56,42 +68,13 @@ If you like all things that fly - check out his aviation photos and artworks
 
 ***
 
-Current OSD code contributors:<br>  
+OSD code contributors:<br>  
 
 [Github scarab osd contributors](https://github.com/ShikOfTheRa/scarab-osd/graphs/contributors)  
 
 [Google Code scarab osd](https://code.google.com/archive/p/scarab-osd/source/default/commits?page=1)
 
-***
-
-Current GUI configurator contributors:<br>  
-
-Petr Čada  - error414<br>
+[Historic contributors](https://github.com/ShikOfTheRa/scarab-osd/blob/890ac37c20da28e024bb10a86140d0169f100c99/OTHER/DOCUMENTATION/Credits.md)
 
 ***
-Historic contributors:<br>  
-Gary Moscardini - Shikra<br>
-Jean Gabriel Maurice - Johhnygab<br>
-Itai Nahshon - Itai<br>
-Carlo Nebuloni - Carlonb<br>
-Ross Power - Power67 for introduction of legacy GUI<br>
-Henrique - Katawentos<br>
-Hayden Thring - Haydent<br>
-Liam O'Brien - LIMA2317<br>
-Andi Sch<br>
-PatrikE<br>
-Okan Vitaliy<br>
-Bicycle<br>
-Per Magnus Auby - Supersopp<br>
-Hwurzburg<br>
-LefebvreStephane<br>
-truhlikfredy<br>
-cmavr8<br>
-chrisinvb<br>
-xeno010<br>
-ohhorob<br>
-Pawelsky (DJI decoders)<br>
-KipK (LTM)<br>
 
-
-Please add any missing names...<br>
