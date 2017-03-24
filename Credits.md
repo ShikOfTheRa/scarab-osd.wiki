@@ -43,7 +43,16 @@ Vendors who have supported us through provision of hardware:
 <li>www.furiousfpv.com</a>
 <li>www.multirotormania.com</a>
 <br>
-(Please check the above websites and support them)  
+<br>
+Please check the above websites and support them
+
+***
+
+GUI images:<br>  
+
+[Steve H Clark Aviation Photography](http://http://stevehclarkphotography.co.uk/collections/the+aviation+collection)  
+<br>
+If you like all things that fly - check out his aviation photos and artworks  
 
 ***
 
@@ -52,12 +61,6 @@ Current code contributors:<br>
 [Github scarab osd contributors](https://github.com/ShikOfTheRa/scarab-osd/graphs/contributors)  
 
 [Google Code scarab osd](https://code.google.com/archive/p/scarab-osd/source/default/commits?page=1)
-
-***
-
-GUI images:<br>  
-
-[Steve H Clark Aviation Photography](http://http://stevehclarkphotography.co.uk/collections/the+aviation+collection)  
 
 ***
 
