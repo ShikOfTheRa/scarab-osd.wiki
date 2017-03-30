@@ -1,7 +1,7 @@
 
 Installing MWOSD onto your hardware 
 * Download [MW OSD software](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md) of your choice.
-* Download [Arduino](http://arduino.cc/en/Main/Software)
+* Download [Arduino](http://arduino.cc/en/Main/Software) (1.6.5 is build version)
 * Download the [Chrome configurator GUI](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf)
 * Connect OSD via USB and install any drivers necessary 
 * Open Arduino IDE and configure Arduino Board/Processor/Com port
