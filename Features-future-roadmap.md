@@ -2,9 +2,11 @@ Enhancement requests for future releases:
 
 ***
 
+LTM - add ability to generate GPS heading data.
+
 Code improvement - AHI memeory and performance
 
-Wind direction indicator
+Wind direction indicator / Highlight on compass
 
 FRSY implemenation for receiver side OSD
 
