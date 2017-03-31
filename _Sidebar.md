@@ -16,6 +16,7 @@
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
  - [APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [PIXHAWK installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
+ - [GPS OSD installation](/ShikOfTheRa/scarab-osd/wiki/GPSOSD-installation)
 
 
 # Features
