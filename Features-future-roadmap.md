@@ -2,6 +2,8 @@ Enhancement requests for future releases:
 
 ***
 
+Adjustable ranges for activating layouts
+
 LTM - add ability to generate GPS heading data.
 
 Code improvement - AHI memeory and performance
