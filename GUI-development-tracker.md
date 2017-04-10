@@ -1,22 +1,22 @@
 ### To Do for next release:
-* RSSI unable to save above 10
-* Add "Waiting for bootloader reset"
-* Change font buttons to: upload change edit 
 * Add remaining hex file links in firmware json - gary
 * Generate GPSOSD hex (gary - Platformio issue)
-* Review defaults for layouts - gary
-
-
 
 ### Wishlist:
-* HUD sidbar height/width
-* Program HEX from GUI - download from web
+* Re-add Add new layout
+* HUD sidebar height/width
 * Read hex from OSD 
 * Option to distribute standalone with one off activation code (Developer free issue / Buy via paypal)
 
+
 ### Completed in development pending release:
+* RSSI unable to save above 10
 * Program HEX from GUI - local hexfile
+* Program HEX from GUI - download from web
 * Long read / write times
 * Save to disk / load from disk not working
+* Review defaults for layouts - gary
+* Add "Waiting for bootloader reset"
+* Change font buttons to: upload change edit 
 
 ### Completed and released:
