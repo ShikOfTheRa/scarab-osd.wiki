@@ -1,13 +1,11 @@
 Enhancement by product release:
 
-***
+---
 
 Key Improvements for `R1.7`:-
 
-
  * GUI    - Introduction of new Chrome GUI
  * GUI    - Ability to flash precompiled HEX files. Arduino no longer required for default installations
-
  * OSD    - Display throttle uS instead of % for adjustment of alt hold. Enable in advanced menu
  * OSD    - Display hold icon when in 1D altitude hold only
  * OSD    - Display TEXT indicator instead of icon for flight modes  (enable in config.h)
@@ -46,7 +44,6 @@ Key Improvements for `R1.7`:-
  * OSD    - Legacy FC version display removed
  * OSD    - Display signal type at startup
  * OSD    - Additional hardware support - kylin 250
-
  * BUG    - Added simple GPS glitch filter for MAX speed errors from GPS.
  * BUG    - fix for high altitude > 9999.
  * BUG    - fix for negative amperage situations.
@@ -56,7 +53,6 @@ Key Improvements for `R1.7`:-
  * BUG    - KISS mAH used
  * BUG    - Armed timer bugfix
  * BUG    - Warning message display overwriting
-
  * CODE   - Quality improvements - tidying 
  * CODE   - Memory improvements - significant memory savings
 
