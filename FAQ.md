@@ -235,7 +235,7 @@ Note : Upgrades may require you to re-run TunnelBear
 
 ---
 31 Can I use Paypal to pay for configurator
-  * At some point in teh future we hope to have an option for direct support of PayPal
+  * At some point in the future we hope to have an option for direct support of PayPal
   * For now, this is a decision by Google which does allow in some countries. 
   * Check here to add paypal: https://support.google.com/payments/answer/6220309?hl=en
 ---
