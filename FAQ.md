@@ -232,6 +232,14 @@ HARAKIRI USERS - ensure protocol set as follows:
   * Once TunnelBear has created a connection to your new location, you can install MWOSD.
 Note : If the store still says it's not available in your country, you may have to clear clear the cache for the Chrome
 Note : Upgrades may require you to re-run TunnelBear
+
+---
+31 Can I use Paypal to pay for configurator
+  * At some point in teh future we hope to have an option for direct support of PayPal
+  * For now, this is a decision by Google which does allow in some countries. 
+  * Check here to add paypal: https://support.google.com/payments/answer/6220309?hl=en
+---
+
   
 ---
 SPECIAL NOTE - POWER ISSUES  
