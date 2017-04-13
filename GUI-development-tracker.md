@@ -1,6 +1,6 @@
 ### To Do for next release:
-* Add remaining hex file links in firmware json - gary
-* Generate GPSOSD hex (gary - Platformio issue)
+* Resolve "disconnected" when connected 
+* Remove GPS time=enabled from defaults
 
 ### Wishlist:
 * Re-add Add new layout
@@ -10,6 +10,9 @@
 
 
 ### Completed in development pending release:
+
+
+### Completed and released:
 * RSSI unable to save above 10
 * Program HEX from GUI - local hexfile
 * Program HEX from GUI - download from web
@@ -18,5 +21,5 @@
 * Review defaults for layouts - gary
 * Add "Waiting for bootloader reset"
 * Change font buttons to: upload change edit 
-
-### Completed and released:
+* Add remaining hex file links in firmware json - gary
+* Generate GPSOSD hex (gary - Platformio issue)
