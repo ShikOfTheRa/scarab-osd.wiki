@@ -7,6 +7,7 @@
 * HUD sidebar height/width
 * Read hex from OSD 
 * Option to distribute standalone with one off activation code (Developer free issue / Buy via paypal)
+* Gary interested in clickout to url for sponsors
 
 
 ### Completed in development pending release:
