@@ -2,6 +2,10 @@ Enhancement requests for future releases:
 
 ***
 
+Add support for MSP_API_VERSION / display on home page
+
+Amend BF/CF support for MSP changes https://github.com/ShikOfTheRa/scarab-osd/pull/410
+
 Adjustable ranges for activating layouts
 
 LTM - add ability to generate GPS heading data.
