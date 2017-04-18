@@ -1,6 +1,7 @@
 ### To Do for next release:
 * Resolve "disconnected" when connected 
 * Remove GPS time=enabled from defaults
+* Verify flash verification
 
 ### Wishlist:
 * Re-add Add new layout
