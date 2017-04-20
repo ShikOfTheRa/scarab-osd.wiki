@@ -2,6 +2,7 @@
 * Resolve "disconnected" when connected 
 * Remove GPS time=enabled from defaults
 * Verify flash verification
+* Improved Flash compatibility for linux / OSX
 
 ### Wishlist:
 * Re-add Add new layout
@@ -9,6 +10,7 @@
 * Read hex from OSD 
 * Option to distribute standalone with one off activation code (Developer free issue / Buy via paypal)
 * Gary interested in clickout to url for sponsors
+* Analytics for flash
 
 
 ### Completed in development pending release:
