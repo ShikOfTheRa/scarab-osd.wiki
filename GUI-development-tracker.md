@@ -1,8 +1,6 @@
 ### To Do for next release:
 * Resolve "disconnected" when connected 
-* Remove GPS time=enabled from defaults
-* Verify flash verification
-* Improved Flash compatibility for linux / OSX
+
 
 ### Wishlist:
 * Re-add Add new layout
@@ -14,6 +12,9 @@
 
 
 ### Completed in development pending release:
+* Remove GPS time=enabled from defaults
+* Verify flash verification
+* Improved Flash compatibility for linux / OSX
 
 
 ### Completed and released:
