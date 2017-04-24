@@ -1,8 +1,8 @@
 ### To Do for next release:
-* Resolve "disconnected" when connected 
 
 
 ### Wishlist:
+* Autodetect changes in comm ports. SO can plug in USB without restarting app. Users not realising 
 * Re-add Add new layout
 * HUD sidebar height/width
 * Read hex from OSD 
@@ -15,6 +15,7 @@
 * Remove GPS time=enabled from defaults
 * Verify flash verification
 * Improved Flash compatibility for linux / OSX
+* Resolve "disconnected" when connected 
 
 
 ### Completed and released:
