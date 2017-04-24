@@ -2,6 +2,7 @@
 
 
 ### Wishlist:
+* Load settings default to my documents. Save defaults to downloads. users are not aware / missing the popup text 
 * Autodetect changes in comm ports. SO can plug in USB without restarting app. Users not realising 
 * Add save ALL layout button 
 * Re-add Add new layout
