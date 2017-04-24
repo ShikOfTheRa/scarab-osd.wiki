@@ -3,6 +3,7 @@
 
 ### Wishlist:
 * Autodetect changes in comm ports. SO can plug in USB without restarting app. Users not realising 
+* Add save ALL layout button 
 * Re-add Add new layout
 * HUD sidebar height/width
 * Read hex from OSD 
