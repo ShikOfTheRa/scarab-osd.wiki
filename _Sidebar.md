@@ -24,6 +24,7 @@
  - [Released](/ShikOfTheRa/scarab-osd/wiki/Features)
  - [Beta test](/ShikOfTheRa/scarab-osd/wiki/Features-beta-test)
  - [Request Roadmap](/ShikOfTheRa/scarab-osd/wiki/Features-future-roadmap)
+ - [APM Development](/ShikOfTheRa/scarab-osd/wiki/APM-support-tracker)
  - [CMS](/ShikOfTheRa/scarab-osd/wiki/CMS)
 
 
