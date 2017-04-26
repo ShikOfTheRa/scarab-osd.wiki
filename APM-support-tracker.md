@@ -1,0 +1,63 @@
+This page contains details of work outstanding to improve support for APM 
+
+Shiki notes:
+Specify TEXT as default for MAVLINK modes
+
+
+Outstanding requests:
+
+* Airspeed (vs Groundspeed?)
+* Windspeed
+* Wind direction
+* Waypoint direction
+* Distance to current Waypoint
+* Climb/Descent rate
+
+Partially complete:
+* Waypoint number (working for iNav etc. Require inclusion for APM
+* Efficiency-Glide range (https://github.com/night-ghost/minim..._efficiency.md)
+* Percent battery used (capacity is set in the FC setup)
+
+
+Plane flight modes completion status-
+* CIRCLE
+* STABILIZE
+* TRAINING
+* ACRO
+* FBWA
+* FBWB
+* CRUISE
+* AUTOTUNE
+* Auto
+* RTL
+* Loiter
+* AVOID_ADSB - Requires adding
+* Guided
+* QSTABILIZE - Requires adding
+* QHOVER - Requires adding
+* QLOITER - Requires adding
+* QLAND - Requires adding
+* Stabilize - duplicate?
+
+
+
+Copter flight modes completion status:
+* Acro
+* AltHold
+* Auto
+* Guided
+* Loiter
+* RTL
+* Circle
+* Land
+* Drift
+* Sport
+* Flip
+* AutoTune
+* PosHold
+* Brake - Requires adding
+* Throw - Requires adding
+* Avoid_ADSB - Requires adding
+* Guided_NoGPS - Requires adding
+* QRTL - Requires adding
+
