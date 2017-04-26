@@ -15,7 +15,7 @@ Outstanding requests:
 
 Partially complete:
 * Waypoint number (working for iNav etc. Require inclusion for APM
-* Efficiency-Glide range (https://github.com/night-ghost/minim..._efficiency.md)
+* Efficiency-Glide range (https://github.com/night-ghost/minimosd-extra/blob/master/wiki/Pan_efficiency.md)
 * Percent battery used (capacity is set in the FC setup)
 
 
