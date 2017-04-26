@@ -1,7 +1,7 @@
 This page contains details of work outstanding to improve support for APM 
 
-Shiki notes:
-Specify TEXT as default for MAVLINK modes
+Shiki actions:
+* Specify TEXT as default for MAVLINK modes
 
 
 Outstanding requests:
