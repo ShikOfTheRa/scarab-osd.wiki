@@ -2,6 +2,8 @@ Enhancement requests for future releases:
 
 ***
 
+Add output pin support - based upon RC data
+
 Add support for MSP_API_VERSION / display on home page
 
 Amend BF/CF support for MSP changes https://github.com/ShikOfTheRa/scarab-osd/pull/410
