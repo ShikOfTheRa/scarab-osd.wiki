@@ -12,6 +12,7 @@ Outstanding requests:
 * Waypoint direction
 * Distance to current Waypoint
 * Climb/Descent rate
+* Review use of baro / gps alt. GPS alt always used
 
 Partially complete:
 * Waypoint number (working for iNav etc. Require inclusion for APM
