@@ -2,6 +2,7 @@
 
 
 ### Wishlist:
+* Drag / Drop for display elements elements
 * Load settings default to my documents. Save defaults to downloads. users are not aware / missing the popup text 
 * Autodetect changes in comm ports. SO can plug in USB without restarting app. Users not realising 
 * Add save ALL layout button 
@@ -10,19 +11,17 @@
 * Read hex from OSD 
 * Option to distribute standalone with one off activation code (Developer free issue / Buy via paypal)
 * Gary interested in clickout to url for sponsors
-* Analytics for flash
 
 
 ### Completed in development pending release:
 
 
-### Completed and released 1.7.1.3:
+### Completed and released:
+* Analytics for flash
 * Remove GPS time=enabled from defaults
 * Verify flash verification
 * Improved Flash compatibility for linux / OSX
 * Resolve "disconnected" when connected 
-
-### Completed and released 1.7.1.2 and earlier:
 * RSSI unable to save above 10
 * Program HEX from GUI - local hexfile
 * Program HEX from GUI - download from web
