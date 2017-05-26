@@ -2,6 +2,8 @@ Enhancement requests for future releases:
 
 ***
 
+Auto re-calibrate home and altitude - GPSOSD 
+
 Select RC type in GUI
 
 Add output pin support - based upon RC data
