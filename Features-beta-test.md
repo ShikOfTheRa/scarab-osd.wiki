@@ -16,5 +16,7 @@ R1.7.X:
 - BUG    - APM/PIXHAWK inconsistent home altitude setting
 - OSD    - BETAFLIGHT/CLEANFLIGHT voltage meter amendments to support changes
 - OSD    - FAILSAFE display for FC supporting it via MSP. Different to RTH
+- OSD    - AUTOSUMMARY - only display values which are not zero
+- OSD    - DEBUG screen available in OSD menu
 
 
