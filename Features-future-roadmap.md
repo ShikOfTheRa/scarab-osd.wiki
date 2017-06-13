@@ -2,9 +2,7 @@ Enhancement requests for future releases:
 
 bug: GUI horizon toggle may be incorrect
 
-cleanflight should use betaflight
 
-betaflight current sensor no longer working
 ***
 
 Auto re-calibrate home and altitude - GPSOSD 
