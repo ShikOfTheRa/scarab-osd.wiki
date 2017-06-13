@@ -13,5 +13,8 @@ Summary of changes in test releases since last main release:
 
 R1.7.X:
 - BUG    - APM/PIXHAWK channel re-ordering
+- BUG    - APM/PIXHAWK inconsistent home altitude setting
 - OSD    - BETAFLIGHT/CLEANFLIGHT voltage meter amendments to support changes
+- OSD    - FAILSAFE display for FC supporting it via MSP. Different to RTH
+
 
