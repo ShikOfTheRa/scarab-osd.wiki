@@ -1,17 +1,16 @@
 This page contains details of work outstanding to improve support for APM 
 
 Shiki actions:
-* Specify TEXT as default for MAVLINK modes
 
 
 Outstanding requests:
 
-* Airspeed (vs Groundspeed?)
+* Airspeed (vs Groundspeed?) Update: Choose one or other in config
 * Windspeed
 * Wind direction
 * Waypoint direction
 * Distance to current Waypoint
-* Climb/Descent rate
+* Climb/Descent rate Update: This is available as a slider icon 
 * Review use of baro / gps alt. GPS alt always used
 
 Partially complete:
@@ -19,6 +18,9 @@ Partially complete:
 * Efficiency-Glide range (https://github.com/night-ghost/minimosd-extra/blob/master/wiki/Pan_efficiency.md)
 * Percent battery used (capacity is set in the FC setup)
 
+Complete:
+* Specify TEXT as default for MAVLINK modes 
+* Additional Modes supported as below
 
 Plane flight modes completion status-
 * CIRCLE
