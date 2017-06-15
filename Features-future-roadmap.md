@@ -19,8 +19,9 @@ Display GPS max instead of BARO max at end of flight summary
 
 Fast start - Autodetect MAX ready or timeout
 
+GPS time for UBLOX
 
-
+HDOP for UBLOX
 
 Select RC type in GUI
 
