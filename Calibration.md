@@ -46,6 +46,13 @@ NOTE: if use a hardware sensor connected to teh Flight Controller, then ALL adju
   1. Fly a complete battery and note the total mah used on the OSD and put back into the battery by your charger
   1. The correct amp adjust = old amp adjust `*` charger mah used / OSD mah used
 
+**Use flight controller method - Current sensor connected directly to flight controller
+  1. Select Use Flight Controller Amperage
+  1. Save settings - Click "WRITE" to save settings to OSD
+  1. Calibrate current sensor according to flight controller firmware documentation. (ie. Cleanflight / Betaflight)
+NOTE: If using a hardware sensor connected to the Flight Controller, then ALL adjustments beyond the defaults shown above are made on the FC.
+
+
 **Save settings**
   Click "WRITE" to save settings to OSD
 
