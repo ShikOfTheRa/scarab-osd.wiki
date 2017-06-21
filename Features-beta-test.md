@@ -18,5 +18,6 @@ R1.7.X:
 - OSD    - FAILSAFE display for FC supporting it via MSP. Different to RTH
 - OSD    - AUTOSUMMARY - only display values which are not zero
 - OSD    - DEBUG screen available in OSD menu
+- OSD    - DISPLAYCLIMBRATE Display option for climb rate value
 
 
