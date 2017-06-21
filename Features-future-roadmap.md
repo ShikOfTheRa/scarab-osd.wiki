@@ -61,8 +61,6 @@ Flight path vector
 
 Navigation mode layout
 
-Climb rate alarm
-
 Implement more descriptive "help" text within confih.h
 
 Improve icon buttons
