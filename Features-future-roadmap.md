@@ -55,8 +55,6 @@ Additional AHI layouts - multiple pitch angles
 
 Fresnel warning indicator
 
-Display option for climb rate value instead of vario slider
-
 pitch / roll angles alarm
 
 Flight path vector
