@@ -2,26 +2,12 @@ Enhancement requests completed and available for testing SINCE LAST FULL RELEASE
 
 ***
 
-NOTE: This contains important bugfixes that may impact previous beta test releases  
- 
-NOTE: Users of test releases are strongly encouraged to update.  
+An Audio Vario can be added to the OSD by connecting a simple circuit to one of the pins and coupling it up to one of the pins such as RSSI. Any unused digital output pin can be used. This can then be connected directly to the VTX audio input. The capacitor may not be required dependent upon the input of the VTX.
 
-NOTE: This is release for testers / early adopters of changes. It has not undergone extensive testing  
-
-
-Summary of changes in test releases since last main release:
-
-R1.7.X:
-- BUG    - APM/PIXHAWK channel re-ordering
-- BUG    - APM/PIXHAWK inconsistent home altitude setting
-
-- OSD    - BETAFLIGHT/CLEANFLIGHT voltage meter amendments to support changes
-- OSD    - FAILSAFE display for FC supporting it via MSP. Different to RTH
-- OSD    - AUTOSUMMARY - only display values which are not zero
-- OSD    - DEBUG screen available in OSD menu
-- OSD    - Climb rate values can be displayed instead of graphical slider
-- OSD    - Climb rate alarm
-- OSD    - Audio Vario using FC baro or GPS. Requires circuit connected to RSSI pin
+As this is rarely used functionality, to add this will require editing of config.h and uploading to the OSD using Arduino
+Review Audio Vario / climbrate Settings section in config.h for enabling and user configurable settings
+  
+//#define AUDIOVARIO A3                // Enable this for audio vario on RSSI pin A3
 
 ![MWOSD audio vario circuit](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20audio%20vario%20circuit.PNG)
 
