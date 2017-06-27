@@ -1,4 +1,4 @@
-Enhancement requests completed and available for testing SINCE LAST FULL RELEASE:
+GPS or FC BARO based Audio Vario
 
 ***
 
