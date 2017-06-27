@@ -6,8 +6,7 @@ An Audio Vario can be added to the OSD by connecting a simple circuit to one of 
 
 As this is rarely used functionality, to add this will require editing of config.h and uploading to the OSD using Arduino
 Review Audio Vario / climbrate Settings section in config.h for enabling and user configurable settings
-  
-//#define AUDIOVARIO A3                // Enable this for audio vario on RSSI pin A3
+ 
 
 ![MWOSD audio vario circuit](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20audio%20vario%20circuit.PNG)
 
