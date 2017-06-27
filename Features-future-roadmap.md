@@ -25,6 +25,8 @@ HDOP for UBLOX
 
 Select RC type in GUI
 
+Thermal Assistant
+
 Add output pin support - based upon RC data
 
 Add support for MSP_API_VERSION / display on home page
