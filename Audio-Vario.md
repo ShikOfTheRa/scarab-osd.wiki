@@ -10,7 +10,9 @@ Review Audio Vario / climbrate Settings section in config.h for enabling and use
 
 ![MWOSD audio vario circuit](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20audio%20vario%20circuit.PNG)
 
-
+Choices of operation are:
+AUDIOVARIO - no additional hardware. Uses FC BARO or GPS. Typically 2 updates per second for FC. 10 for GPS
+KKAUDIOVARIO - which uses an I2C MS5611 pressure sensor. Very fast and accurate. 50 updates per second
 
 
 
