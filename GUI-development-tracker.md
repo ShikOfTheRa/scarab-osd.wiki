@@ -1,16 +1,15 @@
 ### To Do for next release:
 
 
-### Wishlist:
+### Wishlist (Not in any order!):
+* Revised select firmware download. Maybe Board>firmware>version. Discuss options with Gary to make easy to manage 
 * Drag / Drop for display elements elements
-* Load settings default to my documents. Save defaults to downloads. users are not aware / missing the popup text 
+* Load settings default to my documents. Save defaults to downloads. Users are not aware / missing the popup text 
 * Autodetect changes in comm ports. SO can plug in USB without restarting app. Users not realising 
 * Add save ALL layout button 
 * Re-add Add new layout
 * HUD sidebar height/width
-* Read hex from OSD 
 * Option to distribute standalone with one off activation code (Developer free issue / Buy via paypal)
-* Gary interested in clickout to url for sponsors
 
 
 ### Completed in development pending release:
