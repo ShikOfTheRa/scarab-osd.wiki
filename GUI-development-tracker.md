@@ -10,6 +10,8 @@
 * Re-add Add new layout
 * HUD sidebar height/width
 * Option to distribute standalone with one off activation code (Developer free issue / Buy via paypal)
+* if blank, set com speed to 115k
+* 
 
 
 ### Completed in development pending release:
