@@ -1,3 +1,8 @@
+0 How do I troubleshoot connectivity issues
+  * https://github.com/ShikOfTheRa/scarab-osd/wiki/Troubleshooting-Connectivity
+
+---
+
 1 How do I use OSD / smart switch / Screen switching
   * There are 2 methods - using a RC channel (1-8) or by using OSD SWITCH if the FC supports it.
   * Select which method on the GUI
