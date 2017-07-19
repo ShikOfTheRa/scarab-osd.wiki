@@ -23,6 +23,8 @@ Troubleshooting : PKT - count of valid packets of data received per second.
   * This usually means everything is working correctly. 
   * It does not mean it is receiving all the information required for all features.
 
-
+NOTE: OSD must also be configured for the correct device it is connected to.
+  * enable both //DEBUG 4 and //APM if using a MAVLINK based Flight Controller. 
+  * The default one within firmware flasher is for MSP based systems only. 
 ---
 
