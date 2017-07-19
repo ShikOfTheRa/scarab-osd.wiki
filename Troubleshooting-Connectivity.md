@@ -8,7 +8,7 @@ DEBUG display paprmaters
   * Loop  - Number of times the OSD runs its routines per second.
   * RX    - Number of bytes received on serial port per second.
   * PKT   - Number of valid data packets of data received per second.
-  * MEM   - Developer value - amount of free memory available.   
+  * MEM   - Developer value - amount of free volatile memory available. Not Program memory.   
 
 ---
 
