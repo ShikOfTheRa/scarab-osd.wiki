@@ -2,12 +2,13 @@ DEBUG display paprmaters
   * RC    - RC channels PPM Value. 1500 means probably not receiving any data.
   * ANAL  - Analog input values in order of BAT1/BAT2/AMPS/RSSI/TEMP.
   * PWM   - PWM input values in order of RSSI / AEROMAX OSD PPM input.
-  * D0-D4 - Developer debug test values.
+  * D0-D4 - Developer value - test values.
   * SAT   - Number of satellites received.
   * ARM   - Armed status. 
   * Loop  - Number of times the OSD runs its routines per second.
   * RX    - Number of bytes received on serial port per second.
   * PKT   - Number of valid data packets of data received per second.
+  * MEM   - Developer value - amount of free memory available.   
 
 ---
 
