@@ -2,6 +2,25 @@ Enhancement by product release:
 
 ---
 
+Interim patch update improvements for `R1.7.2`:-
+
+- BUG    - APM/PIXHAWK channel re-ordering
+- BUG    - APM/PIXHAWK inconsistent home altitude setting
+- BUG    - Amperage not working whaen using Amperage via FC, Vlotage via OSD
+
+- OSD    - PX4 support
+- OSD    - BETAFLIGHT/CLEANFLIGHT voltage meter amendments to support changes
+- OSD    - FAILSAFE display for FC supporting it via MSP. Different to RTH
+- OSD    - AUTOSUMMARY - only display values which are not zero
+- OSD    - DEBUG screen available in OSD menu
+- OSD    - Climb rate values can be displayed instead of graphical slider
+- OSD    - Climb rate alarm
+- OSD    - Audio Vario using FC baro or GPS. Requires circuit connected to RSSI pin
+- OSD    - Audio Vario using MS5611 baro I2C. Same as KK VARIO. Requires circuit connected to RSSI pin
+- OSD    - AHI manipulation options - invert
+
+---
+
 Key Improvements for `R1.7`:-
 
  * GUI    - Introduction of new Chrome GUI
