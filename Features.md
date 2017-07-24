@@ -7,7 +7,6 @@ Interim patch update improvements for `R1.7.2`:-
  * BUG    - APM/PIXHAWK channel re-ordering
  * BUG    - APM/PIXHAWK inconsistent home altitude setting
  * BUG    - Amperage not working whaen using Amperage via FC, Vlotage via OSD
-
  * OSD    - PX4 support
  * OSD    - BETAFLIGHT/CLEANFLIGHT voltage meter amendments to support changes
  * OSD    - FAILSAFE display for FC supporting it via MSP. Different to RTH
