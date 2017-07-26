@@ -1,4 +1,4 @@
-GPS or FC BARO based Audio Vario
+GPS / FC BARO / KapateinKuk Audio Vario
 
 ***
 
