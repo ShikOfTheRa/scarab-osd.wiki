@@ -1,22 +1,22 @@
-##Hardware connectivity
+## Installing and configuring OSD firmware
 
-[APM/PIXHAWK/MAVLINK connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20MINIM%20for%20APM%20PIXHAWK%20pinout.jpg)
+* Download the [Chrome configurator GUI](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf)
+* Connect OSD via USB and install any drivers necessary 
+* Select Com port
+* Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware"
+* Click "Flash FW" button 
+* Select correct baud rate
+* TAKE NOTE: Default baud is 115200. For APM/PX4/MAVLINK it is 57600
+* Click "Connect" icon and amend settings as you require
+* OSD will require fonts to be uploaded from GUI 
+ 
+***
+## QGroundControl - PX4 - Configure the MAVLINK settings
+  * Connect to QGroundControl
+  * Set SYS_COMAPNION to OSD mode  (57600 baud, 8N1)
 
 ***
-##Installing and configuring 
-See wiki guides for general installation instructions
-
-***
-## APM/PIXHAWK/MAVLINK specific configuration - config.h file
-### Select the GPS chip type by removing the comments:
-* //#define PIXHAWK or //#define APM
-
-### Select the aircraft type:
-* //#define ROTORCRAFT
-* //#define FIXEDWING
-
-
-## Configure the MAVLINK settings
+## Mission Planner - APM - Configure the MAVLINK settings
   * Connect to Mission Planner
   * Go to config/tuning
   * Locate parameters in parameter list
@@ -43,8 +43,7 @@ If you are connecting OSD to telemetry 2 port:
   * SR2_RC_CHAN, 5 ( 5hz for radio input or radio output data )
 
 Notes: 
-  * 57600 is default serial buad rate recommended when selecting APM / PIXHAWK in config.h
-  * Baud rate in OSD and APM/PIXHAWK must match.
+  * 57600 is default serial buad rate recommended when selecting APM / PX4 in config.h
+  * Baud rate in OSD and APM/PX4 must match
   * Always try 57600 and 115200 if no data
-  * Use debug screen to verify: RX > 0 means there is data. PKT > 0 means there is valid data.
-  * If no valid data, likely incorrect baud rate
+  * GUI emulator currently only supports MSP - not MAVLINK
