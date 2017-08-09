@@ -15,7 +15,7 @@ Installing MWOSD onto your hardware - for standard installations
 ***
 
 Installing MWOSD onto your hardware - for custom installations
-* Download [MW OSD software](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md) of your choice.
+* Download [MW OSD source code software zip](https://github.com/ShikOfTheRa/scarab-osd/releases) of your choice.
 * Download [Arduino](http://arduino.cc/en/Main/Software) (1.6.5 is build version)
 * Download the [Chrome configurator GUI](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf)
 * Connect OSD via USB and install any drivers necessary 
@@ -29,14 +29,14 @@ Installing MWOSD onto your hardware - for custom installations
 
 Configuring MWOSD
 * Select correct com port and baud rate
-* Default baud is 115200. For APM/PIXHAWK it is 57600
+* Default baud is 115200. For APM/PX4/MAVLINK it is 57600
 * Connect and amend settings as you require.
 * OSD will require fonts to be uploaded from GUI 
  
 ***
 
 Software links 
-* MOWOSD firmware for custom installs is available [here](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md)
+* MOWOSD source code for custom installs is available [here](https://github.com/ShikOfTheRa/scarab-osd/releases)
 * MWOSD GUI configurator is available [here](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf?hl=en)
 * Arduino IDE is available available [here](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
  
