@@ -1,5 +1,8 @@
 ### To Do for next release:
 
+### Reported BUG list:
+GUI says 115k, but does not work until set to something else and change back
+
 
 ### Wishlist (Not in any order!):
 * Revised select firmware download. Maybe Board>firmware>version. Discuss options with Gary to make easy to manage 
@@ -11,7 +14,7 @@
 * HUD sidebar height/width
 * Option to distribute standalone with one off activation code (Developer free issue / Buy via paypal)
 * if blank, set com speed to 115k
-* 
+* Option to load current OSD settings into GUI and save to disk
 
 
 ### Completed in development pending release:
