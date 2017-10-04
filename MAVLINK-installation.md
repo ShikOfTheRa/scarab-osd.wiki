@@ -47,3 +47,9 @@ Notes:
   * Baud rate in OSD and APM/PX4 must match
   * Always try 57600 and 115200 if no data
   * GUI emulator currently only supports MSP - not MAVLINK
+
+
+***
+## Common GUI settings
+  * For Voltage from Flight Controller set "Use Flight Controller" on GUI voltage tab.
+  * For RSSI from Flight Controller set "Use Flight Controller" on GUI RSSI tab.
