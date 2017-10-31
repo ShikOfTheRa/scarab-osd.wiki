@@ -77,6 +77,8 @@ Use aernotautical units - knots - speed, nautical miles - distance, feet - altit
 
 Servo config page for fixedwing
 
+Platformio migration from "." to "-"
+
 
 
 Code quality:
