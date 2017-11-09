@@ -15,6 +15,8 @@ R1.7.X:
 - BUG    - APM/PIXHAWK channel re-ordering
 - BUG    - APM/PIXHAWK inconsistent home altitude setting
 - BUG    - Amperage not working whaen using Amperage via FC, Vlotage via OSD
+- BUG    - Amperage alarm incorrect when using OSD mAh AND have it enabled on FC at same time
+- BUG    - GPS OSD can lock up in rare case where it receives an invalid packet of zero length payload
 
 - OSD    - PX4 support
 - OSD    - BETAFLIGHT/CLEANFLIGHT voltage meter amendments to support changes
