@@ -230,7 +230,7 @@ HARAKIRI USERS - ensure protocol set as follows:
   
 ---
 30 Unable to load MWOSD GUI configurator from the google chrome store
-  * Unfortunately Google has not made its services available in your country. The following approach can be used to make it appear that you are in another country.
+  * Unfortunately Google has not made its services available in your country. The following approach can be used to make it appear that you are in another country. https://www.virtualpilot.co.uk/index.php?route=product/product&path=62&product_id=53
   * Download TunnelBear from the Google Chrome Store. 
   * Launch the app and create an account.
   * You'll see the switch to turn TunnelBear on and a map of the world. Simply tap a tunnel anywhere on the globe (suggest US) and wait for the bear to tunnel its way there.
@@ -241,11 +241,17 @@ Note : Upgrades may require you to re-run TunnelBear
 
 ---
 31 Can I use Paypal to pay for configurator
-  * At some point in the future we hope to have an option for direct support of PayPal
   * For now, this is a decision by Google which does allow in some countries. 
-  * Check here to add paypal: https://support.google.com/payments/answer/6220309?hl=en
+  * Alternative MAC and WIndows client - https://www.virtualpilot.co.uk/index.php?route=product/product&path=62&product_id=53
 ---
-
+31 Unable to connect with GUI
+  * Ensure you have correct baud rate set. Typically 56k for MAvlink/PX4/APM an 115k for all others
+  * Try changing baud rate to something else then back again
+  * Ensure nothing else connected at the same time
+  * Disconnect OSD, reconnect and try closing and restarting APP
+  * After launching app try waiting 30 seconds before clicking connect
+  * Ensure TX/RX are connected correctly
+---
   
 ---
 SPECIAL NOTE - POWER ISSUES  
