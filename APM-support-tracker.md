@@ -5,7 +5,7 @@ Shiki actions:
 
 Outstanding requests:
 
-* Airspeed (vs Groundspeed?) Update: Choose one or other in config
+* Airspeed (vs Groundspeed?) Update: Choose one or other in config. Both ready for next release
 * Windspeed
 * Wind direction
 * Waypoint direction
