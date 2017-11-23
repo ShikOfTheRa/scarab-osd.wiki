@@ -21,5 +21,6 @@ BETAFLIGHT, CLEANFLIGHT and iNAV options in releases of MWOSD from November 2017
 
 To test you can enter MWOSD menu and find the one titled FC configuration. Follow the instructions on screen and if FC configuration is available you the MWOSD menu will close and you will enter the FC CMS 
 
+You can also enter directly from TX when not armed by using `MID THROTTLE + FULL PITCH + LEFT YAW`
 
 
