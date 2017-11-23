@@ -1,6 +1,6 @@
-# CMS Guide (Flight Controller Configuration Menu System)
+# Flight Controller Configuration Menu System
 
-Recent releases of Betaflight, Cleanflight and iNav flight controller (FC) firmware have a Configuration Menu System that allow access to many of the configurable items that are not available directly through MWOSD. 
+Recent releases of Betaflight, Cleanflight and iNav flight controller firmware have a Configuration Menu System (CMS)that allow access to many of the configurable items that are not available directly through MWOSD. 
 
 
 ## FC configuration
