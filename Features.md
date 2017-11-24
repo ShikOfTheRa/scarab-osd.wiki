@@ -2,6 +2,20 @@ Enhancement by product release:
 
 ---
 
+Interim patch update improvements for `R1.7.3`:-
+
+* OSD    - iNAV – access FC settings from menus if FC supports CMS
+* BUG    - PX4 channel and rssi re-assignments
+* BUG    - GPS Ublox rare case bugfix
+* BUG    - alarms from FC when not used bugfix
+* BUG    - Audiovario sometimes stay one when should be off
+* OSD    - allow max and total distances together
+* OSD    - additional config.h options for GPSOSD users
+* DEV    - VTX support for testing
+* GUI    - More pre-compiled options for GUI users
+
+---
+
 Interim patch update improvements for `R1.7.2`:-
 
  * BUG    - APM/PIXHAWK channel re-ordering
