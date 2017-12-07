@@ -7,7 +7,7 @@ Completed in dev:-
 * OSD    - GPSOSD – Amended landing criteria. config.h options available
 * OSD    - GPSOSD – Improved startup status
 * BUG    - 
-
+* CODE   - Significant memory improvements
 ---
 Planned for next release:
 * bug: GUI horizon toggle may be incorrect
@@ -51,13 +51,9 @@ Not yet planned:
 * Use aernotautical units - knots - speed, nautical miles - distance, feet - altitude
 * Servo config page for fixedwing
 * Platformio migration from "." to "-"
-
-
-
-Code quality:
-* Tidy up float calcs
-* Generally review and improve code quality
-* Memory improvements
+* Code quality - Tidy up float calcs
+* Code quality - General review
+* Code quality - Memory improvements
  
 ---
  
