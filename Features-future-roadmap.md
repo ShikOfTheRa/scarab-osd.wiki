@@ -13,6 +13,8 @@ Planned for next release:
 * BUG    - GUI horizon toggle may be incorrect
 * Descriptive character font for for heading / angle to home
 * Wind direction / speed indicator
+* Autocell selection on GUI
+* Improved first connect speed
 
 
 ---
