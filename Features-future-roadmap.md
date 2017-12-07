@@ -10,7 +10,7 @@ Completed in dev:-
 * CODE   - Significant memory improvements
 ---
 Planned for next release:
-* bug: GUI horizon toggle may be incorrect
+* BUG    - GUI horizon toggle may be incorrect
 * Descriptive character font for for heading / angle to home
 * Wind direction / speed indicator
 
