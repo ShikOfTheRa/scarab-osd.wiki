@@ -5,15 +5,32 @@ bug: GUI horizon toggle may be incorrect
 
 ***
 
-TRAVIS latest
+---
 
-Auto re-calibrate home and altitude - GPSOSD 
+Completed in dev:-
+
+* OSD    - GPSOSD – Auto re-calibrate home and altitude
+* OSD    - GPSOSD – Improved accuracy for home altitude / location setting
+* OSD    - GPSOSD – Amended landing criteria. config.h options available
+* OSD    - GPSOSD – Improved startup status
+
+
+* BUG    - 
+
+
+Planned for next release:
+Descriptive character font for for heading / angle to home
+Wind direction / speed indicator
+
+
+
+Not yet planned:
 
 Amend BF/CF support for MSP changes https://github.com/ShikOfTheRa/scarab-osd/pull/410
 
 Support for displaying PID RPW values for in flight tuning
 
-Descriptive character font for for heading / angle to home
+
 
 Display GPS max instead of BARO max at end of flight summary
 
@@ -37,13 +54,9 @@ Adjustable ranges for activating layouts
 
 LTM - add ability to generate GPS heading data.
 
-Code improvement - AHI memeory and performance
-
-Wind direction indicator / Highlight on compass
-
 FRSY implemenation for receiver side OSD
 
-I2C master support for direct compass, baro, acc hardware support.
+I2C master support for direct compass, acc hardware support.
 
 FRSKY telemetry support 
 
