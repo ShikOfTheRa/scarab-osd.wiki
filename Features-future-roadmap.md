@@ -1,24 +1,17 @@
 Enhancement requests for future releases:
 
-bug: GUI horizon toggle may be incorrect
-
-
-***
-
 ---
-
 Completed in dev:-
 
 * OSD    - GPSOSD – Auto re-calibrate home and altitude
 * OSD    - GPSOSD – Improved accuracy for home altitude / location setting
 * OSD    - GPSOSD – Amended landing criteria. config.h options available
 * OSD    - GPSOSD – Improved startup status
-
-
 * BUG    - 
 
 ---
 Planned for next release:
+* bug: GUI horizon toggle may be incorrect
 * Descriptive character font for for heading / angle to home
 * Wind direction / speed indicator
 
