@@ -15,12 +15,14 @@ Planned for next release:
 * Wind direction / speed indicator
 * Autocell selection on GUI
 * Improved first connect speed
+* Lost model display
 
 
 ---
 
 
 Not yet planned:
+* menu access from GPSOSD
 * Amend BF/CF support for MSP changes https://github.com/ShikOfTheRa/scarab-osd/pull/410
 * Support for displaying PID RPW values for in flight tuning
 * Display GPS max instead of BARO max at end of flight summary
