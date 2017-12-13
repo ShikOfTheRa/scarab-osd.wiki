@@ -2,6 +2,15 @@ Enhancement by product release:
 
 ---
 
+Improvements currently in test releases `R1.7.3.X`:-
+
+* OSD    - GPS OSD more accurate home setting
+* OSD    - GPS OSD improved startup status display
+* OSD    - GPS OSD improved home detection improvements
+* OSD    - Support for Holybro PDB
+
+---
+
 Interim patch update improvements for `R1.7.3`:-
 
 * OSD    - iNAV – access FC settings from menus if FC supports CMS
