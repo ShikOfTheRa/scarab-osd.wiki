@@ -22,7 +22,7 @@ These are accepted from Shikra in text areas only because he is dickslexic. Espe
 
 Anything goes, but with the exception of....
 Terse programming style. In my experience... wankers who are not team players and think they are better than others, are not open to change, keep knowledge to themselves and have no realisation of how others perceive them or their impact on the wider team. Not someone you would invite to a party :). Many do get to that stage and experiment with it. That's good and cool. 
-Practically it can make it difficult for humans who are code less frequently. MWOSD relies on those guys a lot. (Quote from our software dev mgr!)
+Practically it can make it difficult for humans who are code less frequently. MWOSD relies on those guys a lot. 
 Personally I like it - but only because it looks cool....
 And its OK for "for loops" and where I use it :)
 
