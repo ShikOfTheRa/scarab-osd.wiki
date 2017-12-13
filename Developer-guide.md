@@ -39,8 +39,8 @@ This may seem to hinder any advance, however the environment is to remain Arduin
 This is my reasoning:
 Overriding factor – most users / contributors are not professionals and Arduino brings a certain ease of installation and ability to amend.
 MultiWii moved – and code contributions all but stopped. It is now a dead project.
-KVOSD similarly moved and is in a similar position.
-I don’t want MWOSD. It is now a dead project.
+KVOSD similarly moved and is in a similar position. It is now a dead project.
+I don’t want MWOSD to end up the same. developement will slow as its reached maturity, however improvements expecte dto continue of time.
 I like that people can use this project also as a way of learning and start hacking / tweaking and ultimately contributing
 
 If this were STM with enough memory where we could compile a single hex file and use a GUI /CLI like baseflight / cleanflight etc. then that would create a different answer. 
