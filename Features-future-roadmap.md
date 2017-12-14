@@ -1,19 +1,20 @@
 
 ---
-Completed in dev:-
-
+Completed and committed in main repository:-
 * OSD    - GPSOSD – Auto re-calibrate home and altitude
 * OSD    - GPSOSD – Improved accuracy for home altitude / location setting
 * OSD    - GPSOSD – Amended landing criteria. config.h options available
 * OSD    - GPSOSD – Improved startup status
-* BUG    - 
 * CODE   - Significant memory improvements
+
+---
+Completed and committed in main repository:-
+* Wind direction / speed indicator
 
 ---
 Planned for next release:
 * BUG    - GUI horizon toggle may be incorrect
 * Descriptive character font for for heading / angle to home
-* Wind direction / speed indicator
 * Autocell selection on GUI
 * Improved first connect speed
 * Lost model display
