@@ -10,6 +10,7 @@ Completed and committed in main repository:-
 ---
 Completed and committed in developement repository:-
 * Wind direction / speed indicator
+* OSD    - PX4/APM – Airspeed 
 
 ---
 Planned for next release:
@@ -22,7 +23,6 @@ Planned for next release:
 ---
 APM/PX4 development:-
 
-* Airspeed (vs Groundspeed?) Update: Choose one or other in config. Both ready for next release
 * Windspeed
 * Wind direction
 * Waypoint direction
