@@ -8,9 +8,10 @@ Completed and committed in main repository:-
 * CODE   - Significant memory improvements
 
 ---
-Completed and committed in developement repository:-
+Completed and committed in development repository:-
 * Wind direction / speed indicator
 * OSD    - PX4/APM – Airspeed 
+* OSD    - PX4/APM – Wind direction indicator 
 
 ---
 Planned for next release:
@@ -24,7 +25,6 @@ Planned for next release:
 APM/PX4 development:-
 
 * Windspeed
-* Wind direction
 * Waypoint direction
 * Distance to current Waypoint
 * Climb/Descent rate Update: This is available as a slider icon 
