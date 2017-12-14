@@ -23,13 +23,13 @@
 
  - [Released](/ShikOfTheRa/scarab-osd/wiki/Features)
  - [Beta test](/ShikOfTheRa/scarab-osd/wiki/Features-beta-test)
- - [Request Roadmap](/ShikOfTheRa/scarab-osd/wiki/Features-future-roadmap)
- - [APM Development](/ShikOfTheRa/scarab-osd/wiki/APM-support-tracker)
  - [CMS](/ShikOfTheRa/scarab-osd/wiki/FC-CMS)
 
 
 # Contributing
 
  - [Developer guide](/ShikOfTheRa/scarab-osd/wiki/Developer-guide)
+ - [Request Roadmap](/ShikOfTheRa/scarab-osd/wiki/Features-future-roadmap)
+ - [APM Development](/ShikOfTheRa/scarab-osd/wiki/APM-support-tracker)
  - [Credits](/ShikOfTheRa/scarab-osd/wiki/Credits)
  - [Donations](/ShikOfTheRa/scarab-osd/wiki/Donating)
