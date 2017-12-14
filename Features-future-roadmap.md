@@ -12,6 +12,8 @@ Completed and committed in development repository:-
 * Wind direction / speed indicator
 * OSD    - PX4/APM – Airspeed 
 * OSD    - PX4/APM – Wind direction indicator 
+* OSD    - PX4/APM - defaults to text mode for MAVLINK modes 
+* OSD    - PX4/APM - key MAVLINK modes supported 
 
 ---
 Planned for next release:
@@ -39,45 +41,45 @@ Complete:
 * Specify TEXT as default for MAVLINK modes 
 * Additional Modes supported as below
 
-Plane flight modes completion status-
-* CIRCLE
-* STABILIZE
-* TRAINING
-* ACRO
-* FBWA
-* FBWB
-* CRUISE
-* AUTOTUNE
-* Auto
-* RTL
-* Loiter
-* AVOID_ADSB - Requires adding
-* Guided
-* QSTABILIZE - Requires adding
-* QHOVER - Requires adding
-* QLOITER - Requires adding
-* QLAND - Requires adding
-* Stabilize - duplicate?
+Supported flight modes - fixedwing-
+* CIRCLE        - YES
+* STABILIZE     - YES
+* TRAINING      - YES
+* ACRO          - YES
+* FBWA          - YES
+* FBWB          - YES
+* CRUISE        - YES
+* AUTOTUNE      - YES
+* Auto          - YES
+* RTL           - YES
+* Loiter        - YES
+* AVOID_ADSB    - NO
+* Guided        - YES
+* QSTABILIZE    - NO
+* QHOVER        - NO
+* QLOITER       - NO
+* QLAND         - NO
+* STABIKIZE2    - NO
 
-Copter flight modes completion status:
-* Acro
-* AltHold
-* Auto
-* Guided
-* Loiter
-* RTL
-* Circle
-* Land
-* Drift
-* Sport
-* Flip
-* AutoTune
-* PosHold
-* Brake - Requires adding
-* Throw - Requires adding
-* Avoid_ADSB - Requires adding
-* Guided_NoGPS - Requires adding
-* QRTL - Requires adding
+Supported flight modes - rotorcraft-
+* Acro          - YES
+* AltHold       - YES
+* Auto          - YES
+* Guided        - YES
+* Loiter        - YES
+* RTL           - YES
+* Circle        - YES
+* Land          - YES
+* Drift         - YES
+* Sport         - YES
+* Flip          - YES
+* AutoTune      - YES
+* PosHold       - YES
+* Brake         - NO
+* Throw         - NO
+* Avoid_ADSB    - NO
+* Guided_No GPS - NO
+* QRTL          - NO
 
 ---
 Not yet planned:
