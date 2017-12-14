@@ -29,7 +29,6 @@
 # Contributing
 
  - [Developer guide](/ShikOfTheRa/scarab-osd/wiki/Developer-guide)
- - [Request Roadmap](/ShikOfTheRa/scarab-osd/wiki/Features-future-roadmap)
- - [APM Development](/ShikOfTheRa/scarab-osd/wiki/APM-support-tracker)
+ - [Development Roadmap](/ShikOfTheRa/scarab-osd/wiki/Features-future-roadmap)
  - [Credits](/ShikOfTheRa/scarab-osd/wiki/Credits)
  - [Donations](/ShikOfTheRa/scarab-osd/wiki/Donating)
