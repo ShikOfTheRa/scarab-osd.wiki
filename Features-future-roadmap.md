@@ -37,10 +37,6 @@ Partially complete:
 * Efficiency-Glide range (https://github.com/night-ghost/minimosd-extra/blob/master/wiki/Pan_efficiency.md)
 * Percent battery used (capacity is set in the FC setup)
 
-Complete:
-* Specify TEXT as default for MAVLINK modes 
-* Additional Modes supported as below
-
 Supported flight modes - fixedwing-
 * CIRCLE        - YES
 * STABILIZE     - YES
