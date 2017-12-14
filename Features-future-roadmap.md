@@ -8,7 +8,7 @@ Completed and committed in main repository:-
 * CODE   - Significant memory improvements
 
 ---
-Completed and committed in main repository:-
+Completed and committed in developement repository:-
 * Wind direction / speed indicator
 
 ---
