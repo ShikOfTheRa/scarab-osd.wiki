@@ -26,7 +26,7 @@ Planned for next release:
 * Improved first connect speed
 * Lost model display
 * Review use of mag / gps heading in fixedwing GPS always used. Could enable wind indicator
-
+* HDOP for UBLOX
 ---
 APM/PX4 development:-
 
@@ -89,7 +89,6 @@ Not yet planned:
 * Display GPS max instead of BARO max at end of flight summary
 * Fast start - Autodetect MAX ready or timeout
 * GPS time for UBLOX
-* HDOP for UBLOX
 * Select RC type in GUI
 * Thermal Assistant
 * Sonar Altitude 
