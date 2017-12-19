@@ -252,6 +252,21 @@ Note : Upgrades may require you to re-run TunnelBear
   * After launching app try waiting 30 seconds before clicking connect
   * Ensure TX/RX are connected correctly
 ---
+32 Google chrome app version / PC app version / Google store close - what is the difference 
+  * For functionality there is no difference between the two
+  * The same codebase is used. Simply different compiler to produce app
+  * There is no requirement to purchase both
+  * Google indicate they will provide an environment to run chrome apps standalone before store is closed
+  * Google chrome is currently the preferred as it includes auto update
+  * Google advise chrome store will remain until able to run apps standalone
+  * When google chrome store closes we will transition users to PC app
+  * There is no requirement to pay again when users are transferred 
+
+
+
+ 
+
+---
   
 ---
 SPECIAL NOTE - POWER ISSUES  
