@@ -25,6 +25,7 @@ Planned for next release:
 * Autocell selection on GUI
 * Improved first connect speed
 * Lost model display
+* Review use of mag / gps heading in fixedwing GPS always used. Could enable wind indicator
 
 ---
 APM/PX4 development:-
