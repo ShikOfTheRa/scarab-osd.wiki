@@ -83,6 +83,7 @@ Supported flight modes - rotorcraft-
 
 ---
 Not yet planned:
+* ALT options - bar / gps / asl /agl
 * menu access from GPSOSD
 * Amend BF/CF support for MSP changes https://github.com/ShikOfTheRa/scarab-osd/pull/410
 * Support for displaying PID RPW values for in flight tuning
