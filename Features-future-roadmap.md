@@ -5,6 +5,7 @@ Completed and committed in main repository:-
 * OSD    - GPSOSD – Improved accuracy for home altitude / location setting
 * OSD    - GPSOSD – Amended landing criteria. config.h options available
 * OSD    - GPSOSD – Improved startup status
+* OSD    - MASKGPSLOCATION - display with major digits masked "XXX.DDDDDDD" still find missing aircraft
 * BUG    - MAVLINK incorrect distance calculation
 * CODE   - Significant memory improvements
 
