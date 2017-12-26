@@ -109,6 +109,7 @@ Not yet planned:
 * pitch / roll angles alarm
 * Flight path vector
 * Navigation mode layout
+* RSSI from CH - GUI
 * Implement more descriptive "help" text within confih.h
 * Improve icon buttons
 * Improved heading / pitch& roll graphics 
