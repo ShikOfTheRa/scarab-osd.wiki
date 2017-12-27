@@ -1,13 +1,14 @@
 
 ---
 Completed and committed in main repository:-
-* OSD    - GPSOSD – Auto re-calibrate home and altitude
-* OSD    - GPSOSD – Improved accuracy for home altitude / location setting
-* OSD    - GPSOSD – Amended landing criteria. config.h options available
-* OSD    - GPSOSD – Improved startup status
+* OSD    - GPSOSD – Auto re-calibrate home and altitude whilst waiting launch
+* OSD    - GPSOSD – Improved accuracy for home location setting
+* OSD    - GPSOSD – Improved accuracy for home altitude setting
+* OSD    - GPSOSD – Amended config.h - more options available
+* OSD    - GPSOSD – Improved startup status indication
+* OSD    - Support for Holybro PDB
 * OSD    - MASKGPSLOCATION - display with major digits masked "XXX.DDDDDDD" still find missing aircraft
 * BUG    - MAVLINK incorrect distance calculation
-* CODE   - Significant memory improvements
 
 ---
 Completed and committed in development repository:-
@@ -16,6 +17,17 @@ Completed and committed in development repository:-
 * OSD    - PX4/APM – Wind direction indicator 
 * OSD    - PX4/APM - defaults to text mode for MAVLINK modes 
 * OSD    - PX4/APM - key MAVLINK modes supported 
+* FONT   - Updated home arrow
+* FONT   - new direction / wind indicator arrow
+* FONT   - added home angle indicator icon
+* FONT   - added heading angle indicator icon
+* FONT   - added air speed indicator icon
+* FONT   - added ground speed indicator icon
+* FONT   - added max speed/alt/distance indicator icon
+* FONT   - updated efficiency indicator icon
+* FONT   - updated throttle indicator icon
+* FONT   - pitch / roll indicator icons
+* FONT   - added HDOP indicator icons
 
 ---
 Planned for next release:
