@@ -33,8 +33,6 @@ Completed and committed in development repository:-
 Planned for next release:
 * BUG    - GUI horizon toggle may be incorrect
 * BUG    - GUI emulator GPS heading may be incorrect
-* Descriptive character font for for heading / angle to home
-* Descriptive character font for for air/groundspeed
 * Autocell selection on GUI
 * Improved first connect speed
 * Lost model display
