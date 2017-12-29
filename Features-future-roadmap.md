@@ -14,9 +14,10 @@ Completed and committed in main repository:-
 Completed and committed in development repository:-
 * Wind direction / speed indicator
 * OSD    - PX4/APM – Airspeed 
-* OSD    - PX4/APM – Wind direction indicator 
+* OSD    - Wind direction indicator 
 * OSD    - PX4/APM - defaults to text mode for MAVLINK modes 
 * OSD    - PX4/APM - key MAVLINK modes supported 
+* OSD    - HDOP display for GPSOSD  
 * FONT   - Updated home arrow
 * FONT   - new direction / wind indicator arrow
 * FONT   - added home angle indicator icon
@@ -37,7 +38,6 @@ Planned for next release:
 * Improved first connect speed
 * Lost model display
 * Review use of mag / gps heading in fixedwing GPS always used. Could enable wind indicator
-* HDOP for UBLOX
 ---
 APM/PX4 development:-
 
