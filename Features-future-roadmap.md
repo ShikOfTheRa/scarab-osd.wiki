@@ -17,6 +17,7 @@ Completed and committed in development repository:-
 * OSD    - Wind direction indicator 
 * OSD    - PX4/APM - defaults to text mode for MAVLINK modes 
 * OSD    - PX4/APM - key MAVLINK modes supported 
+* OSD    - PX4/APM - mavlink waypoint step added 
 * OSD    - HDOP display for GPSOSD  
 * FONT   - Updated home arrow
 * FONT   - new direction / wind indicator arrow
