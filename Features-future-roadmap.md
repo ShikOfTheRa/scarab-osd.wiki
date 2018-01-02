@@ -9,6 +9,8 @@ Completed and committed in main repository:-
 * OSD    - Support for Holybro PDB
 * OSD    - MASKGPSLOCATION - display with major digits masked "XXX.DDDDDDD" still find missing aircraft
 * BUG    - MAVLINK incorrect distance calculation
+* OSD    - added option to disable flight timer (set timer to 0)
+* BUG    - flight summary shown briefly in some scenarios. Stays until re-armed (MAVLINK) or 30 secs elapses (GPSOSD)
 
 ---
 Completed and committed in development repository:-
