@@ -21,6 +21,9 @@ Completed and committed in development repository:-
 * OSD    - PX4/APM - key MAVLINK modes supported 
 * OSD    - PX4/APM - mavlink waypoint step added 
 * OSD    - HDOP display for GPSOSD  
+* OSD    - can enable / configure autocell detect via GUI  
+* OSD    - improved connect from GUI  
+* OSD    - autodect BARO/MAG - uses GPS data for fixedwing. Can be enable din config.h
 * FONT   - Updated home arrow
 * FONT   - new direction / wind indicator arrow
 * FONT   - added home angle indicator icon
@@ -35,12 +38,8 @@ Completed and committed in development repository:-
 
 ---
 Planned for next release:
-* BUG    - GUI horizon toggle may be incorrect
-* BUG    - GUI emulator GPS heading may be incorrect
-* Autocell selection on GUI
 * Improved first connect speed
 * Lost model display
-* Review use of mag / gps heading in fixedwing GPS always used. Could enable wind indicator
 ---
 APM/PX4 development:-
 
