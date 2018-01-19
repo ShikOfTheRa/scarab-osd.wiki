@@ -1,12 +1,13 @@
 ## Installing and configuring OSD firmware
 
 * Download the [Chrome configurator GUI](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf)
+* Alternative [standalone client](https://www.virtualpilot.co.uk/index.php?route=product/category&path=62) 
 * Connect OSD via USB and install any drivers necessary 
 * Select Com port
 * Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware"
 * Click "Flash FW" button 
 * Select correct baud rate
-* TAKE NOTE: Default baud is 115200. For APM/PX4/MAVLINK it is 57600
+* **TAKE NOTE**: Default baud is 115200. For APM/PX4/MAVLINK it is 57600
 * Click "Connect" icon and amend settings as you require
 * OSD will require fonts to be uploaded from GUI 
  
@@ -53,3 +54,7 @@ Notes:
 ## Common GUI settings
   * For Voltage from Flight Controller set "Use Flight Controller" on GUI voltage tab.
   * For RSSI from Flight Controller set "Use Flight Controller" on GUI RSSI tab.
+  * For Amperage from Flight Controller set "Use Flight Controller" on GUI amperage tab.
+  * For Throttle data set Transmitter type on GUI other tab.(1.8 onwards).
+
+
