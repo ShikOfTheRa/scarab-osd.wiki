@@ -15,7 +15,7 @@
 ## QGroundControl - PX4 - Configure the MAVLINK settings
   * Connect to QGroundControl
   * Set SYS_COMAPNION to OSD mode  (57600 baud, 8N1)
-  * [PX4 documnetation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html)
+  * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html)
 
 ***
 ## Mission Planner - APM - Configure the MAVLINK settings
