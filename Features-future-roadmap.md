@@ -24,6 +24,10 @@ Completed and committed in development repository:-
 * OSD    - can enable / configure autocell detect via GUI  
 * OSD    - improved connect from GUI  
 * OSD    - autodect BARO/MAG - uses GPS data for fixedwing. Can be enable din config.h
+* OSD    - Add support for MSP_API_VERSION / display on home page
+* OSD    - Efficiency, average efficiency all available and configurable from GUI
+* OSD    - GPA alt and BARO alt available and configurable from GUI
+* OSD    - Max speed, Max distance and total distance all available and configurable from GUI
 * FONT   - Updated home arrow
 * FONT   - new direction / wind indicator arrow
 * FONT   - added home angle indicator icon
@@ -107,7 +111,6 @@ Not yet planned:
 * Thermal Assistant
 * Sonar Altitude 
 * Add output pin support - based upon RC data
-* Add support for MSP_API_VERSION / display on home page
 * Adjustable ranges for activating layouts
 * LTM - add ability to generate GPS heading data.
 * FRSY implemenation for receiver side OSD
