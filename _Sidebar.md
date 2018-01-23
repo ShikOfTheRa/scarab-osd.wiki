@@ -14,7 +14,7 @@
 
  - [NAZE32 full system diagram](/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20NAZE32%20connection.PNG)
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
- - [APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
+ - [Ardupilot APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [PX4 installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [GPS OSD installation](/ShikOfTheRa/scarab-osd/wiki/GPS-OSD-installations)
 
