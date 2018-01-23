@@ -7,7 +7,7 @@
 * Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware"
 * Click "Flash FW" button 
 * Select correct baud rate
-* **TAKE NOTE**: Default baud is 115200. For APM/PX4/MAVLINK it is 57600
+* **TAKE NOTE**: Default baud is 115200. For APM/PX4/Ardupilot/MAVLINK it is 57600
 * Click "Connect" icon and amend settings as you require
 * OSD will require fonts to be uploaded from GUI 
  
