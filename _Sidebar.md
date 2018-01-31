@@ -2,12 +2,12 @@
 
 # Getting Started
  - [QuickStart installation guide](/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
- - [Detailed installation guide](/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide)
  - [User guide 1.8](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.8)
  - [FAQ](/ShikOfTheRa/scarab-osd/wiki/FAQ)
 
 # Installation
 
+ - [Custom FW installation guide](ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide)
  - [NAZE32 full system diagram](/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20NAZE32%20connection.PNG)
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
  - [Ardupilot APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
