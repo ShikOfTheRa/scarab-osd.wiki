@@ -175,10 +175,7 @@ Access to the inbuilt FC menu is supported for some FC such as betaflight and iN
 <li>YAW LEFT<br>
 <li>PITCH FULL<br>
 <br>
-To navigate the OSD:<br>
-<li>PITCH/ROLL sticks are used to navigate<br>
-<li>YAW stick is used to adjust / change values<br>
-
+To navigate the FC menus, stick settings defined by the FC are used<br>
 
 <hr />
 <h2>OSD - additional configuration settings</h2>
