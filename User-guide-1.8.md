@@ -16,15 +16,15 @@
 <h3>Controls and communication</h3>
 
 <b>Comm port</b>
-<li>Select the communications port for the OSD</li>
+<li>Select the communications port for the OSD </li>
 
 <b>Baud Rate</b>
-<li>The default baudrate is normally 115200</li>
-<li>Use 57600 for Mavlink based systems such as Ardupilot/APM/PX4</li>
+<li>The default baudrate is normally 115200 </li>
+<li>Use 57600 for Mavlink based systems such as Ardupilot/APM/PX4 </li>
 
 <b>Passthrough</b>
-<li>If connecting through a supporting FC, enable this</li>
-<li>Select the appropriate UART the OSD is connected to</li>
+<li>If connecting through a supporting FC, enable this </li>
+<li>Select the appropriate UART the OSD is connected to </li>
 
 <h3>FONT Tools</h3>
 
