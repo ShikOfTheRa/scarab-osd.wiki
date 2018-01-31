@@ -55,7 +55,7 @@
 <h2>GUI - configuration options</h2>
 
 <b>Voltage</b>
-<li>Main Voltage – select the source of voltage – FC or direct to OSD<br>
+<li>Voltage source – select the source of voltage – from FC or direct to OSD<br>
 <li>Auto Detect – Use battery cell count – this uses configured fixed cell count and alarm values for the battery state gauge and alarms.<br>
 <li>Auto Detect – Autodetect cell count / alarm – this autodetects the number of cells and determines alarm voltage based upon the autodetect cell alarm voltage.<br>
 <li>Voltage adjust - use this to adjust the displayed voltage to match the actual battery voltage. Note if voltage is taken from the flight controller this adjustment is not applicable.<br>
@@ -71,27 +71,27 @@
 <li>!! NOTE !! See guide for how to calibrate<br>
 <br>
 <b>RSSI</b>
-<li>Display RSSI - select this if you wish to display RSSI on the OSD.<br>
-<li>If neither FC or PWM are selected, the OSD will use ANALOGUE RSSI from a RX directly connected to the OSD<br>
-<li>Use FC - select this if you wish to to use the RSSI value from the Flight Controller instead of the OSD. The FC must configured to support this<br>
-<li>Use PWM - select this if you wish to use the PWM RSSI value from a RX connected directly to the OSD<br> 
-<li>To use an RC channel, select "Use PWM" and configure RCRSSI in config.h<br>
+<li>RSSI source – direct analog – use analogue voltage connected to OSD.<br>
+<li>RSSI source – direct RSSI – use PWM RX signal connected to OSD.<br>
+<li>RSSI source – from FC – use RSSI value from FC.<br>
+<li>RSSI source – RC channel – use RX channel from FC.<br> 
+<li>RSSI channel – channel when using source = RC channel.<br>
 <li>RSSI alarm - set this to the value at which you require the RSSI value to start to flash<br>
-<li>SET (Min) - click this to calibrate RSSI minimum value with TX turned off<br>
-<li>SET (Max) - click this to calibrate RSSI maximum value with TX turned on<br>
-<li> !!NOTE !! - remember to select 5v reference if using analog RSSI<br>
+<li>Min - minimum value with TX turned off.<br>
+<li>Max - maximum value with TX turned on.<br>
+<li> !!NOTE !! - remember to select 5v reference if using direct analog RSSI<br>
 <li>!! NOTE !! See guide for how to calibrate<br>
 <br>
-<b>Reference Voltage</b>
+<b>Display Callsign</b>
+<li>Disabled - do not show callsign<br>
+<li>Show permanently - always on when enabled in screen layout.<br>
+<li>Display every 4 seconds every minute - when enable din screen layout.<br><b>Reference Voltage</b>
 <li>You must select this if you wish to use > 4s<br>
 <li>You must select this if you wish to use HW current sensor or Analogue RSSI<br>
 <li>!!NOTE!! This requires a smooth power supply to the OSD when enabled<br>
 <br>
-<b>Display Callsign</b>
-<li>You must select this if you wish to use callsign display<br>
-<li>Enter the callsign in the Box. Use UPPER CASE and NUMERIC only<br>
-<li>Further configuration options are available in config.h<br>
-<br>
+
+
 <b>Other</b>
 <li>Select Metric or Imperial units for display and measurements<br>
 <li>Select NTSC or PAL to match your Camera<br>
