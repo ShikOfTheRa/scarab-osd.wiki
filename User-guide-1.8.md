@@ -157,6 +157,15 @@ LOAD settings from file<br>
 
 
 <hr />
+<h2>Firmware Flasher</h2>
+<Li>Easy and quick upload of pre-compiled firmware to OSD!<br>
+<Li>Select version, Hardware device, FC or OSD variant and aircraft type<br>
+<Li>Load firmware form online repository<br>
+<Li>Alternative option to flash from a local binary<br>
+<Li>View and install test releases when available<br>
+
+
+<hr />
 <h2>OSD - accessing the built in OSD menu</h2>
 To access the inbuilt OSD menu, with the FC DISARMED:
 <li>THROTTLE MIDDLE<br>
