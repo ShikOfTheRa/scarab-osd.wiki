@@ -55,11 +55,11 @@
 <h2>GUI - configuration options</h2>
 
 <b>Voltage</b>
-<li>Display Voltage - select if you wish to display voltage on OSD<br>
-<li>Use FC main voltage - select this if you wish to use the Flight controllers voltage. If not selected, it will use the OSD voltage from the hardware pins connection (default).<br>
+<li>Main Voltage – select the source of voltage – FC or direct to OSD<br>
+<li>Auto Detect – Use battery cell count – this uses configured fixed cell count and alarm values for the battery state gauge and alarms.<br>
+<li>Auto Detect – Autodetect cell count / alarm – this autodetects the number of cells and determines alarm voltage based upon the autodetect cell alarm voltage.<br>
 <li>Voltage adjust - use this to adjust the displayed voltage to match the actual battery voltage. Note if voltage is taken from the flight controller this adjustment is not applicable.<br>
-<li>Battery cells - set this to the correct number of battery cells. It is only used for the battery capacity status icon.<br>
-<li>Voltage alarm - set this to the voltage at which you require the battery voltage to start to flash.<br>
+<li>Voltage alarm - if not using autodetect, set this to the voltage at which you require the battery voltage to start to flash.<br>
 <br>
 <b>Amperage</b>
 <li>Display Amps - select this if you wish to display the instantaneous Amps draw<br>
