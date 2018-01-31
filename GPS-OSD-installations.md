@@ -1,11 +1,11 @@
 ##Hardware connectivity
 
-[Standard GPS OSD connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20OSD%20-%20GPS%20ONLY%20connection%20example.jpg)
+* [Standard GPS OSD connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20OSD%20-%20GPS%20ONLY%20connection%20example.jpg)
 
 ***
-##Installing and configuring 
+## Installing and configuring 
 
-GPSOSD is now availble as easy insall using GUI configurator flash tool - [instructions](https://github.com/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
+* GPSOSD is now available as easy insall using GUI configurator flash tool - [instructions](https://github.com/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
 
 ***
 ## Information for custom builds - config.h file
