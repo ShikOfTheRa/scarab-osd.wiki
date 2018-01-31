@@ -1,6 +1,7 @@
 ## Hardware connectivity
 
-* [Standard GPS OSD connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20OSD%20-%20GPS%20ONLY%20connection%20example.jpg)
+* [Aeromax hardware](https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=51) is recommended for GPSOSD - it is designed by ShikOfTheRa with additional connectivity for GPSOSD
+* A standard installation wiring diagram is available [here](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20OSD%20-%20GPS%20ONLY%20connection%20example.jpg)
 
 ***
 ## Installing and configuring 
