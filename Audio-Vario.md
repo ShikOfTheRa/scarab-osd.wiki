@@ -2,7 +2,7 @@ GPS / FC BARO / KapateinKuk Audio Vario
 
 ***
 
-An Audio Vario can be added to the OSD by connecting a simple circuit to one of the pins and coupling it up to one of the pins such as RSSI. 
+An Audio Vario can be added to the OSD by connecting a simple circuit to one of the pins and coupling it up to one of the pins such as RSSI or a dedicated pin for AEROMAX OSD users.. 
 
 As this is rarely used functionality, to add this will require some work:
 
