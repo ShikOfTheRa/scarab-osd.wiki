@@ -134,50 +134,21 @@
 <hr />
 <h2>GUI - configurable screen layouts</h2>
 <b>Understanding the concept of how it works</b>
-<li>Any 3 can be uploaded to OSD<br>
+<li>This is significantly changed in R1.8 – elements are only enabled / disabled on the screen editor instead of additional menu options <br>
+<li>1, 2 or 3 layouts can be uploaded to OSD<br>
+<li>FC using OSD switch functionality supports 2 layouts, RC channel supports 3<br>
 <li>Use the layout editor to create a layout that is available to the OSD to use<br>
-<li>Fields can be enabled or disabled<br>
-<li>Fields can be moved around<br>
-<li>The layout defines the fields available to view<br>
-<li>GUI tab switches or OSD menu can be used to optionally turn on/off fields available. Turning off disables field on OSD layouts irrespective of the layout settings<br>
-<br>
-
-<b>Controls and what they do</b>
-
-UP/DOWN/LEFT/RIGHT<br>
-<li>Click buttons to move the selected field<br>
-<br>
-TOGGLE<br>
-<li>Enables/disables the field on the selected layout. Current status displayed<br>
-<br>
-TX LOW/MID/HIGH channel control<br>
-<li>Will be enabled when using RC channel enabled in Layout tab<br>
-<li>Layout assigned to Low / Mid High switch setting<br>
-<li>Layouts can be changed using drop down arrow<br>
-<li>Approximate simulated layout can be displayed by selecting the radio button associated with the TX switch position<br>
-<br>
-OSD SWITCH control<br>
-<li>Will be enabled when using FC OSW SW enabled in Layout tab<br>
-<li>Layout assigned to normal / OSD Switch setting<br>
-<li>Layouts can be changed using drop down arrow<br>
-<li>Approximate simulated layout can be displayed by selecting the radio button associated with the TX switch position<br>
-<br>
-WRITE to OSD<br>
-<li>Click this to upload to layouts and settings to OSD<br>
-<br>
-SAVE Layout<br>
-<li>Click this to save any edits made to HUD layouts<br>
+<li>Fields can be enabled or disabled per layout using the editor switches<br>
+<li>Fields can be moved around by click / drag of the screen item<br>
+<li>Middle mouse click on screen item selects the corresponding switch to enable/disable<br>
+<li>Predefined layout templates can be used to help in creating your preferred layouts<br>
 <br>
 SAVE settings to file<br>
-<li>Saves the HUD layouts to file for backup<br>
+<li>Saves the settings to file for backup<br>
 <br>
 LOAD settings from file<br>
-<li>Loads HUD layouts from a previously backed up file<br>
+<li>Loads settings from a previously backed up file<br>
 <br>
-Enable SWITCHES<br>
-<li>Click this to set all display switches on - useful when OSD disconnected and to assist in planning layouts<br>
-<li>NOTE - when complete, select EXIT to avoid saving switch settings<br>
-
 
 <hr />
 <h2>GUI - FC emulator</h2>
@@ -198,6 +169,18 @@ To navigate the OSD:<br>
 
 
 <hr />
+<h2>OSD - accessing the built in FC menu</h2>
+Access to the inbuilt FC menu is supported for some FC such as betaflight and iNav. With the FC DISARMED:
+<li>THROTTLE MIDDLE<br>
+<li>YAW LEFT<br>
+<li>PITCH FULL<br>
+<br>
+To navigate the OSD:<br>
+<li>PITCH/ROLL sticks are used to navigate<br>
+<li>YAW stick is used to adjust / change values<br>
+
+
+<hr />
 <h2>OSD - additional configuration settings</h2>
 <b>config.h</b><br>
 Further settings are available in config.h due to :<br>
@@ -210,18 +193,9 @@ Advanced settings are available in def.h.<br>
 <li>Primarily for developers<br>
 <hr />
 
-<h2>LINKS - helpful FPV community reference info</h2>
+<h2>LINKS - reference info</h2>
 
-<b>How to - [video guide to the OSD menu from DEET]
-(http://youtu.be/pd_PXnG_PkI)</b>
+<b>Wiki - [prime source of information](https://github.com/ShikOfTheRa/scarab-osd/wiki)</b>
 
-<b>How to - [connecting to CLEANFLIGHT FC from Tr3TopFlyer]
-(https://drive.google.com/file/d/0B2MInRUrbpWxUjdmdXJIWkRZY0k/view?usp=sharing)</b>
-
-<b>How to - [flash the MW OSD firmware to your OSD]
-(https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/FirmwareFlashing.md)</b>
-
-<b>How to - [alternative way to access frsky via telemtry from Jindalee10368] 
-(http://vk4ghz.com/mwosd-display-rssi-via-spare-radio-channel/)</b>
-
+<b>FAQ - [80% of questions are answered here](https://github.com/ShikOfTheRa/scarab-osd/wiki/FAQ)</b>
 
