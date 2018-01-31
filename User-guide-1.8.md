@@ -85,60 +85,51 @@
 <b>Display Callsign</b>
 <li>Disabled - do not show callsign<br>
 <li>Show permanently - always on when enabled in screen layout.<br>
-<li>Display every 4 seconds every minute - when enable din screen layout.<br><b>Reference Voltage</b>
+<li>Display every 4 seconds every minute - when enabledin screen layout.<br>
+<br>
+<b>Reference Voltage</b>
 <li>You must select this if you wish to use > 4s<br>
 <li>You must select this if you wish to use HW current sensor or Analogue RSSI<br>
 <li>!!NOTE!! This requires a smooth power supply to the OSD when enabled<br>
 <br>
-
-
 <b>Other</b>
-<li>Select Metric or Imperial units for display and measurements<br>
-<li>Select NTSC or PAL to match your Camera<br>
-<li>Display Throttle value - shows throttle value<br>
+<li>Video signal - select NTSC or PAL to match your Camera<br>
+<li>Transmitter type – select transmitter  channel ordering for APM/PX4/MAVLINK <br>
+<li>Mavlink system id – must match id of FC. Default is 1 <br>
+<li>Test alarms – enable/disable prominent alalrm messages such as “Low Voltage” <br>
 <li>Throttle display type - shows PWM throttle value or %<br>
-<li>Battery Health icon - shows battery icon as a fuel gauge<br>
-<li>Reset stats after arm - enable this only if you want to show measurements over a single flight instead of whilst battery connected<br>
+<li>Vario indicator size – single character or multiple rows for increased resolution<br>
+<li>Metric or Imperial for units of display and measurements<br>
+<li>Transmitter reverse – channel reversing if needed for APM/PX4/MAVLINK <br>
+<li>Battery Health icon - shows static or remaining capacity battery icon<br>
+<li>Statistics – show statistics for full flight or since armed<br>
+<li>Map mode – display aircraft, home or both positions as a map relative to launch<br>
+<li>Analog sensor type – 1.1v is more accurate, but mandatory to use 5v for > 4s or if using direct analog RSSI or current sensors<br>
+<li>Audio vario deadband – if not zero, creates an area of no sound around horizontal flight<br>
+<li> Audio vario throttle switch – if throttle is above this value, audio vario is suppressed as under power. 1000 always off, 2000 always on <br>
 <br>
-<b>Display</b>
-<li>Display Flight mode - shows ACRO/HORIZON/RTH/HOLD icon<br>
-<li> - Sensors active - also shows sensors if enabled - acc/baro/mag<br>
-<li>Display Gimbal - shows icon when gimbal is activated<br>
-<li>Display Vario - shows climb / descend rate<br>
-<li>Display Altitude - shows the altitude from prime altitude source BARO is used else GPS<br>
-<li>Display Timer - displays flight / on timer<br>
-<br>
-<b>HUD</b>
-<li>Display Horizon Bar - shows horizon indicator<br>
-<li> - HB - shows additional horizon elevation indicators<br>
-<li>Display Sidebars - shows vertical HUD sidebars<br>
-<li> - SB scrolling - sidebars scroll in direction of change for altitude and speed<br>
-<li> - SB direction - indicator arrows for alternative indicator of direction of change for altitude and speed<br>
-<br>
-<b>GPS settings</b>
-<li>Display GPS - enables sats / direction to home arrow,/ Distance / Speed<br>
-<li> - GPS co-ords - displays GPS co-ords<br>
-<li> - GPS altitude - display GPS altitude<br>
-<li> - Angle to home - displays angle to home in degrees relative to direction heading<br>
-
-<li> - MAPMode 0 - disabled<br>
-<li> - MAPMode 1 - map center = aircraft, relative home position displayed on map<br>
-<li> - MAPMode 2 - map center = home, relative aircraft position displayed on map<br>
-<li> - MAPMode 3 - advanced hybrid combination of mapmodes 2 and 3<br>
-<br>
-<b>Compass</b>
-<li>Display Compass - displays compass / heading indicator<br>
-<li>Display Heading - displays heading in -180 +180 degrees<br>
-<li> - Heading 360 - displays heading in alternative 0-360 degrees<br>
-<br>
-<b>Alarms</b>
-<li>Distance Alarm - use this to set alarm warning for max altitude. Value is <b>100<br></b><li>Altitude Alarm - use this to set alarm warning for max altitude. Value is <b>10<br></b><li>Speed Alarm    - use this to set alarm warning for max speed<br>
-<li>Timer  Alarm   - use this to set alarm warning for timer (in minutes)<br>
+<b>GPS</b>
+<li>Display type - enables masking of major GPS digits with false values. Replace these with co-ordinates of the area to find downed aircraft<br>
+<li>Fixedwing BARO/ALT - enables use of BARO and MAG data instead of GPS. GPS is default and previously always used for OSD<br>
 <br>
 <b>LAYOUT</b>
-<li>Using FC OSD switch - choose to enable screen switching by FC OSD switch function<br>
-<li>Using RC channel - choose to enable screen switching by a RC channel<br>
-<li>OSD ch - in RC channel mode specifies channel used to switch screen<br>
+<li>OSD screen switch - choose to enable screen switching by FC OSD switch function (2 layouts) or RC channel (3 layouts) <br>
+<li>RC channel – channel used for Screen switch if enabled<br>
+<br>
+<b>HUD</b>
+<li>Sidebar height – adjust height of HUD sidebars <br>
+<li>Sidebar width – adjust separation of sidebars<br>
+<br>
+<b>Alarms</b>
+<li>Setting to 0 disables alarm<br>
+<li>Distance Alarm - use this to set alarm warning for max distance</b>
+<li>Altitude Alarm - use this to set alarm warning for max altitude</b>
+<li>Speed Alarm    - use this to set alarm warning for max speed<br>
+<li>Timer  Alarm   - use this to set alarm warning for timer (in minutes)<br>
+<br>
+<b>VTX</b>
+<li>Adjust VTX values for supported FC<br>
+<br>
 
 <hr />
 <h2>GUI - configurable screen layouts</h2>
