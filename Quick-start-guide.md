@@ -1,16 +1,17 @@
- 
+
 ***
 
 Installing MWOSD onto your hardware - for standard installations
-* Download the [Chrome configurator GUI](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf)
+* Purchase and download the [PC app]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
 * Connect OSD via USB and install any drivers necessary 
 * Select Com port
-* Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware"
+* Click "Flash" Icon
+* Select firmware options from drop down list and click ""Load online hex firmware"
 * Click "Flash FW" button 
-* Select correct baud rate
+* When completed, select correct baud rate:
 * NOTE: Default baud is 115200. For APM/PX4/MAVLINK change to 57600
 * Click "Connect" icon and amend settings as you require
-* OSD will require fonts to be uploaded from GUI 
+* OSD will require fonts to be uploaded from GUI. (FONT: Upload button)
  
 ***
 
@@ -37,7 +38,7 @@ Configuring MWOSD
 
 Software links 
 * MOWOSD source code for custom installs is available [here](https://github.com/ShikOfTheRa/scarab-osd/releases)
-* MWOSD GUI configurator is available [here](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf?hl=en)
+* MWOSD GUI configurator is available [here]( ]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
 * Arduino IDE is available available [here](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
  
 ***
@@ -46,4 +47,4 @@ Arduino IDE should be configured from tools menu as follows:
 * Board = Arduino Pro or Pro Mini
 * Processor = Atmega328((5v,16 MHz)
 * Port = COMX that matches your USB connection to the OSD hardware
-  
+ 
