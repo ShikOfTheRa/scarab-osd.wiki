@@ -7,7 +7,7 @@
 
 # Installation
 
- - [Custom FW installation guide](ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide)
+ - [Custom FW installation guide](/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide)
  - [NAZE32 full system diagram](/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20NAZE32%20connection.PNG)
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
  - [Ardupilot APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
