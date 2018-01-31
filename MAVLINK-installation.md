@@ -1,6 +1,6 @@
 ## Installing and configuring OSD firmware
 
-* Download the [standalone client](https://www.virtualpilot.co.uk/index.php?route=product/category&path=62) 
+* Purchase and download the [PC GUI configurator](https://www.virtualpilot.co.uk/index.php?route=product/category&path=62) 
 * Connect OSD via USB and install any drivers necessary 
 * Select Com port
 * Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware"
@@ -56,5 +56,6 @@ Notes:
   * For RSSI from Flight Controller set "Use Flight Controller" on GUI RSSI tab.
   * For Amperage from Flight Controller set "Use Flight Controller" on GUI amperage tab.
   * For Throttle data set Transmitter type on GUI other tab.(1.8 onwards).
+  * If required, reverse channels as necessary on GUI other tab.(1.8 onwards).
 
 
