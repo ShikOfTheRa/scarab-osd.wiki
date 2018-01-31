@@ -2,7 +2,7 @@
 ***
 
 Installing MWOSD onto your hardware - for standard installations
-* Purchase and download the [PC app]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
+* Purchase and download the [PC APP]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
 * Connect OSD via USB and install any drivers necessary 
 * Select Com port
 * Click "Flash" Icon
@@ -18,7 +18,7 @@ Installing MWOSD onto your hardware - for standard installations
 Installing MWOSD onto your hardware - for custom installations
 * Download [MW OSD source code software zip](https://github.com/ShikOfTheRa/scarab-osd/releases) of your choice.
 * Download [Arduino](http://arduino.cc/en/Main/Software) (1.6.5 is build version)
-* Download the [Chrome configurator GUI](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf)
+* Download the [PC APP]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
 * Connect OSD via USB and install any drivers necessary 
 * Open Arduino IDE and configure Arduino Board/Processor/Com port
 * From within Arduino IDE, and browse to / load MWOSD.INO from MW_OSD folder
@@ -38,7 +38,7 @@ Configuring MWOSD
 
 Software links 
 * MOWOSD source code for custom installs is available [here](https://github.com/ShikOfTheRa/scarab-osd/releases)
-* MWOSD GUI configurator is available [here]( ]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
+* MWOSD GUI configurator is available [PC APP]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)route=product/product&product_id=53)
 * Arduino IDE is available available [here](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
  
 ***
