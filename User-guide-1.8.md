@@ -19,8 +19,12 @@
 <li>Select the communications port for the OSD</li>
 
 <b>Baud Rate</b>
-<li>Unless specified the default baudrate is 115200</li>
-<li>The default for Mavlink based systems (APM/PIXHAWK) is 57600</li>
+<li>The default baudrate is normally 115200</li>
+<li>Use 57600 for Mavlink based systems such as Ardupilot/APM/PX4</li>
+
+<b>Passthrough</b>
+<li>If connecting through a supporting FC, enable this</li>
+<li>Select the appropriate UART the OSD is connected to</li>
 
 <h3>FONT Tools</h3>
 
@@ -36,16 +40,16 @@
 <h3>OSD Controls</h3>
 
 <b>Read</b>
-<li>Reads values from OSD into the GUI </li>
+<li>Reads values from OSD into the GUI  (including screen layouts) </li>
 
 <b>Write</b>
-<li>Updates the OSD with values set in the GUI (excludes screen layouts) </li>
+<li>Updates the OSD with values set in the GUI (including screen layouts) </li>
 
 <b>Default</b>
 <li>Resets the board to OSD default settings </li>
 
 <b>Restart</b>
-<li>Restarts the OSD - recommended after saving changes </li>
+<li>Restarts the OSD - sometimes required after saving changes </li>
 
 <hr />
 <h2>GUI - configuration options</h2>
