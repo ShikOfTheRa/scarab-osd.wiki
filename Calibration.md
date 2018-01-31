@@ -5,9 +5,9 @@
 NOTE: if use Flight Controller voltage, then ALL adjustments are made on the FC. The following does not apply.
 
 **Main or video voltage connected directly to OSD**
-  1. If > 4s select "Enable, ADC 5v ref"
-  1. If using analog RSSI direct to OSD, "Enable ADC 5v ref"
-  1. If using current sensor direct to OSD, "Enable ADC 5v ref"
+  1. If > 4s enable "5v analog ref"
+  1. If using analog RSSI direct to OSD, enable "5v analog ref"
+  1. If using current sensor direct to OSD, enable "5v analog ref"
   1. If "Enable ADC 5v ref" is changed, save settings
   1. With a voltage meter, change "Voltage adjust" and save until the voltage on the OSD matches the meter
   1. Repeat for video if appropriate
@@ -25,8 +25,8 @@ NOTE: if use a hardware sensor connected to the Flight Controller, then ALL adju
   1. To be added
 
 **Hardware current sensor - with a current meter**
-  1. Select "Enable ADC 5v ref"
-  1. If "Enable ADC 5v ref" is changed, save settings
+  1. Select "5v analog ref"
+  1. If "5v analog ref" is changed, save settings
   1. Starting at zero, increase "Zero adjust" to display correct Amps at motors off
   1. Starting at max, decrease "Amps adjust" to display correct Amps at mid - high throttle setting
   1. Repeat previous 2 steps for improved accuracy
@@ -55,7 +55,7 @@ NOTE: If using a hardware sensor connected to the Flight Controller, then ALL ad
 
 ## Calibration - RSSI ##
 
-  1. If using analogue RSSI on the OSD select "Enable ADC 5v ref"
+  1. If using analogue RSSI on the OSD select "5v analog ref"
   1. If "Enable ADC 5v ref" is changed, save and restart the OSD
 
 **Via OSD menu**
