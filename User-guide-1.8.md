@@ -62,17 +62,12 @@
 <li>Voltage alarm - if not using autodetect, set this to the voltage at which you require the battery voltage to start to flash.<br>
 <br>
 <b>Amperage</b>
-<li>Display Amps - select this if you wish to display the instantaneous Amps draw<br>
-<li>Display mAh - select this if you wish to display the cumulative mAh consumed during flight<br>
-<li>If neither FC or Virtual are selected, the OSD will use analogue input on OSD<br>
-<li>Use virtual sensor - select this instead of default hardware sensor to use a software estimation of calibrated current draw against throttle position.<br>
-<li>Use FC Amperage - select this instead of deafault hardware sensor to Amerage values from Flight Controller .<br>
-<li>Amps adjust - use this to adjust the Amps drawn value. It is recommended to adjust for accuracy against an Ampmeter around 50% <li>Zero adjust - use this to adjust the Amps drawn when the copter is idle<br>
-throttle with a Multicopter<br>
-<li>x100 mAh Alarm - use this to set alarm warning for bat capacity. 10 = 1000mah<br>
-<li>Amp Alarm - use this to set alarm warning for Current draw<br>
-<li>CAL Button - use this if you have a HW current sensor to set correct values<br>
-<li> !!NOTE !! - remember to select 5v reference if using analog RSSI<br>
+<li>Amperage – direct connect - select this for Amperage values from sensor connected directly to OSD.<br>
+<li>Amperage – use FC - select this for Amperage values from FC.<br>
+<li>Amperage – use virtual - select this to use a software estimation of calibrated current draw against throttle position.<br>
+<li>mAh Alarm - use this to set alarm warning for bat capacity. Zero is disabled<br>
+<li>Amp Alarm - use this to set alarm warning for Current draw. Zero is disabled<br>
+<li> !!NOTE !! - remember to select 5v reference if using direct Amperage<br>
 <li>!! NOTE !! See guide for how to calibrate<br>
 <br>
 <b>RSSI</b>
