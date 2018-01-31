@@ -86,6 +86,7 @@
   * You cannot share serial with other devices like telemetry
   * Note it can be disabled in config.h
   * Baud rate in config.h MUST match baud rate in GUI (access via comsettings button)
+  * [Conectivity troubleshooting debug](https://github.com/ShikOfTheRa/scarab-osd/wiki/Troubleshooting-Connectivity)
 
 BASEFLIGHT USERS - remove telemetry as follows:
   * feature -TELEMETRY
