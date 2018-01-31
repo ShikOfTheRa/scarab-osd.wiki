@@ -3,13 +3,12 @@
 [Standard GPS OSD connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20OSD%20-%20GPS%20ONLY%20connection%20example.jpg)
 
 ***
-
-
 ##Installing and configuring 
-See wiki guides general installation instructions
+
+GPSOSD is now availble as easy insall using GUI configurator flash tool - [instructions](https://github.com/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
 
 ***
-## GPSOSD specific configuration - config.h file
+## Information for custom builds - config.h file
 
 ### Select one of the following controller types to match your GPS:
 * //#define GPSOSD_UBLOX // Select this unless you know its one of the others
