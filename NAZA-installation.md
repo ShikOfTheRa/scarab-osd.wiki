@@ -6,7 +6,7 @@
 
 
 ##Installing and configuring 
-See wiki guides general installation instructions
+See wiki guides [Custom FW installation guide](/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide)
 
 ***
 ## NAZA specific configuration - config.h file
