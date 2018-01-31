@@ -1,14 +1,9 @@
 # [wiki home](home)
 
 # Getting Started
-
  - [QuickStart installation guide](/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
  - [Detailed installation guide](/ShikOfTheRa/scarab-osd/wiki/Detailed-guide)
  - [User guide 1.8](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.8)
- - [User guide 1.7](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.7)
- - [User guide 1.6](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.6)
- - [Calibration](/ShikOfTheRa/scarab-osd/wiki/Calibration)
- - [Camera compatibility](/ShikOfTheRa/scarab-osd/wiki/compatibility)
  - [FAQ](/ShikOfTheRa/scarab-osd/wiki/FAQ)
 
 # Installation
@@ -19,16 +14,20 @@
  - [PX4 installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [GPS OSD installation](/ShikOfTheRa/scarab-osd/wiki/GPS-OSD-installations)
 
+# Reference
+ - [User guide 1.7](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.7)
+ - [User guide 1.6](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.6)
+ - [Calibration](/ShikOfTheRa/scarab-osd/wiki/Calibration)
+ - [Camera compatibility](/ShikOfTheRa/scarab-osd/wiki/compatibility)
+
 
 # Features
-
  - [Released](/ShikOfTheRa/scarab-osd/wiki/Features)
  - [Beta test](/ShikOfTheRa/scarab-osd/wiki/Features-beta-test)
  - [CMS](/ShikOfTheRa/scarab-osd/wiki/FC-CMS)
 
 
 # Contributing
-
  - [Developer guide](/ShikOfTheRa/scarab-osd/wiki/Developer-guide)
  - [Development Roadmap](/ShikOfTheRa/scarab-osd/wiki/Features-future-roadmap)
  - [Credits](/ShikOfTheRa/scarab-osd/wiki/Credits)
