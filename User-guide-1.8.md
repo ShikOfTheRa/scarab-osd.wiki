@@ -160,7 +160,9 @@ LOAD settings from file<br>
 <h2>Firmware Flasher</h2>
 <Li>Easy and quick upload of pre-compiled firmware to OSD!<br>
 <Li>Select version, Hardware device, FC or OSD variant and aircraft type<br>
+<Li>Key release notes and information is displayed for reference<br>
 <Li>Load firmware form online repository<br>
+<Li>Click flash and watch the progress<br>
 <Li>Alternative option to flash from a local binary<br>
 <Li>View and install test releases when available<br>
 
