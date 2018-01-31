@@ -1,7 +1,6 @@
 ## Installing and configuring OSD firmware
 
-* Download the [Chrome configurator GUI](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf)
-* Alternative [standalone client](https://www.virtualpilot.co.uk/index.php?route=product/category&path=62) 
+* Download the [standalone client](https://www.virtualpilot.co.uk/index.php?route=product/category&path=62) 
 * Connect OSD via USB and install any drivers necessary 
 * Select Com port
 * Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware"
