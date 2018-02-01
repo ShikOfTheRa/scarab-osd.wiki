@@ -65,10 +65,12 @@
 <li>Amperage – direct connect - select this for Amperage values from sensor connected directly to OSD.<br>
 <li>Amperage – use FC - select this for Amperage values from FC.<br>
 <li>Amperage – use virtual - select this to use a software estimation of calibrated current draw against throttle position.<br>
+<li>Amps zero adjust - use this to set the correct idle / zero current draw displayed<br>
+<li>Amps adjust - use this to set the correct current draw displayed at mid throttle<br>
 <li>mAh Alarm - use this to set alarm warning for bat capacity. Zero is disabled<br>
 <li>Amp Alarm - use this to set alarm warning for Current draw. Zero is disabled<br>
-<li> !!NOTE !! - remember to select 5v reference if using direct Amperage<br>
-<li>!! NOTE !! See guide for how to calibrate<br>
+<li> !! NOTE !! - remember to select 5v reference if using direct Amperage<br>
+<li> !! NOTE !! - see guide for how to calibrate<br>
 <br>
 <b>RSSI</b>
 <li>RSSI source – direct analog – use analogue voltage connected to OSD.<br>
