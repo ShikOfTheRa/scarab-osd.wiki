@@ -1,11 +1,11 @@
-##Hardware connectivity
+## Hardware connectivity
 
 [Naza connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20NAZA%20connection.png)
 
 ***
 
 
-##Installing and configuring 
+## Installing and configuring 
 See wiki guides [Custom FW installation guide](/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide)
 
 ***
