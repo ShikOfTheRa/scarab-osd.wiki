@@ -1,7 +1,7 @@
 ---
-## Calibration - Voltage ##
+## Calibration - genral ##
 
-Calibration value assistance is available [here](https://github.com/ShikOfTheRa/scarab-osd/tree/master/OTHER/DOCUMENTATION)
+A calculator for approximate calibration values is available [here](https://github.com/ShikOfTheRa/scarab-osd/tree/master/OTHER/DOCUMENTATION)
 
 ---
 
