@@ -97,7 +97,7 @@ NOTE! 1.8 is due out very soon
 <li>!!NOTE!! This requires a smooth power supply to the OSD when enabled<br>
 <br>
 <b>Other</b>
-<li>Video signal - select NTSC or PAL to match your Camera<br>
+<li>Video signal - select AUTODETECT, NTSC or PAL to match your Camera<br>
 <li>Transmitter type – select transmitter  channel ordering for APM/PX4/MAVLINK <br>
 <li>Mavlink system id – must match id of FC. Default is 1 <br>
 <li>Test alarms – enable/disable prominent alalrm messages such as “Low Voltage” <br>
