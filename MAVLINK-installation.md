@@ -53,8 +53,9 @@ Notes:
 ***
 ## Common GUI settings
   * For Voltage from Flight Controller set "Use Flight Controller" on GUI voltage tab.
-  * For RSSI from Flight Controller set "Use Flight Controller" on GUI RSSI tab.
   * For Amperage from Flight Controller set "Use Flight Controller" on GUI amperage tab.
+  * For RSSI from Flight Controller try "Use Flight Controller" NOTE: is not always implemented correctly in FC
+  * If RSSI from FC does not work, use direct or via FC RC channel. 
   * For Throttle data set Transmitter type on GUI other tab.(1.8 onwards).
   * If required, reverse channels as necessary on GUI other tab.(1.8 onwards).
   * Set MAVLINK SYS ID. Default is 1.(1.8 onwards).
