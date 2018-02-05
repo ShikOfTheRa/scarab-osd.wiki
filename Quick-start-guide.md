@@ -15,7 +15,7 @@ Installing MWOSD onto your hardware - for standard installations
  
 ***
 
-Installing MWOSD onto your hardware - for custom installations
+# Installing MWOSD onto your hardware - for custom installations
 * Download [MW OSD source code software zip](https://github.com/ShikOfTheRa/scarab-osd/releases) of your choice.
 * Download [Arduino](http://arduino.cc/en/Main/Software) (1.6.5 is build version)
 * Download the [PC APP]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
