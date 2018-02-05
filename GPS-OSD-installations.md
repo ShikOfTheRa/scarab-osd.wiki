@@ -6,7 +6,8 @@
 ***
 ## Installing and configuring 
 
-* GPSOSD is now available as easy insall using GUI configurator flash tool - [instructions](https://github.com/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
+* GPSOSD is now available as easy install using GUI configurator flash tool - [instructions](https://github.com/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
+* AEROMAX OSD users can take an additional  PWM throttle or full PPM input
 
 ***
 ## Information for custom builds - config.h file
