@@ -12,7 +12,7 @@
 
 2 I have nothing on my display?
   * Ensure your cabling is correct
-  * Ensure your PAL/NTSC OSD setting matches your camera setting.
+  * Ensure your PAL/NTSC OSD setting matches your camera setting. Using AUTO on 1.8 onwards is recommended
   * If using MinimOSD board make sure your output stage is properly powered.
   * Ensure you do not have blank screen layout selected
   * If using 3 way switch try different position
@@ -111,7 +111,6 @@ HARAKIRI USERS - ensure protocol set as follows:
 ---
 
 13 Data does not save when press write on the GUI.
-  * Pre 1.3, this is typically a mismatch between OSD and GUI versions.
   * If unable to update firmware, also check rx/tx connections are correct.
   * Ensure USB programmer provides correct voltage
   * Note some programmers have 3.3v/5v selection text swapped. Verify with a meter
@@ -140,7 +139,7 @@ HARAKIRI USERS - ensure protocol set as follows:
 
 ---
 
-17 I can't enter values into the GUI
+17 I can't enter values into the GUI (Pre 1.6)
   * Click onto the box and drag up / down. Obvious eh ?!
 
 ---
@@ -151,8 +150,6 @@ HARAKIRI USERS - ensure protocol set as follows:
 ---
 
 19 How do I use MAP mode? It doesn't seem to work
-  * Quick answer: Select HUD layout 4 and set MAP mode to 1
-  * Long answer:
   * Firstly items to be displayed need to be enabled in the hud layout being used. (Map Mode & Map Center)
   * Secondly - on the GUI or OSD menu, map mode buts be set from 1-4.
   *  - mode 1 is where aircraft is center and H displays home location
@@ -178,6 +175,7 @@ HARAKIRI USERS - ensure protocol set as follows:
   * Ensure physical connections are correct. Test by re-uploading MWOSD if necessary to verify
   * Upload EEPROM_Clear example sketch then re-upload MWOSD sketch. 
   * Set serial port default value on PC to be same as OSD (e.g. device manager>ports>comx>port settings)
+  * If using passthough, baud rate must match baudrate of FC
 
 ---
 
@@ -190,7 +188,7 @@ HARAKIRI USERS - ensure protocol set as follows:
   * https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Guide_standalone_GPS_OSD.md
 
 ---
-23 GUI will not launch
+23 GUI will not launch (Pre 1.6)
   * Try both 32 and 64 bit versions
   * Check other GUI FAQ points (therere a re several)
   * Completely uninstall all Java versions and re-install latest. Note you will have to google to find instructions to completely remove. As part of this, make sure path variables are completely erased before re-installing.
@@ -201,6 +199,7 @@ HARAKIRI USERS - ensure protocol set as follows:
   * Connect directly to NAZE like this : https://github.com/cleanflight/cleanflight/blob/master/docs/Rssi.md
   * For Taranis users there is this option: http://blog.oscarliang.net/rssi-ppm-channel-taranis/
   * For 9x/9xr OpenTX users there is this option: http://fpvlab.com/forums/showthread.php?34250-MWOSD-for-MULTIWII-NAZE32-BASEFLIGHT-HARIKIRI&p=741209&viewfull=1#post741209
+  * Purchase AEROMAX OSD which has hardware support for most FRSKY
 
 ---
 25 Display keeps blinking. May be worse at high throttle
@@ -208,20 +207,20 @@ HARAKIRI USERS - ensure protocol set as follows:
   * Google LC power filter for FPV
 
 ---
-26 GUI very slow to update / unable to turn simulator off
+26 GUI very slow to update / unable to turn simulator off (Pre 1.6 GUI) 
   * Edit gui.cfg in GUI data folder
   * Set AutoSimulator to 0
   * Note it may also be a sign of an old pc or other application / malware running on PC
 
 ---
-27 Can I swap between different batteries 3/4s and set alarms automatically
+27 Can I swap between different batteries 3/4s and set alarms automatically 1.6/1/7
   * Use R1.6 and higher
   * uncomment AUTOCELL
   * Amend Woltage waring section in config.h as you require 
   * Consider use of AUTOCELL_VOLTAGE  
 
 ---
-28 GUI is very slow to open up
+28 GUI is very slow to open up (pre 1.6)
   * Try disabling buetooth
 
 ---
@@ -252,6 +251,7 @@ Note : Upgrades may require you to re-run TunnelBear
   * Disconnect OSD, reconnect and try closing and restarting APP
   * After launching app try waiting 30 seconds before clicking connect
   * Ensure TX/RX are connected correctly
+  * If using passthrough, set baud rate to FC baud rate
 ---
 32 Google chrome app version / PC app version / Google store close - what is the difference 
   * For functionality there is no difference between the two
