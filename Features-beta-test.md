@@ -38,7 +38,7 @@ R1.8.0:
 * OSD    - Configurable from GUI - GPS alt and BARO alt
 * OSD    - Configurable from GUI - efficiency and average efficiency
 * OSD    - Configurable from GUI - max speed, max distance and total distance
-* OSD    - Configurable from GUI - display with major digits masked "XXX.DDDDDDD" still find missing aircraft
+* OSD    - Configurable from GUI - display with major digits masked "XXX.DDDDDDD"
 * OSD    - Configurable from GUI - disable alarms (set to 0)
 * OSD    - Configurable from GUI - RSSI from RX channel
 * OSD    - Configurable from GUI - Audio Vario deadband and throttle cut
@@ -47,10 +47,9 @@ R1.8.0:
 * OSD    - OSD support for ImpulseRC hardware
 * OSD    - Significantly improved AUTO DETECT for NTSC/PAL. Live autoswitching
 * OSD    - AEROMAX hardware - support for full KK barometric audiovario
-* OSD    - MASKGPSLOCATION - display with major digits masked "XXX.DDDDDDD" still find missing aircraft
 * OSD    - added option to disable flight timer (set timer to 0)
 * BUG    - MAVLINK incorrect distance calculation
-* BUG    - flight summary shown briefly in some scenarios. Stays until re-armed (MAVLINK) or 30 secs elapses (GPSOSD)
+* BUG    - flight summary shown briefly in some scenarios. 
 * FONT   - Updated home arrow
 * FONT   - new direction / wind indicator arrow
 * FONT   - added home angle indicator icon
