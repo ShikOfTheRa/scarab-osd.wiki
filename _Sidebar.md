@@ -15,6 +15,7 @@
  - [GPS OSD installation](/ShikOfTheRa/scarab-osd/wiki/GPS-OSD-installations)
 
 # Reference
+ - [User guide 1.8](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.8)
  - [User guide 1.7](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.7)
  - [User guide 1.6](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.6)
  - [Calibration](/ShikOfTheRa/scarab-osd/wiki/Calibration)
