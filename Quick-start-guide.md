@@ -48,3 +48,7 @@ Arduino IDE should be configured from tools menu as follows:
 * Processor = Atmega328((5v,16 MHz)
 * Port = COMX that matches your USB connection to the OSD hardware
  
+***
+
+NOTE:
+* Not all features are available for all FC or GPS users. 
