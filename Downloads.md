@@ -1,7 +1,7 @@
 
 ---
 
-Pre-compiled binaries are now available to flash from within the GUI. Downloads shoudl only be required if you want advanced features or customised installations
+Pre-compiled binaries are now available to flash from within the GUI. Downloads should only be required if you want advanced features or customised installations
 
 The latest releases are available [here](https://github.com/ShikOfTheRa/scarab-osd/releases)
 
