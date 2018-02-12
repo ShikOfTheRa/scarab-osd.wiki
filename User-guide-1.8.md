@@ -1,7 +1,5 @@
 ---
 
-NOTE! 1.8 is due out very soon
-
 ## User Guide - Index
 
 <Li>GUI - controls<br>
