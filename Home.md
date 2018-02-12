@@ -2,7 +2,7 @@
 The latest pre-built consumer release of MWOSD can be installed directly from within the GUI configurator for ease of installalation.
 
 ### MWOSD GUI configurator
-The GUI for configuring MWOSD is available to purchase for a nominal fee [here](https://www.virtualpilot.co.uk/index.php?route=product/product&path=62&product_id=53).
+The GUI for configuring MWOSD is available to purchase for a nominal fee [here](https://www.virtualpilot.co.uk/index.php?route=product/product&path=62&product_id=53).</BR>
 Alternatively the GUI for configuring MWOSD is available at the [google chrome store](https://chrome.google.com/webstore/detail/mwosd-configurator/jdfbjgomfcfpgkdjfnmekbkhkbgfminf?hl=en).
 
 ### Support or Contact
