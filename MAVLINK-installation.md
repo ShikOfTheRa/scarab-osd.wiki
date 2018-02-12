@@ -43,8 +43,6 @@ If you are connecting OSD to telemetry 2 port:
   * SR2_RAW_SENS, 2 ( 2hz for raw imu sensor data )
   * SR2_RC_CHAN, 5 ( 5hz for radio input or radio output data )
 
-The same process applies to higher serial ports 3-5
-
 Notes: 
   * 57600 is default serial buad rate recommended when selecting APM / PX4 in config.h
   * Baud rate in OSD and APM/PX4 must match
