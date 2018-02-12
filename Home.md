@@ -1,6 +1,5 @@
 ### MWOSD firmware for OSD
-The latest pre-built consumer release of MWOSD can be installed directly from within the GUI or is available for custome installations from the [downloads page](https://github.com/ShikOfTheRa/scarab-osd/wiki/Downloads) or ZIP download link icon on www.mwosd.com
-
+The latest pre-built consumer release of MWOSD can be installed directly from within the GUI for ease of instalaltion.
 
 ### MWOSD GUI configurator
 The GUI for configuring MWOSD is available to purchase for a nominal fee [here](https://www.virtualpilot.co.uk/index.php?route=product/product&path=62&product_id=53).
