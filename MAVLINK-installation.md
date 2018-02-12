@@ -43,12 +43,22 @@ If you are connecting OSD to telemetry 2 port:
   * SR2_RAW_SENS, 2 ( 2hz for raw imu sensor data )
   * SR2_RC_CHAN, 5 ( 5hz for radio input or radio output data )
 
+If you are connecting OSD to telemetry 3 port:
+  * SERIAL3_BAUD, 57 (telemetry output at 57600)
+  * SR3_EXT_STAT, 2 ( 2hz for waypoints, GPS raw, fence data, current waypoint, etc)
+  * SR3_EXTRA1, 5 ( 5hz for attitude and simulation state)
+  * SR3_EXTRA2, 2 ( 2hz for VFR_Hud data )
+  * SR3_EXTRA3, 3 ( 3hz for AHRS, Hardware Status, Wind )
+  * SR3_POSITION, 2 ( 2hz for location data )
+  * SR3_RAW_SENS, 2 ( 2hz for raw imu sensor data )
+  * SR3_RC_CHAN, 5 ( 5hz for radio input or radio output data )
+
 Notes: 
   * 57600 is default serial buad rate recommended when selecting APM / PX4 in config.h
   * Baud rate in OSD and APM/PX4 must match
   * Always try 57600 and 115200 if no data
   * GUI emulator currently only supports MSP - not MAVLINK
-  * The same process applies to higher serial ports 3-5
+  * The same process applies to higher serial ports 4-5
 
 ***
 ## Common GUI settings
