@@ -13,8 +13,10 @@
 ***
 ## QGroundControl - PX4 - Configure the MAVLINK settings
   * Connect to QGroundControl
-  * Set SYS_COMAPNION to OSD mode (157600 - sets OSD stream at 57600 baud, 8N1)
+  * Set SYS_COMPANION to OSD mode (157600 - sets OSD stream at 57600 baud, 8N1) to enable OSD data stream
+  * A reboot is required after changing SYS_COMAPNION
   * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html)
+  * OSD are normally connected to TELEM2 on pixhawk. Others may/will vary. 
 
 ***
 ## Mission Planner - APM - Configure the MAVLINK settings
