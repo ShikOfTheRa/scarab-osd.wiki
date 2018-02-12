@@ -59,6 +59,5 @@ Notes:
   * For Throttle data set Transmitter type on GUI other tab.(1.8 onwards).
   * If required, reverse channels as necessary on GUI other tab.(1.8 onwards).
   * Set MAVLINK SYS ID. Default is 1.(1.8 onwards).
-  * NOTE: GUI mode is currently displayed as 2 character MSP value. In MAVLINK systems this is typically 4 characters - with more in waypoint mode. Take this into consideration with screen customisation.
 
 
