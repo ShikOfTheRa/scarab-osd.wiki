@@ -1,5 +1,5 @@
 ### MWOSD firmware for OSD
-The latest consumer release of MWOSD is available from the [downloads page](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Downloads.md) or ZIP download link icon on www.mwosd.com
+The latest consumer release of MWOSD is available from the [downloads page](https://github.com/ShikOfTheRa/scarab-osd/wiki/Downloads) or ZIP download link icon on www.mwosd.com
 
 
 ### MWOSD GUI configurator
