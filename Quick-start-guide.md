@@ -37,7 +37,7 @@ Configuring MWOSD
 ***
 
 Software links 
-* MOWOSD source code for custom installs is available [here](https://github.com/ShikOfTheRa/scarab-osd/releases)
+* MWOSD source code for custom installs is available [here](https://github.com/ShikOfTheRa/scarab-osd/releases)
 * MWOSD GUI configurator is available [here]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
 * Arduino IDE is available available [here](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
  
