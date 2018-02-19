@@ -260,8 +260,8 @@ Note : Upgrades may require you to re-run TunnelBear
   * Google indicate they will provide an environment to run chrome apps standalone before store is closed
   * Google chrome is currently the preferred as it includes auto update
   * Google advise chrome store will remain until able to run apps standalone
-  * When google chrome store closes we will transition users to PC app
-  * There is no requirement to pay again when users are transferred 
+  * When google chrome store closes we will transition users to PC app which will be released with R1.8
+  * There is no requirement to pay again to be transferred transferred 
 
 
 
