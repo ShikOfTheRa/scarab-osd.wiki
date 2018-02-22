@@ -153,6 +153,11 @@ LOAD settings from file<br>
 <br>
 
 <hr />
+<h2>GUI - Elements</h2>
+<li>Efficiency - instantaneous Watts per kmh or mph<br>
+<li>Avg Efficiency - mAh used per minute of flight time<br>
+
+<hr />
 <h2>GUI - FC emulator</h2>
 <li>Use this to simulate a MSP class flight controller connected to your OSD (Betaflight, Cleanflight, iNav etc.)<br>
 <li>Primarily used for OSD development<br>
