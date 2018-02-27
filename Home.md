@@ -21,10 +21,7 @@ If you are still unable to resolve your issue, please raise your issue at the [F
 ### Beta test programme
 Please join in and help by testing and providing feedback on the [latest development](https://github.com/ShikOfTheRa/scarab-osd)
 
-### Full release downloads are available here:
+### Historical MWOSD release downloads are available here:
 [MWOSD downloads page](https://github.com/ShikOfTheRa/scarab-osd/wiki/Downloads)
 
-### Support continued development of MWOSD
-This is an open source project with development by volunteers on an unfunded basis.
-You can help continuing with improvements by donating just a couple of dollars towards the equipment needed to test the wide range of hardware MWOSD supports.
 
