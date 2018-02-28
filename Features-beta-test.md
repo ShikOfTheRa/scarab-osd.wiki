@@ -25,6 +25,7 @@ R1.8.0:
 * OSD    - PX4/APM - support for up to 16 channels
 * OSD    - PX4/APM - support for bat2 voltage from FC
 * OSD    - PX4/APM - support for different MAVSYSID configurable from GUI
+* OSD    - PX4/APM - support for system messages
 * OSD    - GPSOSD - RC TX config + PWM/PPM select for AEROMAX OSD hardware
 * OSD    - GPSOSD - HDOP display option
 * OSD    - GPSOSD – Auto re-calibrate home and altitude whilst waiting launch
@@ -32,6 +33,7 @@ R1.8.0:
 * OSD    - GPSOSD – Improved accuracy for home altitude setting
 * OSD    - GPSOSD – Amended config.h - more options available
 * OSD    - GPSOSD – Improved startup status indication
+* OSD    - BETAFLIGHT – support for MSP boxid changes
 * OSD    - xFLIGHT – Wind direction indicator  
 * OSD    - xFLIGHT – FC version displayed on home page
 * OSD    - Configurable from GUI - automatic battery cell count and alarms  
