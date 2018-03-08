@@ -1,5 +1,6 @@
 ---
 Not yet planned:
+* Barometric altitude - Mavlink and KK vario options
 * Adjustable brightness for characters
 * Improved first connect speed
 * Lost model display
