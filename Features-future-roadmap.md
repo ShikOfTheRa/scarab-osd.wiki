@@ -1,5 +1,6 @@
 ---
 Not yet planned:
+* Adjustable brightness for characters
 * Improved first connect speed
 * Lost model display
 * Efficiency-Glide range (https://github.com/night-ghost/minimosd-extra/blob/master/wiki/Pan_efficiency.md)
