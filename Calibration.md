@@ -79,3 +79,9 @@ NOTE: If using a hardware sensor connected to the Flight Controller, then ALL ad
   Click "WRITE" to save settings to OSD
 
 ---
+## Calibration - FC MAG sensor ##
+  Some FC (iNav/Betaflight/Cleanflight/Baseflight/MultiWii support mag calibration from OSD menu.
+
+  1. Select MAG calibration from within the OSD
+  1. Move rotate the FC in all directions as per instructions from the FC wiki / support pages
+  1. The timer on the OSD is historic - the OSD just sends the calibration initiation command - there is no save from OSD at the end - the FC completes that step. The actual timeline for completing the calibration is as per the FC design. On some FC, the led indicates the status of FC calibration.
