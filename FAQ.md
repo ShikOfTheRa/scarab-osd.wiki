@@ -256,12 +256,11 @@ Note : Upgrades may require you to re-run TunnelBear
 32 Google chrome app version / PC app version / Google store close - what is the difference 
   * For functionality there is no difference between the two
   * The same codebase is used. Simply different compiler to produce app
-  * There is no requirement to purchase both
-  * Google indicate they will provide an environment to run chrome apps standalone before store is closed
-  * Google chrome is currently the preferred as it includes auto update
-  * Google advise chrome store will remain until able to run apps standalone
-  * When google chrome store closes we will transition users to PC app which will be released with R1.8
-  * There is no requirement to pay again to be transferred transferred 
+  * On chrome store the version is 1.7.1.9/10 which supports 1.7 MWOSD
+  * As google has announced closure of the chrome store we started to produce 1.7 and 1.8 versions of PC app ready to migrate users.
+  * 95% of users were on Chrome – and the migration has started. ETA for completion Mid-April
+  * Chrome users will start to see their apps upgrade to 1.7.1.10 – this provides a key and instructions for enabling the transition to PC apps (and 1.8)
+  * There is no cost to transfer or need to buy again 1.8.
 
 
 
