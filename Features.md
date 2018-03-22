@@ -1,14 +1,83 @@
 Enhancement by product release:
 
+Key Improvements for `R1.8`:-
+
+* OSD    - PX4/APM – Airspeed 
+* OSD    - PX4/APM – Wind direction indicator 
+* OSD    - PX4/APM - All major MAVLINK modes supported 
+* OSD    - PX4/APM - waypoint step displayed when in WAYP mode 
+* OSD    - PX4/APM - distance to waypoint displayed when in WAYP mode 
+* OSD    - PX4/APM - temperature 
+* OSD    - PX4/APM - HDOP display
+* OSD    - PX4/APM - vertical speed
+* OSD    - PX4/APM - support for up to 16 channels
+* OSD    - PX4/APM - support for bat2 voltage from FC
+* OSD    - PX4/APM - support for different MAVSYSID configurable from GUI
+* OSD    - PX4/APM - support for system messages
+* OSD    - PX4/APM - support for more copter modes
+* OSD    - PX4/APM - initial support for ultrasonic sensor LIDAR
+* OSD    - GPSOSD - RC TX config + PWM/PPM select for AEROMAX OSD hardware
+* OSD    - GPSOSD - HDOP display option
+* OSD    - GPSOSD – Auto re-calibrate home and altitude whilst waiting launch
+* OSD    - GPSOSD – Improved accuracy for home location setting
+* OSD    - GPSOSD – Improved accuracy for home altitude setting
+* OSD    - GPSOSD – Amended config.h - more options available
+* OSD    - GPSOSD – Improved startup status indication
+* OSD    - BETAFLIGHT – support for MSP boxid changes
+* OSD    - xFLIGHT – Wind direction indicator  
+* OSD    - xFLIGHT – FC version displayed on home page
+* OSD    - Configurable from GUI - automatic battery cell count and alarms  
+* OSD    - Configurable from GUI - GPS alt and BARO alt
+* OSD    - Configurable from GUI - efficiency and average efficiency
+* OSD    - Configurable from GUI - max speed, max distance and total distance
+* OSD    - Configurable from GUI - display with major digits masked "XXX.DDDDDDD"
+* OSD    - Configurable from GUI - disable alarms (set to 0)
+* OSD    - Configurable from GUI - RSSI from RX channel
+* OSD    - Configurable from GUI - Audio Vario deadband and throttle cut
+* OSD    - Configurable from GUI - Vario bar size for increased resolution
+* OSD    - OSD support for Holybro PDB
+* OSD    - OSD support for ImpulseRC hardware
+* OSD    - Significantly improved AUTO DETECT for NTSC/PAL. Live autoswitching
+* OSD    - AEROMAX hardware - support for full KK barometric audiovario
+* OSD    - added option to disable flight timer (set timer to 0)
+* BUG    - MAVLINK incorrect distance calculation
+* BUG    - flight summary shown briefly in some scenarios. 
+* FONT   - Updated home arrow
+* FONT   - new direction / wind indicator arrow
+* FONT   - added home angle indicator icon
+* FONT   - added heading angle indicator icon
+* FONT   - added air speed indicator icon
+* FONT   - added ground speed indicator icon
+* FONT   - added max speed/alt/distance indicator icon
+* FONT   - updated efficiency indicator icon
+* FONT   - updated throttle indicator icon
+* FONT   - pitch / roll indicator icons
+* FONT   - added HDOP indicator icons
+* GUI    - full rework of system internals
+* GUI    - significantly more configurable items
+* GUI    - reads settings from OSD - accurate preview represenation
+* GUI    - more accurate preview represenation of actual OSD screen
+* GUI    - support for programming via passthough
+* GUI    - drag/drop elements on screen 
+* GUI    - enable/disable elements by switch 
+* GUI    - centre mouse click to select switch from screen element 
+* GUI    - MSP emulator changes to support iNAV 
+* GUI    - Set baud rate to 56k after flashing ardupilot/px4 
+
 ---
 
-Improvements currently in test releases `R1.7.3.X`:-
+Interim patch update improvements for `R1.7.4.1`:-
 
-* OSD    - GPS OSD more accurate home setting
-* OSD    - GPS OSD improved startup status display
-* OSD    - GPS OSD improved home detection improvements
+* OSD    - GPSOSD – Auto re-calibrate home and altitude whilst waiting launch
+* OSD    - GPSOSD – Improved accuracy for home location setting
+* OSD    - GPSOSD – Improved accuracy for home altitude setting
+* OSD    - GPSOSD – Amended config.h - more options available
+* OSD    - GPSOSD – Improved startup status indication
 * OSD    - Support for Holybro PDB
-
+* OSD    - MASKGPSLOCATION - display with masked digits "XXX.DDDDDDD" still find missing aircraft
+* OSD    - added option to disable flight timer (set timer to 0)
+* BUG    - MAVLINK incorrect distance calculation
+* BUG    - flight summary shown briefly in some scenarios. Stays until re-armed (MAVLINK) or 30 secs elapses (GPSOSD)
 ---
 
 Interim patch update improvements for `R1.7.3`:-
