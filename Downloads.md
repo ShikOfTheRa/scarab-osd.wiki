@@ -10,6 +10,7 @@ The latest releases are available [here](https://github.com/ShikOfTheRa/scarab-o
 Historic releases of MW OSD are here:-
 
 **Release 1.8 - 15/03/2018 :**
+
 [MW OSD R1.8](https://drive.google.com/uc?export=download&id=1cAsBGG0uMnC4A7m-2g_YzhOdvtYsx4Wk)
 
 **Release 1.7 - 10/03/2017 :**
