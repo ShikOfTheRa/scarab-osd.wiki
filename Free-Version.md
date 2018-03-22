@@ -1,4 +1,8 @@
-NOTE: Please consider the very small cost to run the latest version. It contains many bugfixes and enhancements. For GPSOSD and Ardupilot / PX4 users consider runnning 1.8 onwards as essential.
+### FREE version of MWOSD 
+
+This version of the MWOSD GUI and firmware is free and available to all at no charge.
+Please consider the very small cost to run the latest version. It contains many bugfixes and enhancements. 
+GPSOSD and Ardupilot / PX4 users should consider only running 1.8 and greater.
 
 ### Installing MWOSD 1.6 onto your hardware - for custom installations
 * Download [MW OSD 1.6 source code software zip](https://github.com/ShikOfTheRa/scarab-osd/releases).
