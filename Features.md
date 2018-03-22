@@ -1,5 +1,7 @@
 Enhancement by product release:
 
+---
+
 Key Improvements for `R1.8`:-
 
 * OSD    - PX4/APM – Airspeed 
