@@ -5,7 +5,7 @@
  - [User guide 1.8](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.8)
  - [FAQ](/ShikOfTheRa/scarab-osd/wiki/FAQ)
  - [Downloads](/ShikOfTheRa/scarab-osd/wiki/Downloads)
- - [Free version](/ShikOfTheRa/scarab-osd/wiki/Free-Version)
+ - [FREE version !!](/ShikOfTheRa/scarab-osd/wiki/Free-Version)
 
 # Installation
  - [Custom FW installation guide](/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide)
