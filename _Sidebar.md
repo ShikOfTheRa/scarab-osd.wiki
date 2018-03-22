@@ -5,9 +5,9 @@
  - [User guide 1.8](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.8)
  - [FAQ](/ShikOfTheRa/scarab-osd/wiki/FAQ)
  - [Downloads](/ShikOfTheRa/scarab-osd/wiki/Downloads)
- - [Free version](ShikOfTheRa/scarab-osd/wiki/Free-Version)
-# Installation
+ - [Free version](/ShikOfTheRa/scarab-osd/wiki/Free-Version)
 
+# Installation
  - [Custom FW installation guide](/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide)
  - [NAZE32 full system diagram](/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20NAZE32%20connection.PNG)
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
