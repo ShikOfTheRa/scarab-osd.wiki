@@ -5,9 +5,8 @@
 * GPSOSD and Ardupilot / PX4 users should consider only running 1.8 and greater.
 
 ### Installing MWOSD 1.6 onto your hardware - for custom installations
-* Download [MW OSD 1.6 source code software zip](https://github.com/ShikOfTheRa/scarab-osd/releases).
+* Download [MW OSD 1.6 source code software zip](https://drive.google.com/uc?export=download&id=0B2MInRUrbpWxdFdWVmRsSFJQdVE).
 * Download [Arduino](http://arduino.cc/en/Main/Software) (1.6.5 is build version)
-* Download the [PC APP]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
 * Connect OSD via USB and install any drivers necessary 
 * Open Arduino IDE and configure Arduino Board/Processor/Com port
 * From within Arduino IDE, and browse to / load MWOSD.INO from MW_OSD folder
