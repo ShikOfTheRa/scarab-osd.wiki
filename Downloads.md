@@ -1,9 +1,3 @@
-
----
-
-Pre-compiled binaries are now available to flash from within the GUI. Downloads should only be required if you want advanced features or customised installations.
-
-T
 ---
 
 ### MWOSD GUI configurator
@@ -11,6 +5,7 @@ T
 * The GUI now contains the most commonly used pre-compiled firmware for OSD
 * Downloads should only be required if you want advanced features or customised installations.
 
+---
 
 ### MWOSD historic source releases
 
