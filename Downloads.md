@@ -7,7 +7,11 @@ The latest releases are available [here](https://github.com/ShikOfTheRa/scarab-o
 
 ---
 
-Historic releases of MW OSD are here:-
+### MWOSD GUI configurator
+* GUI PC client versions can be downloaded from [here](https://github.com/ShikOfTheRa/scarab-osd/tree/master/MW_OSD_GUI)
+* The GUI now contains the most commonly used firmware for OSD
+
+### MWOSD historic source releases
 
 **Release 1.8 - 15/03/2018 :**
 
