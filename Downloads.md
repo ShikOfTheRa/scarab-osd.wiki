@@ -3,13 +3,14 @@
 
 Pre-compiled binaries are now available to flash from within the GUI. Downloads should only be required if you want advanced features or customised installations.
 
-The latest releases are available [here](https://github.com/ShikOfTheRa/scarab-osd/releases)
-
+T
 ---
 
 ### MWOSD GUI configurator
 * GUI PC client versions can be downloaded from [here](https://github.com/ShikOfTheRa/scarab-osd/tree/master/MW_OSD_GUI)
-* The GUI now contains the most commonly used firmware for OSD
+* The GUI now contains the most commonly used pre-compiled firmware for OSD
+* Downloads should only be required if you want advanced features or customised installations.
+
 
 ### MWOSD historic source releases
 
@@ -56,3 +57,4 @@ The latest releases are available [here](https://github.com/ShikOfTheRa/scarab-o
 [MW OSD R1](https://drive.google.com/uc?export=download&id=0B2MInRUrbpWxdkdHQTFtTzFrRm8)
 
 
+Other releases are available [here](https://github.com/ShikOfTheRa/scarab-osd/releases)
