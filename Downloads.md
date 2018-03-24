@@ -51,5 +51,6 @@
 
 [MW OSD R1](https://drive.google.com/uc?export=download&id=0B2MInRUrbpWxdkdHQTFtTzFrRm8)
 
+---
 
 Other releases are available [here](https://github.com/ShikOfTheRa/scarab-osd/releases)
