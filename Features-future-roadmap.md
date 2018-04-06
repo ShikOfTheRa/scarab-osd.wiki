@@ -1,5 +1,6 @@
 ---
 Not yet planned:
+* iNav Airspeed (if feasible with MSP v2)
 * Barometric altitude - Mavlink and KK vario options
 * Improved formatting of displayitem right justified. Hide leading spaces. e.g. mavdistance
 * Adjustable brightness for characters
