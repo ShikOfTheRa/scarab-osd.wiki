@@ -168,7 +168,8 @@ HARAKIRI USERS - ensure protocol set as follows:
 21 I get "Waiting FC” or "Waiting OSD". How do I fix it.
   * Ensure you are connected to the correct com port. 
   * Ensure baud rate in GUI matches baud rate on the OSD
-  * Ensure only the OSD is connected to programmer
+  * Ensure ONLY the OSD is connected to programmer. Disconnect other serial form OSD
+  * Ensure TX/RX are connected the correct way
   * If using OSDOGE ensure switch is in correct position for programming
   * If using cheap OSDOGE/BROSD clone, disconnect board from the Naze32
   * Restart PC – especially if hibernated
