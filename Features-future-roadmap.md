@@ -1,3 +1,12 @@
+R1.8 bugs:
+
+Confirmed - Arduopilot. Wind direction out by 180 - same for other minim firmware available.
+Unconfirmed - iNav. Baro alt displays 0 when baro used. GPS OK.
+Unconfirmed - iNav. Glidescope always shows lowest.
+Unconfirmed - iNav. Pitch values incorrect when yaw alignment changed.
+Unconfirmed - iNav. OSD LOW/MID/HIGH are switched around.
+Unconfirmed - All. RSSI incorrect function outside of limits for PWM values
+
 ---
 Not yet planned:
 * iNav Airspeed (if feasible with MSP v2)
