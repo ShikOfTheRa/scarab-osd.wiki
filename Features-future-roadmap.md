@@ -1,10 +1,15 @@
 R1.8 bugs:
 
-Confirmed - Arduopilot. Wind direction out by 180 - same for other minim firmware available.
-Unconfirmed - iNav. Baro alt displays 0 when baro used. GPS OK.
+Confirmed/fixed - Ardupilot. Wind direction out by 180 - same for other minim firmware available.
+Confirmed - iNav. Baro alt displays 0 when baro used. GPS OK.
 Unconfirmed - iNav. Glidescope always shows lowest.
-Unconfirmed - iNav. Pitch values incorrect when yaw alignment changed.
-Unconfirmed - iNav. OSD LOW/MID/HIGH are switched around.
+Cosmetic - iNav. Pitch values incorrect when yaw alignment changed.
+  - If value changes according to alignment this is an iNav issue. MSP target should not need to know alignment.
+  - I believe OSD and iNAV is working as intended. See comments below.
+  - Note this can be enabled in config.h using //#define INVERT_PITCH_SIGN
+  - Not sure there is any standard for pitch up being positive. I will make pitch up being positive as it seems more popular. From next service pack
+Confirmed/fixed - iNav. OSD LOW/MID/HIGH are switched around.
+
 Unconfirmed - All. RSSI incorrect function outside of limits for PWM values
 
 ---
