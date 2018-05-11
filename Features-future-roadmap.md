@@ -12,10 +12,13 @@ R1.8 bugs:
 
 * Unconfirmed - All. RSSI incorrect function outside of limits for PWM values
 
+R1.8+ Pending test
+
+* iNav Airspeed 
+* iNav GPS DOP
+
 ---
 Not yet planned:
-* iNav Airspeed (if feasible with MSP v2)
-* iNav GPS DOP
 * Barometric altitude - Mavlink and KK vario options
 * Improved formatting of displayitem right justified. Hide leading spaces. e.g. mavdistance
 * Adjustable brightness for characters
