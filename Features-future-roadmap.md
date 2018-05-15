@@ -11,6 +11,7 @@ R1.8 bugs:
   - Not sure there is any standard for pitch up being positive. I will make pitch up being positive as it seems more popular. From next service pack.
 
 * Unconfirmed - All. RSSI incorrect function outside of limits for PWM values
+* Unconfirmed - All. imperial miles handling incorrect
 
 R1.8+ Pending test
 
@@ -22,6 +23,7 @@ Not yet planned:
 * Barometric altitude - Mavlink and KK vario options
 * Improved formatting of displayitem right justified. Hide leading spaces. e.g. mavdistance
 * Adjustable brightness for characters
+* UBLOX Galileo support
 * Improved first connect speed
 * Lost model display
 * Efficiency-Glide range (https://github.com/night-ghost/minimosd-extra/blob/master/wiki/Pan_efficiency.md)
