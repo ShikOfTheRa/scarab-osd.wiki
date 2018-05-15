@@ -4,6 +4,7 @@ R1.8 bugs:
 * Confirmed/fixed - iNav. Baro alt displays 0 when baro used. GPS OK
 * Confirmed/fixed - iNav. OSD LOW/MID/HIGH are switched around
 * Confirmed/fixed - iNav. Glidescope always shows lowest
+* Confirmed/fixed - All. imperial miles handling incorrect
 * Cosmetic - iNav. Pitch values incorrect when yaw alignment changed
   - If value changes according to alignment this is an iNav issue. MSP target should not need to know alignment.
   - I believe OSD and iNAV is working as intended. See comments below.
@@ -11,7 +12,6 @@ R1.8 bugs:
   - Not sure there is any standard for pitch up being positive. I will make pitch up being positive as it seems more popular. From next service pack.
 
 * Unconfirmed - All. RSSI incorrect function outside of limits for PWM values
-* Unconfirmed - All. imperial miles handling incorrect
 
 R1.8+ Pending test
 
