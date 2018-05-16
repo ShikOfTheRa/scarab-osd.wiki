@@ -20,6 +20,8 @@ R1.8+ Pending test
 
 ---
 Not yet planned:
+* MSP V2 support
+* Turdtle mode support. status ex
 * Barometric altitude - Mavlink and KK vario options
 * Improved formatting of displayitem right justified. Hide leading spaces. e.g. mavdistance
 * Adjustable brightness for characters
