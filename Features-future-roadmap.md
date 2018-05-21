@@ -20,6 +20,7 @@ R1.8+ Pending test
 
 ---
 Not yet planned:
+* MSP_RTC support
 * MSP V2 support
 * Turdtle mode support. status ex
 * Barometric altitude - Mavlink and KK vario options
