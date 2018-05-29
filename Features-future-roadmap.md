@@ -26,6 +26,7 @@ R1.8+ Pending test
 
 ---
 Not yet planned:
+* Display conditional GPS only Move to GUI - adjustable brightness
 * Move to GUI - adjustable brightness
 * Move to GUI Sonar Altitude / higher resolution 
 * Fresnel warning indicator/glidescope
