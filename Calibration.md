@@ -1,7 +1,7 @@
 ---
 ## Calibration - general ##
 
-A calculator for approximate calibration values is available [here](https://github.com/ShikOfTheRa/scarab-osd/raw/master/OTHER/DOCUMENTATION/MW%20OSD%20R1.8%20Current%20and%20RSSI%20calibration.xlsx)
+A calculator for APPROXIMATE calibration values is available [here](https://github.com/ShikOfTheRa/scarab-osd/raw/master/OTHER/DOCUMENTATION/MW%20OSD%20R1.8%20Current%20and%20RSSI%20calibration.xlsx)
 
 ---
 
