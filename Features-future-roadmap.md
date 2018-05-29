@@ -13,33 +13,41 @@ R1.8 bugs:
 
 * Unconfirmed - All. RSSI incorrect function outside of limits for PWM values
 
+R1.8+ new features completed
+
+* iNav GPS DOP
+
 R1.8+ Pending test
 
 * iNav Airspeed 
-* iNav GPS DOP
+* iNav RTC - display date/time when armed for logging
+* iNav RTC - display date/time on any screen layout
+* Mavlink component id now an option in config
 
 ---
 Not yet planned:
-* MSP_RTC support
-* MSP V2 support
+* Move to GUI - adjustable brightness
+* Move to GUI Sonar Altitude / higher resolution 
+* Fresnel warning indicator/glidescope
 * Turdtle mode support. status ex
-* Barometric altitude - Mavlink and KK vario options
-* Improved formatting of displayitem right justified. Hide leading spaces. e.g. mavdistance
-* Adjustable brightness for characters
-* UBLOX Galileo support
-* Improved first connect speed
 * Lost model display
+* Barometric altitude - Mavlink and KK vario options
+* Improved first connect speed
+* ALT options - bar / gps / asl /agl
+* GPS time for UBLOX
+* Display GPS max instead of BARO max at end of flight summary
+
+
+* AUTOBAUD discovery
+* Improved formatting of display item right justified. Hide leading spaces. e.g. mavdistance
+* UBLOX Galileo support
 * Efficiency-Glide range (https://github.com/night-ghost/minimosd-extra/blob/master/wiki/Pan_efficiency.md)
 * Percent battery used (capacity is set in the FC setup)
-* ALT options - bar / gps / asl /agl
 * menu access from GPSOSD
 * Amend BF/CF support for MSP changes https://github.com/ShikOfTheRa/scarab-osd/pull/410
 * Support for displaying PID RPW values for in flight tuning
-* Display GPS max instead of BARO max at end of flight summary
 * Fast start - Autodetect MAX ready or timeout
-* GPS time for UBLOX
 * Thermal Assistant
-* Sonar Altitude 
 * Add output pin support - based upon RC data
 * Adjustable ranges for activating layouts
 * LTM - add ability to generate GPS heading data.
@@ -56,7 +64,6 @@ Not yet planned:
 * Flight path vector
 * Navigation mode layout
 * Implement more descriptive "help" text within confih.h
-* Improve icon buttons
 * Improved heading / pitch& roll graphics 
 * Move AHI/crosshair with camera gimbal RC ch
 * Use aernotautical units - knots - speed, nautical miles - distance, feet - altitude
