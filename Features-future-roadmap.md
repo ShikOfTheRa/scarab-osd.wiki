@@ -26,6 +26,7 @@ R1.8+ Pending test
 
 ---
 Not yet planned:
+* iNAV via mavlink telemetry
 * Display conditional GPS only Move to GUI - adjustable brightness
 * Move to GUI - adjustable brightness
 * Move to GUI Sonar Altitude / higher resolution 
