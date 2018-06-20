@@ -38,6 +38,7 @@ Not yet planned:
 * ALT options - bar / gps / asl /agl
 * GPS time for UBLOX
 * Display GPS max instead of BARO max at end of flight summary
+* Sensor input mapping to outputs (Analog/PPM)
 
 
 * AUTOBAUD discovery
