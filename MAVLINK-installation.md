@@ -11,7 +11,8 @@
 * OSD will require fonts to be uploaded from GUI 
 
 
-*** ## Serial connection
+*** 
+## Serial connection
   * OSD are normally connected to TELEM2 on Pixhawk. Others may/will vary. 
   * 57600 is default serial buad rate for APM / PX4
   * Baud rate in OSD and APM/PX4 must match
