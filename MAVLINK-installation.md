@@ -31,15 +31,7 @@
   * Locate serial parameters in parameter list.
   * Enable serial telemetry - SERIALX_BAUD, 57 (telemetry output at 57600 of serial port X).
   * On GUI, as of version 1.8.2 there is an option which attempts to autoconfigure OSD default mavlink settings.
-
-***
-## Mission Planner - APM - Configuring the MAVLINK stream settings for custom installs
-  * Connect to Mission Planner.
-  * Go to config/tuning.
-  * Locate parameters in parameter list.
-  * Enter / verify the following parameters and save.
-
-If you are connecting OSD to telemetry X port. (OSD telemetry is normally Serial 2
+  * Alternatively, enter / verify the following parameters and save:
   * SERIALX_BAUD, 57 (telemetry output at 57600)
   * SRX_EXT_STAT, 2 ( 2hz for waypoints, GPS raw, fence data, current waypoint, etc)
   * SRX_EXTRA1, 5 ( 5hz for attitude and simulation state)
@@ -49,10 +41,8 @@ If you are connecting OSD to telemetry X port. (OSD telemetry is normally Serial
   * SRX_RAW_SENS, 2 ( 2hz for raw imu sensor data )
   * SRX_RC_CHAN, 5 ( 5hz for radio input or radio output data )
 
-
 Notes: 
-  * GUI emulator currently only supports MSP - not MAVLINK
-  * The same process applies to higher serial ports 4-5
+  * MWOSD GUI emulator currently only supports MSP - not MAVLINK
 
 ***
 ## Common GUI settings
