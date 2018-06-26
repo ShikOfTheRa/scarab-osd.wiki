@@ -9,21 +9,35 @@
 * **TAKE NOTE**: Default baud is 115200. For APM/PX4/Ardupilot/MAVLINK it is 57600
 * Click "Connect" icon and amend settings as you require
 * OSD will require fonts to be uploaded from GUI 
- 
+
+
+*** ## Serial connection
+  * OSD are normally connected to TELEM2 on Pixhawk. Others may/will vary. 
+  * 57600 is default serial buad rate for APM / PX4
+  * Baud rate in OSD and APM/PX4 must match
+  * Always try 57600 and 115200 if no data 
 ***
 ## QGroundControl - PX4 - Configure the MAVLINK settings
   * Connect to QGroundControl
   * Set SYS_COMPANION to OSD mode (157600 - sets OSD stream at 57600 baud, 8N1) to enable OSD data stream
   * A reboot is required after changing SYS_COMAPNION
   * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html)
-  * OSD are normally connected to TELEM2 on pixhawk. Others may/will vary. 
+  * On GUI, as of version 1.8.2 there is an option which attempts to autoconfigure OSD default mavlink settings
 
 ***
 ## Mission Planner - APM - Configure the MAVLINK settings
-  * Connect to Mission Planner
-  * Go to config/tuning
-  * Locate parameters in parameter list
-  * Enter / verify the following parameters and save
+  * Connect to Mission Planner.
+  * Go to config/tuning.
+  * Locate serial parameters in parameter list.
+  * Enable serial telemetry - SERIALX_BAUD, 57 (telemetry output at 57600 of serial port X).
+  * On GUI, as of version 1.8.2 there is an option which attempts to autoconfigure OSD default mavlink settings.
+
+***
+## Mission Planner - APM - Configuring the MAVLINK stream settings for custom installs
+  * Connect to Mission Planner.
+  * Go to config/tuning.
+  * Locate parameters in parameter list.
+  * Enter / verify the following parameters and save.
 
 If you are connecting OSD to telemetry X port. (OSD telemetry is normally Serial 2
   * SERIALX_BAUD, 57 (telemetry output at 57600)
@@ -37,9 +51,6 @@ If you are connecting OSD to telemetry X port. (OSD telemetry is normally Serial
 
 
 Notes: 
-  * 57600 is default serial buad rate recommended when selecting APM / PX4 in config.h
-  * Baud rate in OSD and APM/PX4 must match
-  * Always try 57600 and 115200 if no data
   * GUI emulator currently only supports MSP - not MAVLINK
   * The same process applies to higher serial ports 4-5
 
@@ -54,17 +65,17 @@ Notes:
   * Set MAVLINK SYS ID. Default is 1.(1.8 onwards).
 
 ***
-## Advanced PX4 configuration
+## Advanced PX4 configuration - changing mavlink packet rates for improved screen refresh speeds
   * Edit (or create) extras.txt on SD card - (/fs/microsd/etc/extras.txt))
-mavlink start  -d /dev/ttyS2 -b 57600-m custom
-mavlink stream -d /dev/ttyS2 -s RC_CHANNELS_RAW -r 2
-mavlink stream -d /dev/ttyS2 -s HEARTBEAT -r 1
-mavlink stream -d /dev/ttyS2 -s ATTITUDE -r 10
-mavlink stream -d /dev/ttyS2 -s SYS_STATUS -r 2
-mavlink stream -d /dev/ttyS2 -s GPS_RAW_INT -r 2
-mavlink stream -d /dev/ttyS2 -s SYSTEM_TIME -r 2
-mavlink stream -d /dev/ttyS2 -s VFR_HUD -r 5
-
-
+  *  Include following (note example is for serial 2 - ttyS2)
+  * mavlink start  -d /dev/ttyS2 -b 57600-m custom
+  * mavlink stream -d /dev/ttyS2 -s RC_CHANNELS -r 2
+  * mavlink stream -d /dev/ttyS2 -s HEARTBEAT -r 1
+  * mavlink stream -d /dev/ttyS2 -s SYS_STATUS -r 2
+  * mavlink stream -d /dev/ttyS2 -s VFR_HUD -r 5
+  * mavlink stream -d /dev/ttyS2 -s ATTITUDE -r 10
+  * mavlink stream -d /dev/ttyS2 -s GPS_RAW_INT -r 2
+  * mavlink stream -d /dev/ttyS2 -s SYSTEM_TIME -r 2
+  * mavlink stream -d /dev/ttyS2 -s STATUSTEXT -r 2
 
 
