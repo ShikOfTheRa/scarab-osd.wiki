@@ -25,35 +25,16 @@
   * Locate parameters in parameter list
   * Enter / verify the following parameters and save
 
-If you are connecting OSD to telemetry 1 port
-  * SERIAL1_BAUD, 57 (telemetry output at 57600)
-  * SR1_EXT_STAT, 2 ( 2hz for waypoints, GPS raw, fence data, current waypoint, etc)
-  * SR1_EXTRA1, 5 ( 5hz for attitude and simulation state)
-  * SR1_EXTRA2, 2 ( 2hz for VFR_Hud data )
-  * SR1_EXTRA3, 3 ( 3hz for AHRS, Hardware Status, Wind )
-  * SR1_POSITION, 2 ( 2hz for location data )
-  * SR1_RAW_SENS, 2 ( 2hz for raw imu sensor data )
-  * SR1_RC_CHAN, 5 ( 5hz for radio input or radio output data )
+If you are connecting OSD to telemetry X port. (OSD telemetry is normally Serial 2
+  * SERIALX_BAUD, 57 (telemetry output at 57600)
+  * SRX_EXT_STAT, 2 ( 2hz for waypoints, GPS raw, fence data, current waypoint, etc)
+  * SRX_EXTRA1, 5 ( 5hz for attitude and simulation state)
+  * SRX_EXTRA2, 2 ( 2hz for VFR_Hud data )
+  * SRX_EXTRA3, 3 ( 3hz for AHRS, Hardware Status, Wind )
+  * SRX_POSITION, 2 ( 2hz for location data )
+  * SRX_RAW_SENS, 2 ( 2hz for raw imu sensor data )
+  * SRX_RC_CHAN, 5 ( 5hz for radio input or radio output data )
 
-If you are connecting OSD to telemetry 2 port:
-  * SERIAL2_BAUD, 57 (telemetry output at 57600)
-  * SR2_EXT_STAT, 2 ( 2hz for waypoints, GPS raw, fence data, current waypoint, etc)
-  * SR2_EXTRA1, 5 ( 5hz for attitude and simulation state)
-  * SR2_EXTRA2, 2 ( 2hz for VFR_Hud data )
-  * SR2_EXTRA3, 3 ( 3hz for AHRS, Hardware Status, Wind )
-  * SR2_POSITION, 2 ( 2hz for location data )
-  * SR2_RAW_SENS, 2 ( 2hz for raw imu sensor data )
-  * SR2_RC_CHAN, 5 ( 5hz for radio input or radio output data )
-
-If you are connecting OSD to telemetry 3 port:
-  * SERIAL3_BAUD, 57 (telemetry output at 57600)
-  * SR3_EXT_STAT, 2 ( 2hz for waypoints, GPS raw, fence data, current waypoint, etc)
-  * SR3_EXTRA1, 5 ( 5hz for attitude and simulation state)
-  * SR3_EXTRA2, 2 ( 2hz for VFR_Hud data )
-  * SR3_EXTRA3, 3 ( 3hz for AHRS, Hardware Status, Wind )
-  * SR3_POSITION, 2 ( 2hz for location data )
-  * SR3_RAW_SENS, 2 ( 2hz for raw imu sensor data )
-  * SR3_RC_CHAN, 5 ( 5hz for radio input or radio output data )
 
 Notes: 
   * 57600 is default serial buad rate recommended when selecting APM / PX4 in config.h
@@ -71,5 +52,19 @@ Notes:
   * For Throttle data set Transmitter type on GUI other tab.(1.8 onwards).
   * If required, reverse channels as necessary on GUI other tab.(1.8 onwards).
   * Set MAVLINK SYS ID. Default is 1.(1.8 onwards).
+
+***
+## Advanced PX4 configuration
+  * Edit (or create) extras.txt on SD card - (/fs/microsd/etc/extras.txt))
+mavlink start  -d /dev/ttyS2 -b 57600-m custom
+mavlink stream -d /dev/ttyS2 -s RC_CHANNELS_RAW -r 2
+mavlink stream -d /dev/ttyS2 -s HEARTBEAT -r 1
+mavlink stream -d /dev/ttyS2 -s ATTITUDE -r 10
+mavlink stream -d /dev/ttyS2 -s SYS_STATUS -r 2
+mavlink stream -d /dev/ttyS2 -s GPS_RAW_INT -r 2
+mavlink stream -d /dev/ttyS2 -s SYSTEM_TIME -r 2
+mavlink stream -d /dev/ttyS2 -s VFR_HUD -r 5
+
+
 
 
