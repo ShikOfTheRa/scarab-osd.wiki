@@ -16,7 +16,6 @@ This page describes some of the methods for configuring and using MWOSD with Mav
 * Click "Connect" icon and amend settings as you require
 * OSD will require fonts to be uploaded from GUI 
 
-*** 
 ## Important notes
   * OSD are normally connected to TELEM2 on Pixhawk. Others may/will vary. 
   * 57600 is default serial baud rate for Ardupilot/PX4
@@ -24,20 +23,12 @@ This page describes some of the methods for configuring and using MWOSD with Mav
   * Always try 57600 and 115200 if no data 
 
 ***
-## QGroundControl - PX4 - Configure the MAVLINK settings
-  * Connect to QGroundControl
-  * Set SYS_COMPANION to OSD mode (157600 - sets OSD stream at 57600 baud, 8N1) to enable OSD data stream
-  * A reboot is required after changing SYS_COMAPNION
-  * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html)
-  * On GUI, as of version 1.8.2 there is an option which attempts to autoconfigure OSD default mavlink settings
-
-***
-## Mission Planner - APM - Configure the MAVLINK settings
+## Ardupilot - Configuring the MAVLINK settings
   * Connect to Mission Planner.
   * Go to config/tuning.
   * Locate serial parameters in parameter list.
   * Enable serial telemetry - SERIALX_BAUD, 57 (telemetry output at 57600 of serial port X).
-  * On GUI, as of version 1.8.2 there is an option which attempts to autoconfigure OSD default mavlink settings.
+On the MWOSD GUI, as of version 1.8.2, there is now an option which attempts to autoconfigure OSD default mavlink settings.
   * Alternatively, enter / verify the following parameters and save:
   * SERIALX_BAUD, 57 (telemetry output at 57600)
   * SRX_EXT_STAT, 2 ( 2hz for waypoints, GPS raw, fence data, current waypoint, etc)
@@ -50,6 +41,14 @@ This page describes some of the methods for configuring and using MWOSD with Mav
 
 Notes: 
   * MWOSD GUI emulator currently only supports MSP - not MAVLINK
+
+***
+## QGroundControl - PX4 - Configure the MAVLINK settings
+  * Connect to QGroundControl
+  * Set SYS_COMPANION to OSD mode (157600 - sets OSD stream at 57600 baud, 8N1) to enable OSD data stream
+  * A reboot is required after changing SYS_COMAPNION
+  * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html)
+  * On GUI, as of version 1.8.2 there is an option which attempts to autoconfigure OSD default mavlink settings
 
 ***
 ## Common GUI settings
