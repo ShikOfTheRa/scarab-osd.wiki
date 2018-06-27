@@ -1,9 +1,10 @@
+***
 ## Supported Mavlink configurations
 This page describes some of the methods for configuring and using MWOSD with Mavlink based Flight Controllers:
 * Ardupilot 
 * PX4 
 
-
+***
 ## Installing and configuring OSD firmware
 
 * Purchase and download the [PC GUI configurator](https://www.virtualpilot.co.uk/index.php?route=product/category&path=62) 
