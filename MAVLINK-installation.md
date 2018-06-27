@@ -13,7 +13,7 @@ This page describes some of the methods for configuring and using MWOSD with Mav
 * Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware"
 * Click "Flash FW" button 
 * Select correct baud rate
-* **TAKE NOTE**: Default baud is 115200. For Ardupilot/PX4 it is 57600
+* **TAKE NOTE**: Default MWOSD baud is 115200. For default Ardupilot/PX4 set it to 57600
 * Click "Connect" icon and amend settings as you require
 * OSD will require fonts to be uploaded from GUI 
 
