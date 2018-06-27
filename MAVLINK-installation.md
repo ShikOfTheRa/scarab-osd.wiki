@@ -28,6 +28,7 @@ This page describes some of the methods for configuring and using MWOSD with Mav
   * Go to config/tuning.
   * Locate serial parameters in parameter list.
   * Enable serial telemetry - SERIALX_BAUD, 57 (telemetry output at 57600 of serial port X).
+
 On the MWOSD GUI, as of version 1.8.2, there is now an option which attempts to autoconfigure OSD default mavlink settings.
   * Alternatively, enter / verify the following parameters and save:
   * SERIALX_BAUD, 57 (telemetry output at 57600)
