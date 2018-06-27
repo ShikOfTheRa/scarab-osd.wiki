@@ -34,7 +34,7 @@ This page describes some of the methods for configuring and using MWOSD with Mav
 
 
 ***
-## Ardupilot - Configuring the MAVLINK settings
+## ARDUPILOT - Configuring the MAVLINK settings
   * Connect to Mission Planner.
   * Go to config/tuning.
   * Locate serial parameters in parameter list.
@@ -53,15 +53,12 @@ On the MWOSD GUI, as of version 1.8.2, there is now an option which attempts to 
 ***
 ## PX4 - Configuring the MAVLINK settings
   * Connect to QGroundControl
-  * Set SYS_COMPANION to OSD mode (157600 - sets OSD stream at 57600 baud, 8N1) to enable OSD data stream
+  * Set SYS_COMPANION to OSD mode (157600) to enable OSD data stream
   * A reboot is required after changing SYS_COMPANION
   * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html)
 
 
-***
-## Advanced PX4 configuration - changing mavlink packet rates for improved screen refresh speeds
-  * Edit (or create) extras.txt on SD card - (/fs/microsd/etc/extras.txt))
-  *  Include following (note example is for serial 2 - ttyS2)
+Default PX4 OSD refresh speed is quite low. If this is an issue, for improved screen refresh speeds, edit (or create) extras.txt on SD card in the "etc" folder. i.e. "/etc/extras.txt". The following should be included (note example is for serial 2 - ttyS2):
   * mavlink start  -d /dev/ttyS2 -b 57600-m custom
   * mavlink stream -d /dev/ttyS2 -s RC_CHANNELS -r 2
   * mavlink stream -d /dev/ttyS2 -s HEARTBEAT -r 1
