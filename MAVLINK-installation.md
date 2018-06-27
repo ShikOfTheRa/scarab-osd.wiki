@@ -7,26 +7,26 @@ This page describes some of the methods for configuring and using MWOSD with Mav
 ***
 ## Installing and configuring OSD firmware
 
-* Purchase and download the [PC GUI configurator](https://www.virtualpilot.co.uk/index.php?route=product/category&path=62) 
-* Connect OSD via USB and install any drivers necessary 
-* Select Com port
-* Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware"
-* Click "Flash FW" button 
-* Select correct baud rate
-* **TAKE NOTE**: Default MWOSD baud is 115200. For default Ardupilot/PX4 set it to 57600
-* Click "Connect" icon and amend settings as you require
-* OSD will require fonts to be uploaded from GUI 
+* Purchase and download the [PC GUI configurator](https://www.virtualpilot.co.uk/index.php?route=product/category&path=62). 
+* Connect OSD via USB and install any drivers necessary. 
+* Select Com port.
+* Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware".
+* Click "Flash FW" button. 
+* Select correct baud rate.
+* **TAKE NOTE**: Default MWOSD baud is 115200. For default Ardupilot/PX4 set it to 57600.
+* Click "Connect" icon and amend settings as you require.
+* OSD will require fonts to be uploaded from GUI. 
 
 ## Important notes
   * OSD are normally connected to TELEM2 on Pixhawk. Others may/will vary. 
-  * 57600 is default serial baud rate for Ardupilot/PX4
-  * Baud rate in OSD and Ardupilot/PX4 must match
-  * MWOSD GUI emulator currently only supports MSP - not MAVLINK
+  * 57600 is default serial baud rate for Ardupilot/PX4.
+  * Baud rate in OSD and Ardupilot/PX4 must match.
+  * MWOSD GUI emulator currently only supports MSP - not MAVLINK.
 
 ## Common GUI settings
   * For Voltage from Flight Controller set "Use Flight Controller" on GUI voltage tab.
   * For Amperage from Flight Controller set "Use Flight Controller" on GUI amperage tab.
-  * NOTE: RSSI from Flight Controller is not always implemented correctly in many MAVLINK FC
+  * NOTE: RSSI from Flight Controller is not always implemented correctly in many MAVLINK FC.
   * If RSSI from FC does not work, use direct or via FC RC channel. 
   * For Throttle data set Transmitter type on GUI other tab.(1.8 onwards).
   * If required, reverse channels as necessary on GUI other tab.(1.8 onwards).
@@ -52,21 +52,21 @@ On the MWOSD GUI, as of version 1.8.2, there is now an option which attempts to 
 
 ***
 ## PX4 - Configuring the MAVLINK settings
-  * Connect to QGroundControl
-  * Set SYS_COMPANION to OSD mode (157600) to enable OSD data stream
-  * A reboot is required after changing SYS_COMPANION
-  * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html)
+  * Connect to QGroundControl.
+  * Set SYS_COMPANION to OSD mode (157600) to enable OSD data stream.
+  * A reboot is required after changing SYS_COMPANION.
+  * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html).
 
 
 Default PX4 OSD refresh speed is quite low. If this is an issue, for improved screen refresh speeds, edit (or create) extras.txt on SD card in the "etc" folder. i.e. "/etc/extras.txt". The following should be included (note example is for serial 2 - ttyS2):
   * mavlink start  -d /dev/ttyS2 -b 57600-m custom
-  * mavlink stream -d /dev/ttyS2 -s RC_CHANNELS -r 2
+  * mavlink stream -d /dev/ttyS2 -s RC_CHANNELS -r 3
   * mavlink stream -d /dev/ttyS2 -s HEARTBEAT -r 1
-  * mavlink stream -d /dev/ttyS2 -s SYS_STATUS -r 2
-  * mavlink stream -d /dev/ttyS2 -s VFR_HUD -r 5
-  * mavlink stream -d /dev/ttyS2 -s ATTITUDE -r 10
-  * mavlink stream -d /dev/ttyS2 -s GPS_RAW_INT -r 2
-  * mavlink stream -d /dev/ttyS2 -s SYSTEM_TIME -r 2
-  * mavlink stream -d /dev/ttyS2 -s STATUSTEXT -r 2
+  * mavlink stream -d /dev/ttyS2 -s SYS_STATUS -r 3
+  * mavlink stream -d /dev/ttyS2 -s VFR_HUD -r 10
+  * mavlink stream -d /dev/ttyS2 -s ATTITUDE -r 15
+  * mavlink stream -d /dev/ttyS2 -s GPS_RAW_INT -r 3
+  * mavlink stream -d /dev/ttyS2 -s SYSTEM_TIME -r 3
+  * mavlink stream -d /dev/ttyS2 -s STATUSTEXT -r 3
 
 
