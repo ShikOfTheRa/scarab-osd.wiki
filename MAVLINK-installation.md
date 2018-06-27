@@ -22,6 +22,15 @@ This page describes some of the methods for configuring and using MWOSD with Mav
   * Baud rate in OSD and Ardupilot/PX4 must match
   * MWOSD GUI emulator currently only supports MSP - not MAVLINK
 
+## Common GUI settings
+  * For Voltage from Flight Controller set "Use Flight Controller" on GUI voltage tab.
+  * For Amperage from Flight Controller set "Use Flight Controller" on GUI amperage tab.
+  * NOTE: RSSI from Flight Controller is not always implemented correctly in many MAVLINK FC
+  * If RSSI from FC does not work, use direct or via FC RC channel. 
+  * For Throttle data set Transmitter type on GUI other tab.(1.8 onwards).
+  * If required, reverse channels as necessary on GUI other tab.(1.8 onwards).
+  * Set MAVLINK SYS ID. Default is 1.(1.8 onwards).
+
 
 ***
 ## Ardupilot - Configuring the MAVLINK settings
@@ -40,25 +49,13 @@ On the MWOSD GUI, as of version 1.8.2, there is now an option which attempts to 
   * SRX_RAW_SENS, 3 ( 3hz for raw imu sensor data )
   * SRX_RC_CHAN, 3 ( 3hz for radio input or radio output data )
 
-Notes: 
-
 ***
 ## PX4 - Configuring the MAVLINK settings
   * Connect to QGroundControl
   * Set SYS_COMPANION to OSD mode (157600 - sets OSD stream at 57600 baud, 8N1) to enable OSD data stream
-  * A reboot is required after changing SYS_COMAPNION
+  * A reboot is required after changing SYS_COMPANION
   * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html)
-  * On GUI, as of version 1.8.2 there is an option which attempts to autoconfigure OSD default mavlink settings
 
-***
-## Common GUI settings
-  * For Voltage from Flight Controller set "Use Flight Controller" on GUI voltage tab.
-  * For Amperage from Flight Controller set "Use Flight Controller" on GUI amperage tab.
-  * NOTE: RSSI from Flight Controller is not always implemented correctly in many MAVLINK FC
-  * If RSSI from FC does not work, use direct or via FC RC channel. 
-  * For Throttle data set Transmitter type on GUI other tab.(1.8 onwards).
-  * If required, reverse channels as necessary on GUI other tab.(1.8 onwards).
-  * Set MAVLINK SYS ID. Default is 1.(1.8 onwards).
 
 ***
 ## Advanced PX4 configuration - changing mavlink packet rates for improved screen refresh speeds
