@@ -20,7 +20,8 @@ This page describes some of the methods for configuring and using MWOSD with Mav
   * OSD are normally connected to TELEM2 on Pixhawk. Others may/will vary. 
   * 57600 is default serial baud rate for Ardupilot/PX4
   * Baud rate in OSD and Ardupilot/PX4 must match
-  * Always try 57600 and 115200 if no data 
+  * MWOSD GUI emulator currently only supports MSP - not MAVLINK
+
 
 ***
 ## Ardupilot - Configuring the MAVLINK settings
@@ -29,22 +30,20 @@ This page describes some of the methods for configuring and using MWOSD with Mav
   * Locate serial parameters in parameter list.
   * Enable serial telemetry - SERIALX_BAUD, 57 (telemetry output at 57600 of serial port X).
 
-On the MWOSD GUI, as of version 1.8.2, there is now an option which attempts to autoconfigure OSD default mavlink settings.
-  * Alternatively, enter / verify the following parameters and save:
+On the MWOSD GUI, as of version 1.8.2, there is now an option which attempts to autoconfigure OSD default mavlink settings. Alternatively, enter the following parameters and save:
   * SERIALX_BAUD, 57 (telemetry output at 57600)
-  * SRX_EXT_STAT, 2 ( 2hz for waypoints, GPS raw, fence data, current waypoint, etc)
-  * SRX_EXTRA1, 5 ( 5hz for attitude and simulation state)
-  * SRX_EXTRA2, 2 ( 2hz for VFR_Hud data )
+  * SRX_EXT_STAT, 3 ( 3hz for waypoints, GPS raw, fence data, current waypoint, etc)
+  * SRX_EXTRA1, 10 ( 10hz for attitude and simulation state)
+  * SRX_EXTRA2, 5 ( 5hz for VFR_Hud data )
   * SRX_EXTRA3, 3 ( 3hz for AHRS, Hardware Status, Wind )
-  * SRX_POSITION, 2 ( 2hz for location data )
-  * SRX_RAW_SENS, 2 ( 2hz for raw imu sensor data )
-  * SRX_RC_CHAN, 5 ( 5hz for radio input or radio output data )
+  * SRX_POSITION, 3 ( 3hz for location data )
+  * SRX_RAW_SENS, 3 ( 3hz for raw imu sensor data )
+  * SRX_RC_CHAN, 3 ( 3hz for radio input or radio output data )
 
 Notes: 
-  * MWOSD GUI emulator currently only supports MSP - not MAVLINK
 
 ***
-## QGroundControl - PX4 - Configure the MAVLINK settings
+## PX4 - Configuring the MAVLINK settings
   * Connect to QGroundControl
   * Set SYS_COMPANION to OSD mode (157600 - sets OSD stream at 57600 baud, 8N1) to enable OSD data stream
   * A reboot is required after changing SYS_COMAPNION
