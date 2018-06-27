@@ -1,3 +1,9 @@
+## Supported Mavlink configurations
+This page describes some of the methods for configuring and using MWOSD with Mavlink based Flight Controllers:
+* Ardupilot 
+* PX4 
+
+
 ## Installing and configuring OSD firmware
 
 * Purchase and download the [PC GUI configurator](https://www.virtualpilot.co.uk/index.php?route=product/category&path=62) 
@@ -6,17 +12,17 @@
 * Click "Flash" Icon, Select firmware from drop down list and click ""Load online hex firmware"
 * Click "Flash FW" button 
 * Select correct baud rate
-* **TAKE NOTE**: Default baud is 115200. For APM/PX4/Ardupilot/MAVLINK it is 57600
+* **TAKE NOTE**: Default baud is 115200. For Ardupilot/PX4 it is 57600
 * Click "Connect" icon and amend settings as you require
 * OSD will require fonts to be uploaded from GUI 
 
-
 *** 
-## Serial connection
+## Important notes
   * OSD are normally connected to TELEM2 on Pixhawk. Others may/will vary. 
-  * 57600 is default serial buad rate for APM / PX4
-  * Baud rate in OSD and APM/PX4 must match
+  * 57600 is default serial baud rate for Ardupilot/PX4
+  * Baud rate in OSD and Ardupilot/PX4 must match
   * Always try 57600 and 115200 if no data 
+
 ***
 ## QGroundControl - PX4 - Configure the MAVLINK settings
   * Connect to QGroundControl
