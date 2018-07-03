@@ -13,7 +13,9 @@ By default the temperature support is enabled in MWOSD from 1.8.2 onwards.
 ### Calibration 
 * Calibration values need to be adjusted. Dafaults are approx values.
 * Typically require to set  value to 0.
-* Adjust "AUX zero calibration" to get correct calibrated temperature. 931 should be starting value.
+* Adjust "AUX zero calibration" to get correct calibrated temperature. 
+* 931 should be starting value if using a 1.1v reference voltage.
+* 204 should be starting value if using a 5v reference voltage.
 
 
 ### Hardware Connection
