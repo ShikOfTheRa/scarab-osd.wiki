@@ -8,6 +8,7 @@ By default the temperature support is enabled in MWOSD from 1.8.2 onwards.
 * If this is not a sensor reading required, a directly conencted LM35 can be used. 
 * To enable this, a custom install with Arduino is required. 
 * #define USE_TEMPERATURE_SENSOR will need to be enabled in config.h
+* #define TEMPERATUREMAX 50 sets a Temperature warning value of 50
 
 ### Calibration 
 * Calibration values need to be adjusted. Dafaults are approx values.
@@ -20,5 +21,3 @@ By default the temperature support is enabled in MWOSD from 1.8.2 onwards.
 * The default "Aux" pin is A1 - or Amperage pin on the minim OSD hardware. For Aeromax hardware this is the Aux pin A6 which is the pin furthest away from BAT1 pin  
 * https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/LM35.png
 
-### Configuration options - config.h
-* #define TEMPERATUREMAX 50           // Temperature warning value
