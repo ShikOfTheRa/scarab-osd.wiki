@@ -16,6 +16,6 @@ By default the temperature support is enabled in MWOSD from 1.8.2 onwards.
 
 ### Configuration options - config.h
 
-#define TEMPERATUREMAX 50           // Temperature warning value
-#define TEMPCAL_0      0            // Calibration value for 0 degrees C (range = 0-1024 as per arduino analogue) 
-#define TEMPCAL_100    931          // Calibration value for 100 degrees C (range = 0-1024 as per arduino analogue. 931 = 1v for a 1.1v reference) 
+* #define TEMPERATUREMAX 50           // Temperature warning value
+* #define TEMPCAL_0      0            // Calibration value for 0 degrees C (range = 0-1024 as per arduino analogue) 
+* #define TEMPCAL_100    931          // Calibration value for 100 degrees C (931 = approx 1v for sensor at 100 degrees C) 
