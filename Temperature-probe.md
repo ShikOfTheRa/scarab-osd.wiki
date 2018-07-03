@@ -7,7 +7,10 @@ By default the temperature support is enabled in MWOSD from 1.8.2 onwards.
 * MAvlink provides temperature within its data stream from the FC. 
 * If this is not a sensor reading required, a directly conencted LM35 can be used. 
 * To enable this, a custom install with Arduino is required. 
-* #define HARDWARE_TEMERATURE_LM35 will need to be enabled in config.h
+* #define USE_TEMPERATURE_SENSOR will need to be enabled in config.h
+* AUX channel zero and calibration values need to be adjusted
+* Starting values for AUX channel zero and calibration values are 0 and 931
+
 
 ### Hardware Connection
 * Connect the LM35 as per the diagram at the link below.
@@ -17,5 +20,3 @@ By default the temperature support is enabled in MWOSD from 1.8.2 onwards.
 ### Configuration options - config.h
 
 * #define TEMPERATUREMAX 50           // Temperature warning value
-* #define TEMPCAL_0      0            // Calibration value for 0 degrees C (range = 0-1024 as per arduino analogue) 
-* #define TEMPCAL_100    931          // Calibration value for 100 degrees C (931 = approx 1v for sensor at 100 degrees C) 
