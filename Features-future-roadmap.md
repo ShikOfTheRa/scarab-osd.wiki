@@ -25,7 +25,9 @@ R1.8+ Pending test
 * Mavlink component id now an option in config
 
 ---
-Not yet planned:
+Requests - Not yet planned:
+* Show autohtottle values. Not just raw
+* Show cell voltage option - GUI
 * iNAV via mavlink telemetry
 * Display conditional GPS only Move to GUI - adjustable brightness
 * Move to GUI - adjustable brightness
