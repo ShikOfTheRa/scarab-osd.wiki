@@ -19,12 +19,9 @@ MWOSD now supports a directly connected hardware analogue airspeed sensor - MPXV
 * Note typically, airspeed is set to zero when in disarmed / non flying state
 
 
-
-
 ### Hardware Connection
-* Connect the LM35 as per the diagram at the following links:
-* [Generic connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/LM35.png)
-* [AeroMax OSD](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20with%20LM35%20temerature%20sensor.jpg)
+* Connect the mpxv7002dp as per the diagram at the following links:
+* [Generic connection diagram](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/mpxv7002dp.png)
 * The default "Aux" pin is A1 - or Amperage pin on the minim OSD hardware. 
 * For Aeromax OSD hardware the Aux pin is A6 leaving Amperage pin free.  
 
