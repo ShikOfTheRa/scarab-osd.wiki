@@ -20,6 +20,9 @@ By default the temperature support is enabled in MWOSD from 1.8.2 onwards.
 
 ### Hardware Connection
 * Connect the LM35 as per the diagram at the link below.
-* The default "Aux" pin is A1 - or Amperage pin on the minim OSD hardware. For Aeromax hardware this is the Aux pin A6 which is the pin furthest away from BAT1 pin  
-* https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/LM35.png
+* [Generic](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20with%20LM35%20temerature%20sensor.jpg)
+* [AeroMax OSD](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/LM35.png)
+* The default "Aux" pin is A1 - or Amperage pin on the minim OSD hardware. 
+* For Aeromax hardware the Aux pin is A6 leaving Amperage pin free.  
+
 
