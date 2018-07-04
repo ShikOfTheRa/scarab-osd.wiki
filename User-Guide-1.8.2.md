@@ -30,14 +30,17 @@ WORK IN PROGRESS !!!
 
 <h3>FONT Tools</h3>
 
+<b>Change Font</b>
+<li>Select one of the bundled fonts ready for upload. </li>
+
+<b>Upload Font</b>
+<li>Uploads current loaded fontfile from the GUI into the OSD</li>
+
 <b>Edit Font</b>
-<li>Editor for currently loaded font file </li>
+<li>Edit / save / load a custom font file</li>
 
-<b>Write Font</b>
-<li>Uploads fontfile from the GUI into the OSD </li>
-
-<b>Load Font</b>
-<li>Browse for an alternative font file to load into the GUI </li>
+<b>Logo editor</b>
+<li>Create your own custom pilot icon!</li>
 
 <h3>OSD Controls</h3>
 
@@ -61,6 +64,7 @@ WORK IN PROGRESS !!!
 <li>Auto Detect – Use battery cell count – this uses configured fixed cell count and alarm values for the battery state gauge and alarms.<br>
 <li>Auto Detect – Autodetect cell count / alarm – this autodetects the number of cells and determines alarm voltage based upon the autodetect cell alarm voltage.<br>
 <li>Voltage adjust - use this to adjust the displayed voltage to match the actual battery voltage. Note if voltage is taken from the flight controller this adjustment is not applicable.<br>
+<li>Battery icon - shows static or remaining capacity battery icon<br>
 <li>Voltage alarm - if not using autodetect, set this to the voltage at which you require the battery voltage to start to flash.<br>
 <br>
 <b>Amperage</b>
@@ -89,41 +93,53 @@ WORK IN PROGRESS !!!
 <b>Display Callsign</b>
 <li>Disabled - do not show callsign<br>
 <li>Show permanently - always on when enabled in screen layout.<br>
-<li>Display every 4 seconds every minute - when enabledin screen layout.<br>
+<li>Display every 4 seconds every minute - when enabled in screen layout.<br>
+<li>Display pilot icon – disables pilot icon instead of text.<br>
 <br>
-<b>Reference Voltage</b>
-<li>You must select this if you wish to use > 4s<br>
-<li>You must select this if you wish to use HW current sensor or Analogue RSSI<br>
-<li>!!NOTE!! This requires a smooth power supply to the OSD when enabled<br>
-<br>
-<b>Other</b>
-<li>Video signal - select AUTODETECT, NTSC or PAL to match your Camera<br>
-<li>Transmitter type – select transmitter  channel ordering for APM/PX4/MAVLINK <br>
-<li>Mavlink system id – must match id of FC. Default is 1 <br>
-<li>Test alarms – enable/disable prominent alalrm messages such as “Low Voltage” <br>
+<b>Display</b>
+<li>Metric or Imperial for units of display and measurements<br>
+<li>Text alarms – enable/disable prominent alarm messages such as “Low Voltage” <br>
 <li>Throttle display type - shows PWM throttle value or %<br>
 <li>Vario indicator size – single character or multiple rows for increased resolution<br>
-<li>Metric or Imperial for units of display and measurements<br>
-<li>Transmitter reverse – channel reversing if needed for APM/PX4/MAVLINK <br>
-<li>Battery Health icon - shows static or remaining capacity battery icon<br>
-<li>Statistics – show statistics for full flight or since armed<br>
 <li>Map mode – display aircraft, home or both positions as a map relative to launch<br>
-<li>Analog sensor type – 1.1v is more accurate, but mandatory to use 5v for > 4s or if using direct analog RSSI or current sensors<br>
-<li>Audio vario deadband – if not zero, creates an area of no sound around horizontal flight<br>
-<li> Audio vario throttle switch – if throttle is above this value, audio vario is suppressed as under power. 1000 always off, 2000 always on <br>
-<br>
-<b>GPS</b>
 <li>Display type - enables masking of major GPS digits with false values. Replace these with co-ordinates of the area to find downed aircraft<br>
-<li>Fixedwing BARO/ALT - enables use of BARO and MAG data instead of GPS. GPS is default and previously always used for OSD<br>
+<li>Flight date/time  – displays date and time at arming for record of flight. Where supported<br>
+<li>High res altitude  – displays altitude in xx.x format when lower than threshold<br>
+<li>Flight mode display  – displays mode in icon or test format – MSP based FC only<br>
+<li>Brightness  – reduce opacity of black and white OSD text<br>
 <br>
+
+<b>Other</b>
+<li>Analog sensor type – 1.1v is more accurate, but mandatory to use 5v for > 4s or if using direct analog RSSI or current sensors<br>
+<li>Video signal - select AUTODETECT, NTSC or PAL to match your Camera<br>
+<li>Statistics – show statistics for full flight or since armed<br>
+<li>Fixedwing alt/heading - enables use of BARO and MAG data instead of GPS. GPS is default and previously always used for OSD<br>
+
 <b>LAYOUT</b>
 <li>OSD screen switch - choose to enable screen switching by FC OSD switch function (2 layouts) or RC channel (3 layouts) <br>
 <li>RC channel – channel used for Screen switch if enabled<br>
 <br>
+
+<b>GPS OSD</b>
+<li>Transmitter type – select transmitter  channel ordering for GPS OSD if using RC  input<br>
+<li>Transmitter reverse – channel reversing if needed for GPS OSD if using RC  input <br>
+<li>RC source – for Aeromax OSD users – specify RC channel input type – PWM or  PPM<br>
+<br>
+
+<b>Mavlink</b>
+<li>Mavlink system id – must match id of FC. Default is 1 <br>
+<li>Mavlink alarm threshold – display mavlink alarms up to the value specified. E.g. only emergency or info - all <br>
+<li>Mavlink autoconfigure – attempts to autoconfigure FC for optimum settings – APM only <br>
+<li>Transmitter type – select transmitter  channel ordering for GPS OSD if using RC  input<br>
+<li>Transmitter reverse – channel reversing if needed for GPS OSD if using RC  input <br>
+<br>
+
 <b>HUD</b>
 <li>Sidebar height – adjust height of HUD sidebars <br>
 <li>Sidebar width – adjust separation of sidebars<br>
+<li>AHI minor – enable smaller AHI secondary bars<br>
 <br>
+
 <b>Alarms</b>
 <li>Setting to 0 disables alarm<br>
 <li>Distance Alarm - use this to set alarm warning for max distance</b>
@@ -131,6 +147,14 @@ WORK IN PROGRESS !!!
 <li>Speed Alarm    - use this to set alarm warning for max speed<br>
 <li>Timer  Alarm   - use this to set alarm warning for timer (in minutes)<br>
 <br>
+
+<b>Custom</b>
+<li>Audio vario deadband – if not zero, creates an area of no sound around horizontal flight<br>
+<li> Audio vario throttle switch – if throttle is above this value, audio vario is suppressed as under power. 1000 always off, 2000 always on <br>
+<li> AUX sensor calibration – temperature probe or airspeed sensor <br>
+<br>
+
+
 <b>VTX</b>
 <li>Adjust VTX values for supported FC<br>
 <br>
