@@ -1,9 +1,10 @@
 ### FREE version of MWOSD 
 
-* This version of the MWOSD GUI and firmware is free and available to all at no charge.
+* This early version of the MWOSD GUI and firmware is free and available to all at no charge.
 * Please consider the very small cost to run the latest version. It contains many bugfixes and enhancements. 
 * The small cost of the GUI helps fund continued and future development
 * GPSOSD and Ardupilot / PX4 users should consider only running 1.8 and greater.
+* DUE TO ITS AGE, SERIOUSLY CONSIDER UPGRADING TO LATEST VERSION 
 
 ### Installing MWOSD 1.6 onto your hardware - for custom installations
 * Download [MW OSD 1.6 source code software zip](https://drive.google.com/uc?export=download&id=0B2MInRUrbpWxdFdWVmRsSFJQdVE).
