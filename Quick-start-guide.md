@@ -18,7 +18,7 @@
 ### Installing MWOSD onto your hardware - for custom installations
 * Download [MW OSD source code software zip](https://github.com/ShikOfTheRa/scarab-osd/releases) of your choice.
 * Download [Arduino](http://arduino.cc/en/Main/Software) (1.6.5 is build version)
-* Download the [PC APP]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
+* Purchase and download the [PC APP]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
 * Connect OSD via USB and install any drivers necessary 
 * Open Arduino IDE and configure Arduino Board/Processor/Com port
 * From within Arduino IDE, and browse to / load MWOSD.INO from MW_OSD folder
