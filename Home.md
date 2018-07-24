@@ -3,7 +3,7 @@ The latest pre-built consumer release of MWOSD can be installed directly from wi
 
 ### MWOSD GUI configurator
 * The GUI for configuring MWOSD is available to purchase for a nominal fee [here](https://www.virtualpilot.co.uk/index.php?route=product/product&path=62&product_id=53).
-* GUI PC client versions can be downloaded from [here](https://github.com/ShikOfTheRa/scarab-osd/tree/master/MW_OSD_GUI)
+* GUI PC client versions can be downloaded from [here](https://github.com/ShikOfTheRa/scarab-osd-gui/tree/master/MW_OSD_GUI)
 
 ### Support or Contact
 Support for MWOSD comes from the growing community of users and supporters. Their feedback and assistance is recognised and essential to the success of MWOSD.
