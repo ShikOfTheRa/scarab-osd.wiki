@@ -17,6 +17,7 @@ Key Improvements for `R1.9`:-
 * OSD    - Speed can be displayed in meters per second. For custom builds only
 * OSD    - Default MSP Serial Speed increased – 50% increase in screen element refresh
 * OSD    - Pilot Icon – GUI supported support for a customisable pilot image icon to be displayed instead of callsign
+* OSD    - Alternative Efficiency display option via config.h - mah used per km/mile travelled.
 * GUI    - LM35 temperature calibration can now be completed from the GUI
 * GUI    - Screen character brightness can be set from the GUI
 * GUI    - GPSTIME support – home timezone can be set. Default is UTC. Note Summer time is not compensated for
