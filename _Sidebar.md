@@ -8,12 +8,12 @@
  - [FREE version !!](/ShikOfTheRa/scarab-osd/wiki/Free-Version)
 
 # Installation
+ - [GPS OSD installation](/ShikOfTheRa/scarab-osd/wiki/GPS-OSD-installations)
+ - [Ardupilot APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [Custom FW installation guide](/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide)
  - [NAZE32 full system diagram](/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20NAZE32%20connection.PNG)
- - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
- - [Ardupilot APM installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [PX4 installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
- - [GPS OSD installation](/ShikOfTheRa/scarab-osd/wiki/GPS-OSD-installations)
+ - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
 
 # Reference
  - [User guide 1.9](https://github.com/ShikOfTheRa/scarab-osd/wiki/User-Guide-1.9)
