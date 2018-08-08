@@ -1,6 +1,34 @@
 Enhancement by product release:
 
 ---
+Key Improvements for `R1.9`:-
+
+* OSD    - GUI supported display flight modes as icons or text. Excludes Ardupilot/ PX4 at present 
+* OSD    - GPSTIME support – GUI supported display at arming for flight records.  Alternatively display always or never. 
+* OSD    - GPSTIME support – Ardupilot/PX4/iNAV/Betaflight 
+* OSD    - Ardupilot/PX4 – GUI supporedt different tx channel ordering and reversing for menu access.
+* OSD    - Ardupilot/PX4 – very intermittent home altitude bugfix
+* OSD    - Ardupilot/PX4 – mavlink throttle value used instead of RC channel by default
+* OSD    - Ardupilot/PX4 – configurable FC alarms level display. Display only alarms levels required 
+* OSD    - MSPV2 – support for updated iNAv protocol
+* OSD    - iNAV – support for displaying airspeed from FC
+* OSD    - Support for GUI configurable higher resolution altitude display e.g. up to 100 meters display x.x m
+* OSD    - Support for Dual RSSI display – RSSI + LQ. For custom builds only
+* OSD    - Speed can be displayed in meters per second. For custom builds only
+* OSD    - Default MSP Serial Speed increased – 50% increase in screen element refresh
+* OSD    - Pilot Icon – GUI supported support for a customisable pilot image icon to be displayed instead of callsign
+* GUI    - LM35 temperature calibration can now be completed from the GUI
+* GUI    - Screen character brightness can be set from the GUI
+* GUI    - GPSTIME support – home timezone can be set. Default is UTC. Note Summer time is not compensated for
+* GUI    - Ardupilot/PX4 – Mavlink component id can be amended for custom builds
+* GUI    - Ardupilot – Support for autoconfiguring of Mavlink if possible with significantly improved refresh speeds.
+* GUI    - Many improvements to make screen preview approximation closer to actual.
+* BUG    - Glideangle bugfix resolved 
+* BUG    - Crosshair support for GPS/Non GPS standalone OSD 
+* FONT   - Font files updated to support features 
+* FONT   - Bold font file significantly updated to a more modern, digital and fresher look. 
+
+---
 
 Key Improvements for `R1.8`:-
 
