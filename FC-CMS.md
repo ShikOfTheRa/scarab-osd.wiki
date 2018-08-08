@@ -10,11 +10,6 @@ FC firmware must be built with `CMS` and `USE_MSP_DISPLAYPORT` or equivalent opt
 Many already have this enabled if there are enough resources on the FC.
 
 
-## MWOSD configuration
-
-In `Config.h`, `CANVAS_SUPPORT` option must be enabled.
-
-
 ## How to use
 
 BETAFLIGHT, CLEANFLIGHT and iNAV options in releases of MWOSD from November 2017 onwards have this enabled by default.
