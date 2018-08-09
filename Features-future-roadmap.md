@@ -5,7 +5,8 @@ R1.9 Bugs:
 
 ---
 Requests - Not yet planned:
-* Alarms MASK
+* GUI PAL/NTSC preview accuracy
+* Glidescope options - scope/angle/display on angle
 * Lead/trail icon MASK
 * Antenna tracker
 * Selectable crosshair fonts
