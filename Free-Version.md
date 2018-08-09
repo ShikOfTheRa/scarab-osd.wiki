@@ -42,7 +42,7 @@ The free version is available in the MWOSD 1.6 download pack.
 * Processor = Atmega328((5v,16 MHz)
 * Port = COMX that matches your USB connection to the OSD hardware
 
-### PLEASE CONSIDER UPGRADING TO ACCESS ALL THE IMPROVEMENTS BELOW 
+### PLEASE CONSIDER UPGRADING TO ACCESS ALL THE IMPROVEMENTS BELOW:
 
 Key Improvements for `R1.9`:-
 
