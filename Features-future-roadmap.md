@@ -5,6 +5,8 @@ R1.9 Bugs:
 
 ---
 Requests - Not yet planned:
+* I2C comapss / acc
+* 8s support
 * GUI PAL/NTSC preview accuracy
 * Glidescope options - scope/angle/display on angle
 * Lead/trail icon MASK
@@ -16,7 +18,7 @@ Requests - Not yet planned:
 * iNAV via mavlink telemetry
 * Display conditional GPS info only 
 * Fresnel warning indicator/glidescope
-* Turdtle mode support. status ex
+* Turdtle / cock mode support. status ex
 * Lost model display
 * Barometric altitude - Mavlink and KK vario options
 * Improved first connect speed
