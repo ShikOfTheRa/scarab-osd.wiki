@@ -5,7 +5,7 @@ MWOSD supports a variety of flight controllers using the MAVLINK protocol
 
 It is important to select the correct one to ensure correct operation. 
 This will be mostly noticeable in the reporting of the active flight mode on the OSD.
-When selecting the right firmware variant for MWOSD, you will need to establish which firmware you are running and it may not initially be obvious as will be indicated furteh rbelow.
+When selecting the right firmware variant for MWOSD, you will need to establish which firmware you are running and it may not initially be obvious as will be indicated further below.
 
 There are currently choices two supported Flight Controller firmware supported:
 * Ardupilot
