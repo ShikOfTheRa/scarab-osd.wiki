@@ -13,7 +13,7 @@ There are currently choices two supported Flight Controller firmware supported:
 
 
 ***
-Seems simple right? Unfortunately there is some understandable confusion between the two. Here are some of the reasons as to why:
+Seems simple right? Unfortunately there is some understandable confusion between the two:
 * Ardupilot was ported as an application to run on the PX4 operating system
 * Hardware was released as part of the “PX4” packaged called PX4FMU and PX4IO
 * Ardupilot or PX4 firmware could both run on the PX4 hardware
