@@ -25,13 +25,13 @@ Hardware:
 * [Hardware supported by Ardupilot](http://ardupilot.org/plane/docs/common-autopilots.html)
 
 ***
-Configuration software
+Configuration software:
 * QGroundcontrol is largely associated with PX4
 * Mission Planner is largely associated with Ardupilot
 * [Configuration software list](http://ardupilot.org/plane/docs/common-choosing-a-ground-station.html#common-choosing-a-ground-station)
 
 ***
-Summary
+Summary:
 * All that really matters is choosing the correct MWOSD firmware variant
 * If you see incorrect modes displayed or the mode shows as PX4 or APM, then there is a high probability you have the incorrect firmware or aircraft type installed on MWOSD.
 * If you are not sure – if you use Qgroundcontrol select PX4 otherwise select Ardupilot 
