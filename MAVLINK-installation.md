@@ -4,6 +4,8 @@ This page describes some of the methods for configuring and using MWOSD with Mav
 * Ardupilot 
 * PX4 
 
+[read here to help determine the correct chopice](https://github.com/ShikOfTheRa/scarab-osd/wiki/Ardupilot-or-PX4)
+
 ***
 ## Installing and configuring OSD firmware
 
