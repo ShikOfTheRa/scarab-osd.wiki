@@ -11,6 +11,7 @@ There are currently choices two supported Flight Controller firmware supported:
 * Ardupilot
 * PX4 
 
+**If you are not sure – if you use Qgroundcontrol select PX4 otherwise select Ardupilot** 
 
 ***
 Seems simple right? Unfortunately there is some understandable confusion between the two:
