@@ -1,7 +1,7 @@
 ***
 ## Supported Mavlink configurations
-This page describes some of the methods for configuring and using MWOSD with Mavlink based Flight Controllers:
-* Ardupilot 
+This page describes some of the methods for configuring and using MWOSD with Mavlink based Flight Controllers running the following firmware:
+* Ardupilot (e.g. ArduPlane/ArduCopter)
 * PX4 
 
 [Read here to help determine the correct choice](https://github.com/ShikOfTheRa/scarab-osd/wiki/Ardupilot-or-PX4)
@@ -36,7 +36,7 @@ This page describes some of the methods for configuring and using MWOSD with Mav
 
 
 ***
-## ARDUPILOT - Configuring the MAVLINK settings
+## ARDUPILOT (ARDUPLANE/ARDUCOPTER) - Configuring the MAVLINK settings
   * Connect to Mission Planner.
   * Go to config/tuning.
   * Locate serial parameters in parameter list.
