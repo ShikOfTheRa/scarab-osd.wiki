@@ -2,7 +2,7 @@
 ***
 
 ### Installing MWOSD onto your hardware - for standard installations
-* Purchase and download the [PC APP]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53)
+* Purchase and download the [PC APP]( https://www.virtualpilot.co.uk/index.php?route=product/product&product_id=53). It is token amount to cover costs. 
 * Connect OSD via USB and install any drivers necessary 
 * Select Com port
 * Click "Flash" Icon
