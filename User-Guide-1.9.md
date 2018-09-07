@@ -1,6 +1,5 @@
 ---
 
-WORK IN PROGRESS !!!
 
 ## User Guide - Index 
 
