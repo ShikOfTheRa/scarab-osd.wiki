@@ -105,17 +105,18 @@ HARAKIRI USERS - ensure protocol set as follows:
 ---
 
 12 GUI – unable to program. “programming FAILED Sending… receviceData timeout”
-  * This is typically a mismatch between the Flight controller type and the OSD controller selected in config.h
-  * Latest version of OSD should correct for this
-
----
-
-13 Data does not save when press write on the GUI.
   * Ensure your cabling is correct. Normally TX FC of USB programmer > RX of OSD and vice-versa
   * Ensure you have correct com port selected
   * Ensure no other 5v power source else is connected to the board. Only USB programmer should be connected
   * Ensure all 6 connections are used between programmer and OSD. 4 wire does not normally work
   * Always try a PC restart
+
+---
+
+13 Data does not save when press write on the GUI.
+  * If unable to update firmware, also check rx/tx connections are correct.
+  * Ensure USB programmer provides correct voltage
+  * Note some programmers have 3.3v/5v selection text swapped. Verify with a meter
 
 ---
 
