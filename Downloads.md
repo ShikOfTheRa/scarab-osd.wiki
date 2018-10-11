@@ -7,7 +7,7 @@
 
 ---
 
-### Source releases
+### MWOSD source code
 
 [Latest build](https://github.com/ShikOfTheRa/scarab-osd/archive/master.zip)
 
