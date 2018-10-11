@@ -7,6 +7,12 @@
 
 ---
 
+### Source releases
+
+[Latest build](https://github.com/ShikOfTheRa/scarab-osd/archive/master.zip)
+
+---
+
 ### MWOSD historic source releases
 
 **Release 1.8 - 15/03/2018 :**
