@@ -1,16 +1,19 @@
-DEBUG display paprmaters
-  * RC    - RC channels PPM Value. 1500 means probably not receiving any data.
-  * ANAL  - Analog input values in order of BAT1/BAT2/AMPS/RSSI/TEMP.
-  * PWM   - PWM input values in order of RSSI / AEROMAX OSD PPM input.
-  * D0-D4 - Developer value - test values.
-  * SAT   - Number of satellites received.
-  * ARM   - Armed status. 
-  * Loop  - Number of times the OSD runs its routines per second.
-  * RX    - Number of bytes received on serial port per second.
-  * PKT   - Number of valid data packets of data received per second.
-  * MEM   - Developer value - amount of free volatile memory available. Not Program memory.   
+This is a guide to help troubleshoot connectivity issues with Flight Controllers.
 
----
+Step 1 - flash OSD with 
+  * device  = utilities
+  * Variant = debug
+  * Type    = 115kMSP (for FC with serial MSP Betaflight/iNAV etc.) 
+
+Step 2 - test from PC GUI
+  * select correct PC com port
+  * select 115k speed
+  * click connect
+  * if values for RX and PKT are not zero, this indicates OSD is working 
+
+Step 3 - test with FC connected
+  * if BOTH values for BOTH RX and PKT are not zero, this indicates OSD is receiving valid data 
+  * if either values for RX or PKT are displaying zero, this indicates OSD is not receiving valid data. 
 
 Troubleshooting : RX - count of RX data receive per second. 
   * A non zero value here means data is being received from connected device such as Flight Controller or GPS. 
@@ -24,8 +27,17 @@ Troubleshooting : PKT - count of valid packets of data received per second.
   * This usually means everything is working correctly. 
   * It does not mean it is receiving all the information required for all features.
 
-NOTE: OSD must also be configured for the correct device it is connected to.
-  * enable both //DEBUG 4 and //APM if using a MAVLINK based Flight Controller. 
-  * The default one within firmware flasher is for MSP based systems only. 
 ---
+DEBUG display parameters
+  * RC    - RC channels PPM Value. 1500 means probably not receiving any data.
+  * ANAL  - Analog input values in order of BAT1/BAT2/AMPS/RSSI/TEMP.
+  * PWM   - PWM input values in order of RSSI / AEROMAX OSD PPM input.
+  * D0-D4 - Developer value - test values.
+  * SAT   - Number of satellites received.
+  * ARM   - Armed status. 
+  * Loop  - Number of times the OSD runs its routines per second.
+  * RX    - Number of bytes received on serial port per second.
+  * PKT   - Number of valid data packets of data received per second.
+  * MEM   - Developer value - amount of free volatile memory available. Not Program memory.   
 
+---
