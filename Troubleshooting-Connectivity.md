@@ -15,6 +15,7 @@ Step 3 - test with FC connected
   * if BOTH values for BOTH RX and PKT are not zero, this indicates OSD is receiving valid data 
   * if either values for RX or PKT are displaying zero, this indicates OSD is not receiving valid data. 
 
+---
 Troubleshooting : RX - count of RX data receive per second. 
   * A non zero value here means data is being received from connected device such as Flight Controller or GPS. 
   * This usually means the cabling is correct although watch for two things connected at same time. 
