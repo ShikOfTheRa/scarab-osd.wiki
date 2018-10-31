@@ -1,10 +1,6 @@
-R1.9 Bugs:
-
-
-* Mavlink component id now an option in config
-
 ---
 Requests - Not yet planned:
+* Flight time remaining
 * I2C comapss / acc
 * 8s support
 * GUI PAL/NTSC preview accuracy
