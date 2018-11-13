@@ -9,9 +9,13 @@
 * A standard installation wiring diagram is available [here](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/VIRTUALPILOT%20AEROMAX/VP%20AEROMAX%20OSD%20-%20GPS%20ONLY%20connection%20example.jpg)
 
 ***
-## AEROMAX OSD hardware - or custom builds - config.h file
-* Additional functionality available - throttle value, virtual current sensor, OSD menu access
-* AEROMAX OSD users can take an additional  PWM throttle or full PPM input
-* Use GPSOSD config tab to match transmitter type
+## Minim OSD hardware - or custom builds - config.h file
+Additional functionality is available via custom build options - use the RSSI input pin as a PWM throttle channel providing throttle and virtual current sensor information. Full PPM is also supported which can provide throttle information, RSSI via PPM stream, full menu access and virtual current sensor. 
+
+***
+## AEROMAX OSD hardware
+This is the most developed minim OSD board and has all standard functionality plus can use RSSI via PWM and full PPM control simultaneously.
+
+* Use GPSOSD config tab to match transmitter type, reverse channels and set the input type.
 
 ***
