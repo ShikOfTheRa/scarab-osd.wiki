@@ -181,6 +181,7 @@ LOAD settings from file<br>
 <h2>GUI - Elements</h2>
 <li>Efficiency - instantaneous Watts per kmh or mph<br>
 <li>Avg Efficiency - mAh used per minute of flight time<br>
+<li>Time remaining - Estimate of flight time remaining based upon mAh used per minute of flight time<br>
 
 <hr />
 <h2>GUI - FC emulator</h2>
