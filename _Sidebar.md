@@ -16,12 +16,9 @@
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
 
 # Reference
- - [User guide 1.9](https://github.com/ShikOfTheRa/scarab-osd/wiki/User-Guide-1.9)
- - [User guide 1.8](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.8)
- - [User guide 1.7](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.7)
- - [User guide 1.6](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.6)
+ - [User guide 1.9](/ShikOfTheRa/scarab-osd/wiki/User-Guide-1.9)
  - [Calibration](/ShikOfTheRa/scarab-osd/wiki/Calibration)
- - [Camera compatibility](/ShikOfTheRa/scarab-osd/wiki/compatibility)
+ - [Arduplilot vs PX4](/ShikOfTheRa/scarab-osd/wiki/Ardupilot-or-PX4)
 
 
 # Features
@@ -35,3 +32,14 @@
  - [Development Roadmap](/ShikOfTheRa/scarab-osd/wiki/Features-future-roadmap)
  - [Credits](/ShikOfTheRa/scarab-osd/wiki/Credits)
  - [Donations](/ShikOfTheRa/scarab-osd/wiki/Donating)
+
+
+# Other
+ - [Airspeed Sensor](/scarab-osd/wiki/Airspeed-Sensor)
+ - [Audio VArio](/ShikOfTheRa/scarab-osd/wiki/Audio-Vario)
+ - [Temperature Sensor](/ShikOfTheRa/scarab-osd/wiki/Temperature-probe)
+ - [Troubleshooting](/ShikOfTheRa/scarab-osd/wiki/Troubleshooting-Connectivity)
+ - [Camera compatibility](/ShikOfTheRa/scarab-osd/wiki/compatibility)
+ - [User guide 1.8](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.8)
+ - [User guide 1.7](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.7)
+ - [User guide 1.6](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.6)
