@@ -15,6 +15,10 @@
 
 ### MWOSD historic source releases
 
+**Release 1.9.1 - 15/11/2018 :**
+
+[MW OSD R1.9.1](https://drive.google.com/uc?export=download&id=1Xj9T5PMm2IcO0e0HTFifpco9M53fNsPQ)
+
 **Release 1.8 - 15/03/2018 :**
 
 [MW OSD R1.8](https://drive.google.com/uc?export=download&id=1cAsBGG0uMnC4A7m-2g_YzhOdvtYsx4Wk)
