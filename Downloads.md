@@ -7,9 +7,9 @@
 
 ---
 
-### MWOSD source code
+### MWOSD development source code
 
-[Latest build](https://github.com/ShikOfTheRa/scarab-osd/archive/master.zip)
+[Latest development build](https://github.com/ShikOfTheRa/scarab-osd/archive/master.zip)
 
 ---
 
