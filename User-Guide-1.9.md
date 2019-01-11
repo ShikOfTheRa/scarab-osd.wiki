@@ -62,7 +62,7 @@
 <li>Voltage source – select the source of voltage – from FC or direct to OSD<br>
 <li>Auto Detect – Use battery cell count – this uses configured fixed cell count and alarm values for the battery state gauge and alarms.<br>
 <li>Auto Detect – Autodetect cell count / alarm – this autodetects the number of cells and determines alarm voltage based upon the autodetect cell alarm voltage.<br>
-<li>Voltage adjust - use this to adjust the displayed voltage to match the actual battery voltage. Note if voltage is taken from the flight controller this adjustment is not applicable.<br>
+<li>Voltage adjust - use this to adjust the displayed voltage to match the actual battery voltage. Note if voltage is taken from the flight controller this adjustment is not applicable. Note increasing the value in the GUI decreases the OSD value displayed. Verify voltage is correct in the aircraft as it may be influenced by the variations in the 5v supply between USB programmer and the aircraft<br>
 <li>Battery icon - shows static or remaining capacity battery icon<br>
 <li>Voltage alarm - if not using autodetect, set this to the voltage at which you require the battery voltage to start to flash.<br>
 <br>
