@@ -1,5 +1,7 @@
 ---
 Requests - Not yet planned:
+* Display PWM value of specified channel
+* Make headtracker indicator available
 * Flight time remaining
 * I2C comapss / acc
 * 8s support
