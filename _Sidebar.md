@@ -40,7 +40,7 @@
  - [Airspeed Sensor](/scarab-osd/wiki/Airspeed-Sensor)
  - [Audio VArio](/ShikOfTheRa/scarab-osd/wiki/Audio-Vario)
  - [Temperature Sensor](/ShikOfTheRa/scarab-osd/wiki/Temperature-probe)
-
+ - [Altitude](https://github.com/ShikOfTheRa/scarab-osd/wiki/Altitude-display)
 
 # Archive
  - [User guide 1.8](/ShikOfTheRa/scarab-osd/wiki/User-guide-1.8)
