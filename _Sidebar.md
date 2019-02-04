@@ -21,7 +21,7 @@
  - [Troubleshooting](/ShikOfTheRa/scarab-osd/wiki/Troubleshooting-Connectivity)
  - [Arduplilot vs PX4](/ShikOfTheRa/scarab-osd/wiki/Ardupilot-or-PX4)
  - [Camera compatibility](/ShikOfTheRa/scarab-osd/wiki/compatibility)
- - [Serial Passtrhough](/ShikOfTheRa/scarab-osd/wiki/Serial-Passthrough)
+ - [Serial Passthrough](/ShikOfTheRa/scarab-osd/wiki/Serial-Passthrough)
 
 
 # Features
