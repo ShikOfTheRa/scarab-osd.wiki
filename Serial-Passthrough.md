@@ -1,3 +1,4 @@
+This is for iNAV/Betaflight users who wish to configure the OSD via USB connection into the flight controller
 There are two methods for using serial passthrough:
 
 ### Initiated by GUI
