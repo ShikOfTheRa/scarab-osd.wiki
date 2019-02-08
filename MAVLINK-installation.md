@@ -33,8 +33,8 @@ This page describes some of the methods for configuring and using MWOSD with Mav
   * NOTE: RSSI from Flight Controller is not always implemented correctly in many MAVLINK FC.
   * NOTE: If using RSSI from FC, recommend using 2600 as starting upper calibration value.
   * If RSSI from FC does not work, use direct or via FC RC channel. 
-  * For RC menu or Throttle data set Transmitter type on GUI other tab.(1.8 onwards).
-  * If required, reverse channels as necessary on GUI other tab.(1.8 onwards).
+  * For RC menu or Throttle data set Transmitter type on GUI other tab.(1.8 onwards). [Guide](https://github.com/ShikOfTheRa/scarab-osd/wiki/Configuring-TX-channel-order-and-reversing)
+  * If required, reverse channels as necessary on GUI other tab.(1.8 onwards). [Guide](https://github.com/ShikOfTheRa/scarab-osd/wiki/Configuring-TX-channel-order-and-reversing)
   * Set MAVLINK SYS ID. Default is 1.(1.8 onwards).
 
 
