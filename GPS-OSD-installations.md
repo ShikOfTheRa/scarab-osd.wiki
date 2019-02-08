@@ -16,6 +16,6 @@ Additional functionality is available via custom build options - use the RSSI in
 ## AEROMAX OSD hardware
 This is the most developed minim OSD board and has all standard functionality plus can use RSSI via PWM and full PPM control simultaneously.
 
-Use GPSOSD config tab to match transmitter type, reverse channels and set the input type.
+Use GPSOSD config tab to match transmitter type, reverse channels and set the input type. [Guide](https://github.com/ShikOfTheRa/scarab-osd/wiki/Configuring-TX-channel-order-and-reversing)
 
 ***
