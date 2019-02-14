@@ -14,6 +14,7 @@
  - [NAZE32 full system diagram](/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20NAZE32%20connection.PNG)
  - [PX4 installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
+ - [FlightOne installation](/ShikOfTheRa/scarab-osd/wiki/FlightOne-installation)
 
 # Reference
  - [User guide 1.9](/ShikOfTheRa/scarab-osd/wiki/User-Guide-1.9)
