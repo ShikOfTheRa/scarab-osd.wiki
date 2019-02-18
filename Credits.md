@@ -50,13 +50,13 @@ Please check the above websites and support them
 
 MWOSD Repository owner:<br>  
 
-Gary Moscardini - aka Shiki  
+Gary M - aka Shiki  
 
 ***
 
 GUI configurator:<br>  
 
-Petr Čada  - aka error414<br>
+Petr Č  - aka error414<br>
 
 ***
 
