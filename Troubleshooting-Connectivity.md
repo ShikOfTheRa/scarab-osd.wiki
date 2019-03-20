@@ -1,5 +1,9 @@
 This is a guide to help troubleshoot connectivity issues with Flight Controllers.
 
+Step 0 - check the wiring (Device = PC, FC or GPS) 
+  * OSD TX > Device RX
+  * OSD RX > Device TX
+
 Step 1 - flash OSD with 
   * device  = utilities
   * Variant = debug
@@ -11,7 +15,7 @@ Step 2 - test from PC GUI
   * click connect
   * if values for RX and PKT are not zero, this indicates OSD is working 
 
-Step 3 - test with FC connected
+Step 3 - test with FC or GPS connected
   * if BOTH values for BOTH RX and PKT are not zero, this indicates OSD is receiving valid data 
   * if either values for RX or PKT are displaying zero, this indicates OSD is not receiving valid data. 
 
