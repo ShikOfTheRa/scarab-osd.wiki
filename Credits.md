@@ -72,7 +72,7 @@ OSD code contributors:<br>
 
 [Github scarab osd contributors](https://github.com/ShikOfTheRa/scarab-osd/graphs/contributors)  
 
-[Google Code scarab osd](https://code.google.com/archive/p/scarab-osd/source/default/commits)
+[Google scarab osd](https://code.google.com/archive/p/scarab-osd/source/default/commits)
 
 [Historic contributors](https://code.google.com/archive/p/rush-osd-development/source/default/commits)
 
