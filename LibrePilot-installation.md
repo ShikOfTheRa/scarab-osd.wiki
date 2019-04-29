@@ -16,4 +16,4 @@ MWOSD:
 * Flash with Version = 1.9.1.0 onwards, device = minim, variant = librepilot
 * MWOSD guide is here : [MWOSD getting started guide]( https://github.com/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
 
-[LibrePilot documentation guide](https://librepilot.atlassian.net/wiki/spaces/LPDOC/pages/91947115/MWOSD+Setup
+[LibrePilot documentation guide](https://librepilot.atlassian.net/wiki/spaces/LPDOC/pages/91947115/MWOSD+Setup)
