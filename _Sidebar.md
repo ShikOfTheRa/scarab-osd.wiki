@@ -15,6 +15,7 @@
  - [PX4 installation](/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation)
  - [NAZA installation](/ShikOfTheRa/scarab-osd/wiki/NAZA-installation)
  - [FlightOne installation](/ShikOfTheRa/scarab-osd/wiki/FlightOne-installation)
+ - [LibrePilot installation](/ShikOfTheRa/scarab-osd/wiki/LibrePilot-installation)
 
 # Reference
  - [User guide 1.9](/ShikOfTheRa/scarab-osd/wiki/User-Guide-1.9)
