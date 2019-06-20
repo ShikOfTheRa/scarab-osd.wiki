@@ -4,12 +4,12 @@
 ---
 
 1 Unable to flash and I get "Programming FAILED: sending 3020"
-  * 99% of time this is connectivity or power issue .
+  * 99% of time this is connectivity or power issue
   * Check you are selecting the correct comm port
   * TX of OSD must connect to RX of programmer
   * RX of OSD must connect to TX of programmer
-  * Programmer requires all six pins connected. 
-  * Nothing else must power the OSD when programming. Only the USB programmer.
+  * Programmer requires all six pins connected
+  * Nothing else must power the OSD when programming. Only the USB programmer
 
 ---
 
