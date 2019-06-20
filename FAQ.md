@@ -3,10 +3,13 @@
 
 ---
 
-1 How do I use OSD / smart switch / Screen switching
-  * There are 2 methods - using a RC channel (1-8) or by using OSD SWITCH if the FC supports it.
-  * Select which method on the GUI
-  * if using RC Channel, just make sure you use the correct channel. Numbering changed after 1.6 
+1 Unable to flash and I get "Programming FAILED: sending 3020"
+  * 99% of time this is connectivity or power issue .
+  * Check you are selecting the correct comm port
+  * TX of OSD must connect to RX of programmer
+  * RX of OSD must connect to TX of programmer
+  * Programmer requires all six pins connected. 
+  * Nothing else must power the OSD when programming. Only the USB programmer.
 
 ---
 
@@ -22,20 +25,18 @@
 
 ---
 
-3 Lines on my display are very feint and flickering at all times
+3 How do I use OSD / smart switch / Screen switching
+  * There are 2 methods - using a RC channel (1-8) or by using OSD SWITCH if the FC supports it.
+  * Select which method on the GUI
+  * if using RC Channel, just make sure you use the correct channel. Numbering changed after 1.6 
+
+---
+
+4 Lines on my display are very feint and flickering at all times
   * This is usually a compatibility issue with the camera. Check camera compatility documentation
   * Use a large font file such as the one from ABL
   * Try increasing brightness and enabling fastpixel in config.h
   * if your camera is hi res (650TVL+) change camera CRT/LCD setting to LCD
-
----
-
-4 I can't open GUI on my MAC - unidentified developer error / unable to open
-  * http://www.imore.com/how-open-apps-unidentified-developer-os-x-mountain-lion
-  
-* Ensure the application.macosx/MW_OSD_GUI.app/Contents/MacOS/MW_OSD_GUI file is executable
-  * If not issue chmod +x on that file
-  * chmod 755 MW_OSD_GUI/application.macosx/MW_OSD_GUI.app/Contents/MacOS/MW_OSD_GUI
 
 ---
 
@@ -265,7 +266,13 @@ Note : Upgrades may require you to re-run TunnelBear
   * 95% of users were on Chrome – and the migration has started. ETA for completion Mid-April
   * Chrome users will start to see their apps upgrade to 1.7.1.10 – this provides a key and instructions for enabling the transition to PC apps (and 1.8)
   * There is no cost to transfer or need to buy again 1.8.
-
+---
+33 I can't open GUI on my MAC - unidentified developer error / unable to open
+  * http://www.imore.com/how-open-apps-unidentified-developer-os-x-mountain-lion
+  
+* Ensure the application.macosx/MW_OSD_GUI.app/Contents/MacOS/MW_OSD_GUI file is executable
+  * If not issue chmod +x on that file
+  * chmod 755 MW_OSD_GUI/application.macosx/MW_OSD_GUI.app/Contents/MacOS/MW_OSD_GUI
 
 
  
