@@ -19,3 +19,8 @@ This is the most developed minim OSD board and has all standard functionality pl
 Use GPSOSD config tab to match transmitter type, reverse channels and set the input type. [Guide](https://github.com/ShikOfTheRa/scarab-osd/wiki/Configuring-TX-channel-order-and-reversing)
 
 ***
+## GPS module configuration
+If using UBLOX or MTK GPS, the OSD will attempt to autoconfigure the GPS speed and paramters it needs.
+
+If you are using an NMEA , you will need to configure the GPS module to match the OSD (typically 115k) and also send GGA and RMC frames data. The is usually a utility to do this. If you are unable to get this working, try using nmea at 9600 speed.
+***
