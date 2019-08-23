@@ -1,4 +1,4 @@
-# How to install MW OSD firmware to your OSD hardware 
+# How to install CUSTOM MW OSD firmware to your OSD hardware 
 
 ## Preparation 
 * Download the [MW OSD software pack](https://github.com/ShikOfTheRa/scarab-osd/wiki/Downloads) of your choice.
