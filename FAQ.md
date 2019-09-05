@@ -272,9 +272,13 @@ Note : Upgrades may require you to re-run TunnelBear
 * Ensure the application.macosx/MW_OSD_GUI.app/Contents/MacOS/MW_OSD_GUI file is executable
   * If not issue chmod +x on that file
   * chmod 755 MW_OSD_GUI/application.macosx/MW_OSD_GUI.app/Contents/MacOS/MW_OSD_GUI
+---
+34 I can't calibrate RSSI on my PX4 / Ardupilot. Always reads 100%. Using RSSI from FC
+  
+* Some FC mavlink implementations do not report RSSI correctly according to the documentation.  
+  * Manually type in 2600 into the RSSI upper calibration value 
+  * In earlier versions of the GUI, the maximum permitted value is 1023
 
-
- 
 
 ---
   
