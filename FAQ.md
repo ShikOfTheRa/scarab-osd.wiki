@@ -275,9 +275,15 @@ Note : Upgrades may require you to re-run TunnelBear
 ---
 34 I can't calibrate RSSI on my PX4 / Ardupilot. Always reads 100%. Using RSSI from FC
   
-* Some FC mavlink implementations do not report RSSI correctly according to the documentation.  
+  * Some FC mavlink implementations do not report RSSI correctly according to the documentation.  
   * Manually type in 2600 into the RSSI upper calibration value 
   * In earlier versions of the GUI, the maximum permitted value is 1023
+---
+35 Is the support for greater than 6s
+  
+  * There is currently limited support 
+  * For Mavlink (Ardu/PX4) can use > 6s from the FC. For alarms, must use autodetect cell count and alarm 
+  * If enhanced support >6s is required, please raise github request
 
 
 ---
