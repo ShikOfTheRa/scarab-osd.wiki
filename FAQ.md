@@ -13,15 +13,18 @@
 
 ---
 
-2 I have nothing on my display?
-  * Ensure your cabling is correct
-  * Ensure your PAL/NTSC OSD setting matches your camera setting. Using AUTO on 1.8 onwards is recommended
-  * If using MinimOSD board make sure your output stage is properly powered.
-  * Ensure you do not have blank screen layout selected
-  * If using 3 way switch try different position
-  * If using FRSKY or other high frequency RSSI, unplug until resolved.
-  * Some stups require a consistent ground between camera and OSD video output
-  * Check camera compatility documentation
+2 I get "Waiting FC” or "Waiting OSD". How do I fix it.
+  * Ensure you are connected to the correct com port. 
+  * Ensure baud rate in GUI matches baud rate on the OSD
+  * Ensure ONLY the OSD is connected to programmer. Disconnect other serial form OSD
+  * Ensure TX/RX are connected the correct way
+  * If using OSDOGE ensure switch is in correct position for programming
+  * If using cheap OSDOGE/BROSD clone, disconnect board from the Naze32
+  * Restart PC – especially if hibernated
+  * Ensure physical connections are correct. Test by re-uploading MWOSD if necessary to verify
+  * Upload EEPROM_Clear example sketch then re-upload MWOSD sketch. 
+  * Set serial port default value on PC to be same as OSD (e.g. device manager>ports>comx>port settings)
+  * If using passthough, baud rate must match baudrate of FC
 
 ---
 
@@ -168,18 +171,15 @@ HARAKIRI USERS - ensure protocol set as follows:
 
 ---
 
-21 I get "Waiting FC” or "Waiting OSD". How do I fix it.
-  * Ensure you are connected to the correct com port. 
-  * Ensure baud rate in GUI matches baud rate on the OSD
-  * Ensure ONLY the OSD is connected to programmer. Disconnect other serial form OSD
-  * Ensure TX/RX are connected the correct way
-  * If using OSDOGE ensure switch is in correct position for programming
-  * If using cheap OSDOGE/BROSD clone, disconnect board from the Naze32
-  * Restart PC – especially if hibernated
-  * Ensure physical connections are correct. Test by re-uploading MWOSD if necessary to verify
-  * Upload EEPROM_Clear example sketch then re-upload MWOSD sketch. 
-  * Set serial port default value on PC to be same as OSD (e.g. device manager>ports>comx>port settings)
-  * If using passthough, baud rate must match baudrate of FC
+21 I have nothing on my display?
+  * Ensure your cabling is correct
+  * Ensure your PAL/NTSC OSD setting matches your camera setting. Using AUTO on 1.8 onwards is recommended
+  * If using MinimOSD board make sure your output stage is properly powered.
+  * Ensure you do not have blank screen layout selected
+  * If using 3 way switch try different position
+  * If using FRSKY or other high frequency RSSI, unplug until resolved.
+  * Some stups require a consistent ground between camera and OSD video output
+  * Check camera compatility documentation
 
 ---
 
