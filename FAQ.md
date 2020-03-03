@@ -284,6 +284,12 @@ Note : Upgrades may require you to re-run TunnelBear
   * There is currently limited support 
   * For Mavlink (Ardu/PX4) can use > 6s from the FC. For alarms, must use autodetect cell count and alarm 
   * If enhanced support >6s is required, please raise github request
+---
+36 Wind icon does not work with iNAV fixedwing
+  
+  * This is disabled by default so support the 95% of flight controllers that are unable to support it
+  * Your flight controller MUST have an FC for this to work  
+  * On GUI tab, select Fixedwing "use BARO alt and MAG heading"
 
 
 ---
