@@ -6,7 +6,7 @@
 * Ensure port 2 is disconnected from KISS FC and a battery is connected
 * Download Xloader STEELEPDB.ZIP pack and extract to a folder
 * Run Xloader 
-* Select device = Uno (ATMAGA328)
+* Select device = Uno (ATMEGA328)
 * Select firmware = steelepdb.kiss.standard or gps
 * Select correct com port
 * Click Upload
