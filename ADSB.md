@@ -4,7 +4,7 @@ This uses the excellent uAvionix pingRX tiny ADSB receiver that weighs ong 5 gra
 The OSD will show the following on the display
 * direction to the aircraft - relative to the UAV pilot's FPV feed
 * distance to the aircraft
-* relative altitude of the aircraft
+* altitude of the aircraft
 
 [uAvionix pingRX tiny ADSB receiver](https://uavionix.com/products/pingrx/)
 
