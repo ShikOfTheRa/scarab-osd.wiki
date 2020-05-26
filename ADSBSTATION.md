@@ -13,7 +13,7 @@ The OSD will show the following on the display
 ## Installing and configuring 
 
 * OSD must be installed using [custom install instructions](https://github.com/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide) with ADSBSTATION enabled in config.h 
-* [Ardupilot instructions for configuring uAvionix pingRX](https://ardupilot.org/copter/docs/common-ads-b-receiver.html)
+* [Ardupilot instructions](https://ardupilot.org/copter/docs/common-ads-b-receiver.html) for configuring uAvionix pingRX
 
 ***
 
