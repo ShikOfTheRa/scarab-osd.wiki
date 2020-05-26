@@ -29,4 +29,4 @@ The OSD will show the following on the display
 * Preferred - OSD TX connected to the FC RX.
 ***
 Note This functionality is currently for Ardupilot users only.
-See also ADSBSTATION and BUDDYFLIGHT.
+See also [ADSBSTATION](https://github.com/ShikOfTheRa/scarab-osd/wiki/ADSBSTATION) and [BUDDYFLIGHT](https://github.com/ShikOfTheRa/scarab-osd/wiki/Buddyflight).
