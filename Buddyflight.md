@@ -30,4 +30,4 @@ The OSD will show the following on the display
 ***
 Note This functionality is currently for Ardupilot users only.
 
-See also ADSBSTATION and BUDDYFLIGHT.
+See also [ADSBSTATION](https://github.com/ShikOfTheRa/scarab-osd/wiki/ADSBSTATION) and [ADSB](https://github.com/ShikOfTheRa/scarab-osd/wiki/ADSB).
