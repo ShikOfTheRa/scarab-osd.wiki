@@ -8,7 +8,7 @@ The OSD will show the following on the display
 
 [uAvionix pingRX tiny ADSB receiver](https://uavionix.com/products/pingrx/)
 
-![](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/ADSB.png?raw=true)
+![](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/ADSB.png)
 
 
 ***
