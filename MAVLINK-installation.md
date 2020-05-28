@@ -26,6 +26,7 @@ This page describes some of the methods for configuring and using MWOSD with Mav
   * 57600 is default serial baud rate for Ardupilot/PX4.
   * Baud rate in OSD and Ardupilot/PX4 must match.
   * MWOSD GUI emulator currently only supports MSP - not MAVLINK.
+  * Video voltage requires a direct connection to the OSD currently.
 
 ## Common GUI settings
   * For Voltage from Flight Controller set "Use Flight Controller" on GUI voltage tab.
