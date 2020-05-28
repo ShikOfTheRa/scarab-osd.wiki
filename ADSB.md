@@ -16,6 +16,11 @@ The OSD will show the following on the display
 * OSD must be installed using [custom install instructions](https://github.com/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide) with options below configured in config.h 
 * Enable ADSBAWARE in config.h
 * Select ADSB limit, distance and altitude settings you require in config.h
+* In GUI configurator, the unused "Sensors" field is temporarily used to enable / position ADSB
+* In GUI configurator, the "Map Mode Center" field is used to enable ADSB radar
+* In GUI configurator, set the display tab / Map Mode display type to "show aircraft" to display aircraft on radar
+
+
 ***
 ## Installing and configuring - ardupilot  
 * TIP: ADSB setting best viewed in Tree view
