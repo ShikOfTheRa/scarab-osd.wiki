@@ -5,6 +5,7 @@ The OSD will show the following on the display
 * distance
 * relative altitude
 
+![](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/ADSB2.png)
 ***
 ## Installing and configuring - MWOSD 
 * OSD must be installed using [custom install instructions](https://github.com/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide) with options below configured in config.h 
