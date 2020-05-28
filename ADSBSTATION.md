@@ -9,6 +9,8 @@ The OSD will show the following on the display
 * speed of the aircraft
 
 [uAvionix pingRX tiny ADSB receiver](https://uavionix.com/products/pingrx/)
+
+![](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/ADSBSTATION.png?raw=true)
 ***
 ## Installing and configuring - MWOSD 
 * OSD must be installed using [custom install instructions](https://github.com/ShikOfTheRa/scarab-osd/wiki/Custom-installation-guide) with options below configured in config.h 
