@@ -21,11 +21,14 @@ The OSD will show the following on the display
 * ADSB_ENABLE = 1
 * ADSB_LIST_MAX = 5
 * ADSB_LIST_RADIUS = 10000  or 100000 for testing. 10km or 100km radius
-* SRX_ADSB = 5 on serial port X which is port OSD is connected to
+* SRX_ADSB = 1 on serial port X which is port OSD is connected to
 ***
 ## Connections  
 * OSD RX must be connected to the FC TX. 
 * OSD TX connected to RX of serial modem.
+***
+# Pixhawk example wiring diagram  
+![](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/BUDDYFLIGHT.png)
 ***
 Note This functionality is currently for Ardupilot users only.
 
