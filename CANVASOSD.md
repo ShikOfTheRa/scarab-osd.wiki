@@ -1,5 +1,5 @@
 ***
-## CANVAS OSD
+## About
 
 * Canvas mode OSD provides a blank canvas for a flight controller- or any other device to send and display data to the OSD. The OSD does no processing. It purely display information sent to it.
 
