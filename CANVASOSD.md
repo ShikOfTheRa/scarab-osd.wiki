@@ -16,7 +16,7 @@ byte: description
         message within CANVAS_TIMO while the menu mode is active.
 
    1. sub command 1: Exit canvas mode and resume normal OSD operation
-   2. sub command 2: Clear canvas
+   2. sub command 2: Updates display with data sent since last "Update". Then clears buffer ready for next data refresh.
    3. sub command 3: Draw string at (row,col) with attribute attr
         Automagically wraps to next row.
 
