@@ -10,6 +10,8 @@
   * RX of OSD must connect to TX of programmer
   * Programmer requires all six pins connected
   * Nothing else must power the OSD when programming. Only the USB programmer
+  * OSD board must have correct Arduino bootloader; unusual but have confirmed reports
+  * Verify you can flash with Arduino (https://www.arduino.cc/en/Guide/ArduinoProMini)
 
 ---
 
