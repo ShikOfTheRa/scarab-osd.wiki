@@ -56,6 +56,11 @@ UNDER DEVELOPMENT !!!!
 <b>Restart</b>
 <li>Restarts the OSD - sometimes required after saving changes </li>
 
+<h3>LOG Player</h3>
+
+<li>Play pre-recorded serial captures - for flight replay / troubleshooting </li>
+
+
 <hr />
 <h2>GUI - configuration options</h2>
 
