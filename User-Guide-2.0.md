@@ -7,6 +7,7 @@ UNDER DEVELOPMENT !!!!
 <Li>GUI - controls<br>
 <Li>GUI - configuration options<br>
 <Li>GUI - configurable screen layouts<br>
+<Li>GUI - SCREEN ELEMENTS available for display<br>
 <Li>GUI - FC emulator<br>
 <Li>OSD - accessing the built in OSD menu<br>
 <Li>OSD - additional configuration settings<br>
@@ -174,14 +175,15 @@ UNDER DEVELOPMENT !!!!
 <hr />
 <h2>GUI - configurable screen layouts</h2>
 <b>Understanding the concept of how it works</b>
-<li>This is significantly changed in R1.8 – elements are only enabled / disabled on the screen editor instead of additional menu options <br>
+<li>Elements are enabled / disabled on the screen editor<br>
 <li>1, 2 or 3 layouts can be uploaded to OSD<br>
-<li>FC using OSD switch functionality supports 2 layouts, RC channel supports 3<br>
+<li>OSD supports using an RC channel (3 screens) or older OSD switch (2 Screens)<br>
 <li>Use the layout editor to create a layout that is available to the OSD to use<br>
 <li>Fields can be enabled or disabled per layout using the editor switches<br>
 <li>Fields can be moved around by click / drag of the screen item<br>
 <li>Middle mouse click on screen item selects the corresponding switch to enable/disable<br>
 <li>Predefined layout templates can be used to help in creating your preferred layouts<br>
+<li>NOTE PAL users can optionally specify PAL in "other" tab for a larger screen area. Not usually required.<br>
 <br>
 SAVE settings to file<br>
 <li>Saves the settings to file for backup<br>
@@ -191,10 +193,57 @@ LOAD settings from file<br>
 <br>
 
 <hr />
-<h2>GUI - Elements</h2>
-<li>Efficiency - instantaneous Watts per kmh or mph<br>
-<li>Avg Efficiency - mAh used per minute of flight time<br>
-<li>Time remaining - Estimate of flight time remaining based upon mAh used per minute of flight time<br>
+<h2>GUI - Screen Elements</h2>
+<li>Direction to home : Arrow pointing to launch location<br>
+<li>Distance : Distance to launch location<br>
+<li>Speed : Speed in relation to ground<br>
+<li>Angle to home : Heading angle in degrees to launch location<br>
+<li>GPS altitude : GPS altitude relative to launch location<br>
+<li>Sensor : Sensors active - (MSP FC)<br>
+<li>Heading : Current heading angle in degrees<br>
+<li>Compass : Visual heading compass<br>
+<li>Altitude : Barometric altitude relative to launch location. GPS if not available<br>
+<li>Vario : Graphical vario indicator<br>
+<li>Throttle : Throttle position. % or PWM value<br>
+<li>Timer 2 : Selectable timer - on / flight / remaining<br>
+<li>Timer 1 : Selectable timer - on / flight / remaining<br>
+<li>Armed Status : Armed / disarmed status. 2 line centered FC message (Mavlink FC)<br>
+<li>Pitch Angle : FC pitch angle in degrees<br>
+<li>Roll Angle : FC roll angle in degrees<br>
+<li>Latitude : GPS latitude in DDD.MMMMM<br>
+<li>Longitude : GPS longitude in DDD.MMMMM<br>
+<li>RSSI : RSSI % value - choice of sources<br>
+<li>Temperature : Temperature from direct attached OSD sensor or FC (Mavlink FC) <br>
+<li>Voltage - main : Main battery Voltage - choice of sources<br>
+<li>Voltage - video : Video battery voltage from OSD directly connected input<br>
+<li>Amps : Instantaneous current draw - choice of sources<br>
+<li>mAh : Milliamp hours consumed<br>
+<li>AHI-horizon : Artificial horizon<br>
+<li>AHI-sidebars : Graphical Speed and Altitude indicators <br>
+<li>Gimbal : Gimbal active status (MSP FC)<br>
+<li>GPS time : GPS time in UTC HH:MM:SS<br>
+<li>Mode : Flight mode. Text or graphical icon<br>
+<li>Map Mode distance : Map scale when in map / radar modes<br>
+<li>Map Mode center : Enable map mode<br>
+<li>AP status : Status field - RTH / Waypoints.  AUTOTRIM /AUTOTUNE (iNAV)<br>
+<li>Watts : Instantaneous power consumption in Watts<br>
+<li>Glidescope : Grahical glidescope indicator landing assit<br>
+<li>Call Sign : User callsign <br>
+<li>Climb Rate : Rate of climb (numerical vario)<br>
+<li>Efficiency : Instantaneous Watts per kmh / mph<br>
+<li>Avg Efficiency : Milliamp hours used per minute of flight time<br>
+<li>AIR speed : Air speed from FC<br>
+<li>MAX Speed : Max speed during flight<br>
+<li>Total Distance : Total distance recorded during flight<br>
+<li>WIND Speed : Wind speed from FC (Mavlink).Wind direction (MSP/Mavlink)<br>
+<li>Max Distance : Max distance from launch during flight<br>
+<li>GPS - DOP : GPS DOP value<br>
+<li>ADSB : Distance/altitude/direction to nearest ADSB aircraft. Alternatively buddyflight. Mavlink FC<br>
+<li>VTX : VTX channel/power/band for KISS and hardware OSD VTX<br>
+<li>Cell : Individual cell value calculated from main battery voltage<br>
+<li>PID : RPY values for inflight tuning (BF / iNav)<br>
+<li>Custom : For development / user specific features<br>
+
 
 <hr />
 <h2>GUI - FC emulator</h2>
