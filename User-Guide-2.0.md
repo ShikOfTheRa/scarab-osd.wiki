@@ -124,7 +124,7 @@ UNDER DEVELOPMENT !!!!
 <li>Video signal - select AUTODETECT, NTSC or PAL to match your Camera. PAL enables larger screen element area.<br>
 <li>Statistics – show statistics for full flight or since armed<br>
 <li>Fixedwing alt/heading - enables use of BARO and MAG data instead of GPS. GPS is default and previously always used for OSD<br>
-<li>Automatic antenna tracker - enables use of Virtualpilot Sentinel antenna trackers<br>
+<li>Automatic antenna tracker - enables use of Virtualpilot Sentinel antenna trackers. First line of OSD is unavailable for OSD data<br>
 <li>Custom development - for developer specified use<br>
 
 
