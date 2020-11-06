@@ -194,6 +194,7 @@ LOAD settings from file<br>
 
 <hr />
 <h2>GUI - Screen Elements</h2>
+
 <li>Direction to home : Arrow pointing to launch location<br>
 <li>Distance : Distance to launch location<br>
 <li>Speed : Speed in relation to ground<br>
@@ -240,10 +241,9 @@ LOAD settings from file<br>
 <li>GPS - DOP : GPS DOP value<br>
 <li>ADSB : Distance/altitude/direction to nearest ADSB aircraft. Alternatively buddyflight. Mavlink FC<br>
 <li>VTX : VTX channel/power/band for KISS and hardware OSD VTX<br>
-<li>Cell : Individual cell value calculated from main battery voltage<br>
-<li>PID : RPY values for inflight tuning (BF / iNav)<br>
+<li>Cell voltage : Individual cell value calculated from main battery voltage<br>
+<li>PID tuning : RPY values for inflight tuning (BF / iNav)<br>
 <li>Custom : For development / user specific features<br>
-
 
 <hr />
 <h2>GUI - FC emulator</h2>
