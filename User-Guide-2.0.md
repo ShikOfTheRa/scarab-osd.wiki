@@ -7,7 +7,7 @@ UNDER DEVELOPMENT !!!!
 <Li>GUI - controls<br>
 <Li>GUI - configuration options<br>
 <Li>GUI - configurable screen layouts<br>
-<Li>GUI - SCREEN ELEMENTS available for display<br>
+<Li>GUI - screen elements available for display<br>
 <Li>GUI - FC emulator<br>
 <Li>OSD - accessing the built in OSD menu<br>
 <Li>OSD - additional configuration settings<br>
