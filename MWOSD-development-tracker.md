@@ -24,6 +24,8 @@
 * Display cell voltage and make GUI element
 * Display PID and make GUI element
 * ESC Telemetry OSD target 
+* Support for Sentinel antenna tracker
+* Support for full screen layout in PAL
 
 ### Completed and released:
 
