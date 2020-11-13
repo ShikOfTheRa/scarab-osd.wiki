@@ -13,6 +13,7 @@
 * GUI - copy layouts
 * GUI - 1.9 > 2.0 settings import
 * PAL/NTSC autocam option without PAL position manipulation
+* Different alt icons
 
 ### Completed in development pending release:
 * BUG - RSSI for CH8 in KISS
