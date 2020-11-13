@@ -2,6 +2,7 @@
 
 ### Reported BUG list:
 * BUG - 2.0 dev - OSD locks after saving settings.
+* BUG - 2.0 dev - mav modes incorrect
 * BUG - top line / others not represented accurately
 
 ### Wishlist (Not in any order!):
