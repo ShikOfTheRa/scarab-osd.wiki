@@ -3,6 +3,7 @@
 ### Reported BUG list:
 * BUG - 2.0 dev - OSD locks after saving settings.
 * BUG - 2.0 dev - mav modes incorrect
+* BUG - 2.0 dev - SLow serial when VSYNC enabled
 * BUG - top line / others not represented accurately
 
 ### Wishlist (Not in any order!):
@@ -13,7 +14,7 @@
 * GUI - copy layouts
 * GUI - 1.9 > 2.0 settings import
 * PAL/NTSC autocam option without PAL position manipulation
-* Different alt icons
+* Mavlink % consumed
 
 ### Completed in development pending release:
 * BUG - RSSI for CH8 in KISS
