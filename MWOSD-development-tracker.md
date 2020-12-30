@@ -16,6 +16,8 @@
 
 ### Completed in development pending release:
 * BUG - RSSI for CH8 in KISS
+* BUG - font upload corruptions
+* BUG - flickering on top line
 * GPS - co-ordinates in DDMMSS 
 * GUI - copy layouts
 * GUI - move within character editor 
@@ -28,6 +30,11 @@
 * Support for Sentinel antenna tracker
 * Support for full screen layout in PAL
 * PAL/NTSC autocam option without PAL position manipulation
+* Faster GUI-OSD read / write operations
+* Improved serial performance - especially mavlink
+* Improved VSYNC performance
+* VSYNC - use if detected
+
 
 ### Completed and released:
 
