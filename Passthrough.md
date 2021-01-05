@@ -11,10 +11,13 @@ Notes
 * Select com port and speed to match connection to the FC
 * Tick the passthrough box
 * Select KISS as passthrough type
+* Remember to re-configure FC OSD port back
+* FC may need a reset to exit passthrough mode
 ***
 ## BETAFLIGHT / iNAV FC 
 * Passthrough is supported from GUI release 1.9
 * Select com port and speed to match connection to the FC
 * Tick the passthrough box
 * Select UART port of the FC connected to the FC
+* FC may need a reset to exit passthrough mode
 ***
