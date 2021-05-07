@@ -14,6 +14,7 @@
 * GUI - copy layouts
 * Mavlink % consumed
 * Mavlink use uncalculated alt
+* Sentinel Tracker telemetry module
 
 ### Completed in development pending release:
 
