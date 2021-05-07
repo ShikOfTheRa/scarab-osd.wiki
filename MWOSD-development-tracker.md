@@ -16,14 +16,8 @@
 * Mavlink use uncalculated alt
 
 ### Completed in development pending release:
-* BUG - RSSI for CH8 in KISS
-* BUG - font upload corruptions
-* BUG - flickering on top line
-* GPS - co-ordinates in DDMMSS 
-* GUI - copy layouts
-* GUI - move within character editor 
-* GUI - extend calibration range to 2601 for non std mavlink RSSI
-* GUI element ADSB
+
+
 * Display VTX and make GUI element
 * Display cell voltage and make GUI element
 * Display PID and make GUI element
@@ -36,6 +30,15 @@
 * Improved VSYNC performance
 * VSYNC - use if detected
 * GUI - 1.9 > 2.0 settings import
+* Support for APM take off mode (fixed wing)
+* GPS - co-ordinates in DDMMSS 
+* GUI - copy layouts
+* GUI - move within character editor 
+* GUI - extend calibration range to 2601 for non std mavlink RSSI
+* GUI element ADSB
+* BUG - RSSI for CH8 in KISS
+* BUG - font upload corruptions
+* BUG - flickering on top line
 
 ### Completed and released:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
