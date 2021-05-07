@@ -5,14 +5,15 @@
 * BUG - 2.0 dev - mav modes incorrect
 * BUG - 2.0 dev - Slow serial when VSYNC enabled
 * BUG - top line / others not represented accurately
+* BUG - H MEMORY 
 
 ### Wishlist (Not in any order!):
 * CRSF RSSI/LQ in KISS 
 * GHOST RSSI/LQ in KISS 
 * GUI - add path settings
 * GUI - copy layouts
-* GUI - 1.9 > 2.0 settings import
 * Mavlink % consumed
+* Mavlink use unclaculated alt
 
 ### Completed in development pending release:
 * BUG - RSSI for CH8 in KISS
@@ -34,7 +35,7 @@
 * Improved serial performance - especially mavlink
 * Improved VSYNC performance
 * VSYNC - use if detected
-
+* GUI - 1.9 > 2.0 settings import
 
 ### Completed and released:
 
