@@ -2,7 +2,7 @@
 
 ### Reported BUG list:
 * BUG - 2.0 dev - OSD locks after saving settings.
-* BUG - 2.0 dev - mav modes incorrect
+* FIXED BUG - 2.0 dev - mav modes incorrect
 * BUG - 2.0 dev - Slow serial when VSYNC enabled
 * BUG - top line / others not represented accurately
 * BUG - H MEMORY 
@@ -15,6 +15,7 @@
 * Mavlink % consumed
 * Mavlink use uncalculated alt
 * Sentinel Tracker telemetry module
+* Verify updated canvas mode
 
 ### Completed in development pending release:
 
