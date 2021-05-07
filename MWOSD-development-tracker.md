@@ -18,12 +18,11 @@
 
 ### Completed in development pending release:
 
-
+* Support for new Sentinel antenna tracker
 * Display VTX and make GUI element
 * Display cell voltage and make GUI element
 * Display PID and make GUI element
 * ESC Telemetry OSD target 
-* Support for Sentinel antenna tracker
 * Support for full screen layout in PAL
 * PAL/NTSC autocam option without PAL position manipulation
 * Faster GUI-OSD read / write operations
