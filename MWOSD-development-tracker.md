@@ -1,10 +1,10 @@
 ### Work in rogress for next release:
 
 ### Reported BUG list:
-* BUG - 2.0 dev - OSD locks after saving settings.
+* FIXED BUG - 2.0 dev - OSD locks after saving settings.
 * FIXED BUG - 2.0 dev - mav modes incorrect
-* BUG - 2.0 dev - Slow serial when VSYNC enabled
-* BUG - top line / others not represented accurately
+* FIXED BUG - 2.0 dev - Slow serial when VSYNC enabled
+* FIXED BUG - top line / others not represented accurately. Fixed as far as possible...
 * BUG - H MEMORY 
 
 ### Wishlist (Not in any order!):
