@@ -5,19 +5,22 @@
 * FIXED BUG - 2.0 dev - mav modes incorrect
 * FIXED BUG - 2.0 dev - Slow serial when VSYNC enabled
 * FIXED BUG - top line / others not represented accurately. Fixed as far as possible...
+* BUG - flickering on top line
+* BUG - Summary overwrite
 * BUG - H MEMORY 
 
 ### Wishlist (Not in any order!):
 * CRSF RSSI/LQ in KISS 
 * GHOST RSSI/LQ in KISS 
 * GUI - add path settings - unable to find request
-* Mavlink % consumed
-* Mavlink use uncalculated alt
+* Battery % consumed
+* Mavlink to use uncalculated alt. Not implementing for now. Possibly later option
 * Sentinel Tracker telemetry module
 
 
 ### Completed in development pending release:
 
+* Display option for battery % remaining - mavlink
 * Support for new Sentinel antenna tracker
 * Display VTX and make GUI element
 * Display cell voltage and make GUI element
@@ -38,7 +41,7 @@
 * GUI element ADSB
 * BUG - RSSI for CH8 in KISS
 * BUG - font upload corruptions
-* BUG - flickering on top line
+
 
 ### Completed and released:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
