@@ -1,4 +1,4 @@
-### Work in rogress for next release:
+### Work in progress for next release:
 
 ### Reported BUG list:
 * FIXED BUG - 2.0 dev - OSD locks after saving settings.
@@ -10,12 +10,11 @@
 ### Wishlist (Not in any order!):
 * CRSF RSSI/LQ in KISS 
 * GHOST RSSI/LQ in KISS 
-* GUI - add path settings
-* GUI - copy layouts
+* GUI - add path settings - unable to find request
 * Mavlink % consumed
 * Mavlink use uncalculated alt
 * Sentinel Tracker telemetry module
-* Verify updated canvas mode
+
 
 ### Completed in development pending release:
 
@@ -46,6 +45,7 @@ https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
 
 ---
 ### Requests - Not yet planned:
+* Update canvas mode
 * Display PWM value of specified channel
 * Make headtracker indicator available
 * Flight time remaining
