@@ -6,8 +6,10 @@
 * FIXED BUG - 2.0 dev - Slow serial when VSYNC enabled
 * FIXED BUG - top line / others not represented accurately. Fixed as far as possible...
 * BUG - flickering on top line
-* BUG - Summary overwrite
-* BUG - H MEMORY 
+* BUG - 2.0 dev - Summary overwrite done?
+* BUG - 2.0 dev - H MEMORY (prob menu mode ) done?
+* BUG - 2.0 dev - Menu access done?
+* BUG - 2.0 dev - Alt below 10m
 
 ### Wishlist (Not in any order!):
 * CRSF RSSI/LQ in KISS 
