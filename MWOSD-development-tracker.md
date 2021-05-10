@@ -9,9 +9,10 @@
 * FIXED BUG - 2.0 dev - Summary overwrite done?
 * FIXED BUG - 2.0 dev - Menu access done?
 * FIXED BUG - 2.0 dev - H MEMORY
+* FIXED CHANGE - 2.0 dev - ALT crosshair
 * BUG - unable to move HUD in GUI
 * BUG - flickering on top line
-* CHANGE - revert crosshair
+
 
 ### Wishlist (Not in any order!):
 * CRSF RSSI/LQ in KISS 
