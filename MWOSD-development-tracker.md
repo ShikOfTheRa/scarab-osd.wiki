@@ -11,6 +11,7 @@
 * FIXED BUG - 2.0 dev - H MEMORY
 * BUG - unable to move HUD in GUI
 * BUG - flickering on top line
+* CHANGE - revert crosshair
 
 ### Wishlist (Not in any order!):
 * CRSF RSSI/LQ in KISS 
