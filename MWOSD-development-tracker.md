@@ -19,7 +19,7 @@
 * Mavlink altitude source choices
 * Sentinel Tracker telemetry module
 
-### Completed in development pending release:
+### Completed in development pending 2.0 release:
 * OSD - Antenna tracking support - Sentinel AAT support
 * OSD - Display element for battery % remaining
 * OSD - Display element for embedded VTX
