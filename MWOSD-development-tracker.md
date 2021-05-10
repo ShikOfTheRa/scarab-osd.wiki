@@ -1,50 +1,48 @@
 ### Work in progress for next release:
 
-### Reported BUG list:
+### Reported BUG list / WIP:
 * FIXED BUG - top line / others not represented accurately. Fixed as far as possible...
-* FIXEDBUG - 2.0 dev - Alt below 10m
+* FIXED BUG - 2.0 dev - Alt below 10m
 * FIXED BUG - 2.0 dev - OSD locks after saving settings.
 * FIXED BUG - 2.0 dev - mav modes incorrect (bot bug - support for 4.0 new modes
 * FIXED BUG - 2.0 dev - Slow serial when VSYNC enabled
 * FIXED BUG - 2.0 dev - Summary overwrite done?
 * FIXED BUG - 2.0 dev - Menu access done?
 * FIXED BUG - 2.0 dev - H MEMORY
-* FIXED - Resolve Master conflicts
+* BUG - unable to move HUD in GUI
 * BUG - flickering on top line
 
 ### Wishlist (Not in any order!):
 * CRSF RSSI/LQ in KISS 
 * GHOST RSSI/LQ in KISS 
 * GUI - add path settings - unable to find request
-* Battery % consumed
-* Mavlink to use uncalculated alt. Not implementing for now. Possibly later option
+* Mavlink altitude source choices
 * Sentinel Tracker telemetry module
 
-
 ### Completed in development pending release:
-
-* Display option for battery % remaining - mavlink
-* Support for new Sentinel antenna tracker
-* Display VTX and make GUI element
-* Display cell voltage and make GUI element
-* Display PID and make GUI element
-* ESC Telemetry OSD target 
-* Support for full screen layout in PAL
-* PAL/NTSC autocam option without PAL position manipulation
-* Faster GUI-OSD read / write operations
-* Improved serial performance - especially mavlink
-* Improved VSYNC performance
-* VSYNC - use if detected
+* OSD - Antenna tracking support - Sentinel AAT support
+* OSD - Display element for battery % remaining
+* OSD - Display element for embedded VTX
+* OSD - Display element for average cell voltage
+* OSD - Display element for PID
+* OSD - ESC Telemetry OSD target 
+* OSD - Support for full screen layout in PAL
+* OSD - PAL/NTSC autocam option without PAL position manipulation
+* OSD - Improved serial performance - especially mavlink
+* OSD - Improved VSYNC performance
+* OSD - VSYNC - automatically use if supporting hardware detected
+* OSD - co-ordinates in DDMMSS (config.h option)
+* OSD - Support for APM take off mode. TKOF (fixed wing)
+* GUI - support for all OSD changes 
 * GUI - 1.9 > 2.0 settings import
-* Support for APM take off mode (fixed wing)
-* GPS - co-ordinates in DDMMSS 
+* GUI - Faster and more reliable GUI-OSD read / write operations
 * GUI - copy layouts
 * GUI - move within character editor 
 * GUI - extend calibration range to 2601 for non std mavlink RSSI
-* GUI element ADSB
-* BUG - RSSI for CH8 in KISS
-* BUG - font upload corruptions
-
+* BUGFIX - RSSI for CH8 in KISS
+* BUGFIX - font upload corruptions
+* BUGFIX - reduced serial data corruption
+* BUGFIX - Correct Alt display in high resolution mode (default < 10m)
 
 ### Completed and released:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
