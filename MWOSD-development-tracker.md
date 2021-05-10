@@ -1,17 +1,16 @@
 ### Work in progress for next release:
 
 ### Reported BUG list:
+* FIXED BUG - top line / others not represented accurately. Fixed as far as possible...
+* FIXEDBUG - 2.0 dev - Alt below 10m
 * FIXED BUG - 2.0 dev - OSD locks after saving settings.
 * FIXED BUG - 2.0 dev - mav modes incorrect (bot bug - support for 4.0 new modes
 * FIXED BUG - 2.0 dev - Slow serial when VSYNC enabled
 * FIXED BUG - 2.0 dev - Summary overwrite done?
-* FIXED BUG - top line / others not represented accurately. Fixed as far as possible...
 * FIXED BUG - 2.0 dev - Menu access done?
 * FIXED BUG - 2.0 dev - H MEMORY
 * FIXED - Resolve Master conflicts
 * BUG - flickering on top line
-* BUG - 2.0 dev - Alt below 10m
-
 
 ### Wishlist (Not in any order!):
 * CRSF RSSI/LQ in KISS 
