@@ -15,7 +15,6 @@
 ### Wishlist (Not in any order!):
 * CRSF RSSI/LQ in KISS 
 * GHOST RSSI/LQ in KISS 
-* GUI - add path settings - unable to find request
 * Sentinel Tracker telemetry module
 
 ### Completed in development pending 2.0 release:
