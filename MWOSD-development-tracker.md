@@ -16,7 +16,6 @@
 * CRSF RSSI/LQ in KISS 
 * GHOST RSSI/LQ in KISS 
 * GUI - add path settings - unable to find request
-* Mavlink altitude source choices
 * Sentinel Tracker telemetry module
 
 ### Completed in development pending 2.0 release:
@@ -31,8 +30,9 @@
 * OSD - Improved serial performance - especially mavlink
 * OSD - Improved VSYNC performance
 * OSD - VSYNC - automatically use if supporting hardware detected
-* OSD - co-ordinates in DDMMSS (config.h option)
 * OSD - Support for APM take off mode. TKOF (fixed wing)
+* OSD - co-ordinates in DDMMSS (config.h option)
+* OSD - Support for Mavlink alternative altitude source (config.h option)
 * GUI - support for all OSD changes 
 * GUI - 1.9 > 2.0 settings import
 * GUI - Faster and more reliable GUI-OSD read / write operations
