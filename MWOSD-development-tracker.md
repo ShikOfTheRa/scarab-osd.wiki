@@ -2,7 +2,7 @@
 
 ### Reported BUG list / WIP:
 * FIXED BUG - top line / others not represented accurately. Fixed as far as possible...
-* FIXED BUG - 2.0 dev - Alt below 10m
+* FIXED BUG - Alt below 10m
 * FIXED BUG - 2.0 dev - OSD locks after saving settings.
 * FIXED BUG - 2.0 dev - mav modes incorrect (bot bug - support for 4.0 new modes
 * FIXED BUG - 2.0 dev - Slow serial when VSYNC enabled
