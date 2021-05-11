@@ -1,6 +1,7 @@
 Enhancement by product release:
 ---
-Key Improvements for `R2.0`:-
+`R2.0`:-
+
 * OSD - Antenna tracking support - Sentinel AAT support
 * OSD - Display element for battery % remaining
 * OSD - Display element for embedded VTX
@@ -81,8 +82,9 @@ Key Improvements for `R2.0`:-
 * FIX - bugfix for max altitude recorded. In some circumstances will not report correctly
 * FIX - LTM O frame support removed for FC that do not use it.
 * FIX - LTM home set improved
+
 ---
-Key Improvements for `R1.9`:-
+`R1.9`:-
 
 * OSD    - GUI supported display flight modes as icons or text. Excludes Ardupilot/ PX4 at present (text only) 
 * OSD    - GPSTIME support – GUI supported display at arming for flight records.  Alternatively display always or never. 
@@ -111,8 +113,7 @@ Key Improvements for `R1.9`:-
 * FONT   - Bold font file significantly updated to a more modern, digital and fresher look. 
 
 ---
-
-Key Improvements for `R1.8`:-
+`R1.8`:-
 
 * OSD    - PX4/APM – Airspeed 
 * OSD    - PX4/APM – Wind direction indicator 
@@ -177,8 +178,7 @@ Key Improvements for `R1.8`:-
 * GUI    - Set baud rate to 56k after flashing ardupilot/px4 
 
 ---
-
-Interim patch update improvements for `R1.7.4.1`:-
+`R1.7.4.1`:-
 
 * OSD    - GPSOSD – Auto re-calibrate home and altitude whilst waiting launch
 * OSD    - GPSOSD – Improved accuracy for home location setting
@@ -190,9 +190,9 @@ Interim patch update improvements for `R1.7.4.1`:-
 * OSD    - added option to disable flight timer (set timer to 0)
 * BUG    - MAVLINK incorrect distance calculation
 * BUG    - flight summary shown briefly in some scenarios. Stays until re-armed (MAVLINK) or 30 secs elapses (GPSOSD)
----
 
-Interim patch update improvements for `R1.7.3`:-
+---
+`R1.7.3`:-
 
 * OSD    - iNAV – access FC settings from menus if FC supports CMS
 * BUG    - PX4 channel and rssi re-assignments
@@ -205,8 +205,7 @@ Interim patch update improvements for `R1.7.3`:-
 * GUI    - More pre-compiled options for GUI users
 
 ---
-
-Interim patch update improvements for `R1.7.2`:-
+`R1.7.2`:-
 
  * BUG    - APM/PIXHAWK channel re-ordering
  * BUG    - APM/PIXHAWK inconsistent home altitude setting
@@ -223,8 +222,7 @@ Interim patch update improvements for `R1.7.2`:-
  * OSD    - AHI manipulation options - invert
 
 ---
-
-Key Improvements for `R1.7`:-
+`R1.7`:-
 
  * GUI    - Introduction of new Chrome GUI
  * GUI    - Ability to flash precompiled HEX files. Arduino no longer required for default installations
@@ -279,8 +277,7 @@ Key Improvements for `R1.7`:-
  * CODE   - Memory improvements - significant memory savings
 
 ---
-
-Key Improvements for `R1.6`:-
+`R1.6`:-
 
  * OSD    - Support for TUALABS - thanks to Dustin
  * OSD    - Support for NAZA
@@ -327,8 +324,7 @@ Key Improvements for `R1.6`:-
 
 
 ---
-
-Key Improvements for `R1.5`:-
+`R1.5`:-
 
  * OSD    - support for newer baseflight release - separate pitch/roll config
  * OSD    - support for newer cleanflight release - separate pitch/roll/tpa breakpoint config
@@ -360,13 +356,12 @@ Key Improvements for `R1.5`:-
  * MISC - option to upload font without using GUI
  
 ---
-Key Improvements for `R1.4.1`:-
+`R1.4.1`:-
 
  * BUGFIX - UBLOX/MTK support for GPSOSD users
 
 ---
-
-Key Improvements for `R1.4`:-
+`R1.4`:-
 
  * BUGFIX - "Use MW" options not saving backup file (single entry key)
  * BUGFIX - When set the "Time Zone Offset" to say 2.0 and then do a "WRITE" the value will change (display) to 0.2
@@ -406,8 +401,7 @@ Key Improvements for `R1.4`:-
  * CONFIG - Provide optimisation and option for serial data requests for slower baud rates
 
 ---
-
-Key Improvements for `R1.3`:-
+`R1.3`:-
 
  * OSD - introduction of GPS based (no FC) standalone OSD support
  * OSD - alarms for distance, altitude, speed, mAh, amps and flytime
@@ -469,8 +463,7 @@ Key Improvements for `R1.3`:-
  * INFO   - Amended to support newer Arduino compiler
 
 ---
-
-Key Improvements for `R1.2`:-
+`R1.2`:-
 
  * OSD - Support for HUD layouts set by GUI
  * GUI - 8 Preset OSD layouts can be selected from GUI
@@ -513,8 +506,7 @@ Key Improvements for `R1.2`:-
  * bugfix - Bugfix for any menus with 8 options
 
 ---
-
-Key Improvements for `R1.1`:-
+`R1.1`:-
 
  * All OSD sensors now have 8 point filter - Battery / Video / Current / RSSI / PWM RSSI
  * optional 2nd stage simple filter added
@@ -546,8 +538,7 @@ Key Improvements:- GUI
  * GUI - support for changes - FRSKY / MW current sensor. Tip links added
 
 ---
-
-Key Improvements for `R1`:-
+`R1`:-
 
  * Re layout of OSD - more Pro feel than `r370`
  * Introduction of RADAR and MAP modes
@@ -603,11 +594,4 @@ Key Improvements:- GUI
   * Preset defaults to save time and demonstrate GUI/OSD better
   * Support for Map modes
   * Many bugfixes
-
----
-
-Key Improvements in development repository:-
-
- * GUI - Support for different refresh rates via \data\gui.cfg for slower pcs
- * GUI - more realisitc simulation of operation. Responds like FC - no more active push of data
 
