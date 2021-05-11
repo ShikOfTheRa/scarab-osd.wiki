@@ -12,6 +12,7 @@
 * FIXED BUG - 2.0 dev - flickering on top line
 * FIXED CHANGE - 2.0 dev - ALT crosshair
 * FIXED CHANGE - 2.0 dev - Unable to move HUD in GUI for new PAL mode
+dev change: Bat % default
 
 
 ### Wishlist (Not in any order!):
