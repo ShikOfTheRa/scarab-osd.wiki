@@ -12,6 +12,7 @@
 * FIXED BUG - 2.0 dev - flickering on top line
 * FIXED CHANGE - 2.0 dev - ALT crosshair
 * BUG - unable to move HUD in GUI
+MAXIMUS testing
 
 
 
