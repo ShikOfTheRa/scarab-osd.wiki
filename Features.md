@@ -1,5 +1,5 @@
 Enhancement by product release:
-
+---
 Key Improvements for `R2.0`:-
 * OSD - Antenna tracking support - Sentinel AAT support
 * OSD - Display element for battery % remaining
@@ -26,7 +26,6 @@ Key Improvements for `R2.0`:-
 * FIX - reduced serial data corruption
 * FIX - Correct Alt display in high resolution mode (default < 10m)
 * FIX - flickering on top line when using VSYNC
-
 * OSD - Support for KISS GPS RTH (1.3RC44) - xavier
 * OSD - Support for KISS Turtle mode (1.3RC44) - xavier
 * OSD - Support for KISS Messaging  (1.3RC44) - xavier
