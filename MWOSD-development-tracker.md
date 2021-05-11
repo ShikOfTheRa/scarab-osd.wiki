@@ -9,9 +9,10 @@
 * FIXED BUG - 2.0 dev - Summary overwrite done?
 * FIXED BUG - 2.0 dev - Menu access done?
 * FIXED BUG - 2.0 dev - H MEMORY
+* FIXED BUG - 2.0 dev - flickering on top line
 * FIXED CHANGE - 2.0 dev - ALT crosshair
 * BUG - unable to move HUD in GUI
-* BUG - flickering on top line
+
 
 
 ### Wishlist (Not in any order!):
@@ -44,6 +45,7 @@
 * BUGFIX - font upload corruptions
 * BUGFIX - reduced serial data corruption
 * BUGFIX - Correct Alt display in high resolution mode (default < 10m)
+* BUGFIX - flickering on top line when using VSYNC
 
 ### Completed and released:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
