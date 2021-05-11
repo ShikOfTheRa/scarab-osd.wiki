@@ -12,13 +12,9 @@
 * FIXED BUG - 2.0 dev - flickering on top line
 * FIXED CHANGE - 2.0 dev - ALT crosshair
 * FIXED CHANGE - 2.0 dev - Unable to move HUD in GUI for new PAL mode
-MAXIMUS testing
-
 
 
 ### Wishlist (Not in any order!):
-* CRSF RSSI/LQ in KISS 
-* GHOST RSSI/LQ in KISS 
 * Sentinel Tracker telemetry module
 
 ### Completed in development pending 2.0 release:
