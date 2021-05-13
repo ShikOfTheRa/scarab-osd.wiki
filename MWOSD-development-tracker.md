@@ -13,8 +13,6 @@
 * FIXED CHANGE - 2.0 dev - ALT crosshair
 * FIXED CHANGE - 2.0 dev - Unable to move HUD in GUI for new PAL mode
 * FIXED CHANGE - 2.0 dev - Bat % default
-* Sentinel Tracker telemetry module
-* Update inbuilt fonts. Rename font installer? 
 
 ### Wishlist (Not in any order!):
 
