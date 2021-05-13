@@ -28,7 +28,6 @@
 
 # Features
  - [Released](/ShikOfTheRa/scarab-osd/wiki/Features)
- - [Beta test](/ShikOfTheRa/scarab-osd/wiki/Features-beta-test)
  - [CMS](/ShikOfTheRa/scarab-osd/wiki/FC-CMS)
 
 
