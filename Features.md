@@ -3,6 +3,7 @@ Enhancement by product release:
 `R2.0`:-
 
 * OSD - Antenna tracking support - Sentinel AAT support
+* OSD - Antenna tracking video modem for non MWOSD / iNav / Betaflight users
 * OSD - Display element for battery % remaining
 * OSD - Display element for embedded VTX
 * OSD - Display element for average cell voltage
