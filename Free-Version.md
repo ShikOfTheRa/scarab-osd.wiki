@@ -1,7 +1,7 @@
 ### FREE version of MWOSD 
 
 ## !! DUE TO ITS AGE, SERIOUSLY CONSIDER UPGRADING TO LATEST VERSION !!
-## !! APM/PX4/MAVLINK/GPSOD should not be used  !! 
+## !! APM/PX4/MAVLINK/GPSOSD should not be used  !! 
 
 * This early version of the MWOSD GUI and firmware is free and available to all at no charge.
 * Please consider the very small cost to run the latest version. It contains many bugfixes and enhancements. 
