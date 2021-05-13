@@ -12,38 +12,15 @@
 * FIXED BUG - 2.0 dev - flickering on top line
 * FIXED CHANGE - 2.0 dev - ALT crosshair
 * FIXED CHANGE - 2.0 dev - Unable to move HUD in GUI for new PAL mode
-dev change: Bat % default
-
+* FIXED CHANGE - 2.0 dev - Bat % default
+* Sentinel Tracker telemetry module
+* Update inbuilt fonts. Rename font installer? 
 
 ### Wishlist (Not in any order!):
-* Sentinel Tracker telemetry module
 
-### Completed in development pending 2.0 release:
-* OSD - Antenna tracking support - Sentinel AAT support
-* OSD - Display element for battery % remaining
-* OSD - Display element for embedded VTX
-* OSD - Display element for average cell voltage
-* OSD - Display element for PID
-* OSD - ESC Telemetry OSD target 
-* OSD - Support for full screen layout in PAL
-* OSD - PAL/NTSC autocam option without PAL position manipulation
-* OSD - Improved serial performance - especially mavlink
-* OSD - Improved VSYNC performance
-* OSD - VSYNC - automatically use if supporting hardware detected
-* OSD - Support for APM take off mode. TKOF (fixed wing)
-* OSD - co-ordinates in DDMMSS (config.h option)
-* OSD - Support for Mavlink alternative altitude source (config.h option)
-* GUI - support for all OSD changes 
-* GUI - 1.9 > 2.0 settings import
-* GUI - Faster and more reliable GUI-OSD read / write operations
-* GUI - copy layouts
-* GUI - move within character editor 
-* GUI - extend calibration range to 2601 for non std mavlink RSSI
-* BUGFIX - RSSI for CH8 in KISS
-* BUGFIX - font upload corruptions
-* BUGFIX - reduced serial data corruption
-* BUGFIX - Correct Alt display in high resolution mode (default < 10m)
-* BUGFIX - flickering on top line when using VSYNC
+
+### Completed in development pending release:
+https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
 
 ### Completed and released:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
