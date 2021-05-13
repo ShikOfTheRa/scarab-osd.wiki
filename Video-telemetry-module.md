@@ -5,7 +5,10 @@ This supports analog video systems using OSD / FC  that DO NOT already have embe
 * One wire to the existing GPS TX out
 * Supply voltage and vid in / out are required
 * The module Auto detects GPS baud rate
-* The module determines the home position, detects launch and sends AAT telemetry data over the video signal 
- 
-The module will overlay a small flashing * until it receives GPS data as warning indicator. 
+* The module determines the home position, detects launch and sends AAT telemetry data over the video signal
+* The module will overlay a small status indicator. 
 
+OSD visible status indicator:
+* Flashing * > 2hz = waiting GPS data or fix
+* Flashing *   2hz = fix obtained, waiting stable home set position
+* No indicator     = ready to launch.
