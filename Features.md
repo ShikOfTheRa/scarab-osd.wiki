@@ -10,7 +10,6 @@ Enhancement by product release:
 * OSD - Display element for PID
 * OSD - ESC Telemetry OSD target 
 * OSD - Support for full screen layout in PAL
-* OSD - PAL/NTSC autocam option without PAL position manipulation
 * OSD - Improved serial performance - especially mavlink
 * OSD - Improved VSYNC performance
 * OSD - VSYNC - automatically use if supporting hardware detected
