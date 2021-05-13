@@ -30,31 +30,22 @@ https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
 * Make headtracker indicator available
 * Flight time remaining
 * I2C comapss / acc
-* 8s support
-* GUI PAL/NTSC preview accuracy
 * Glidescope options - scope/angle/display on angle
 * Lead/trail icon MASK
-* Antenna tracker
 * Selectable crosshair fonts
 * Display specified screen in RTH/failsafe mode
 * Show autothrottle values. Not just raw
-* Show cell voltage option - GUI
 * iNAV via mavlink telemetry
 * Display conditional GPS info only 
 * Fresnel warning indicator/glidescope
 * Turdtle / cock mode support. status ex
 * Lost model display
-* Barometric altitude - Mavlink and KK vario options
-* Improved first connect speed
-* ALT options - bar / gps / asl /agl
 * Display GPS max instead of BARO max at end of flight summary
 * Sensor input mapping to outputs (Analog/PPM)
-* AUTOBAUD discovery
 * Improved formatting of display item right justified. Hide leading spaces. e.g. mavdistance
 * UBLOX Galileo support
 * Efficiency-Glide range (https://github.com/night-ghost/minimosd-extra/blob/master/wiki/Pan_efficiency.md)
 * Percent battery used (capacity is set in the FC setup)
-* Support for displaying PID RPW values for in flight tuning
 * Fast start - Autodetect MAX ready or timeout
 * Thermal Assistant
 * Add output pin support - based upon RC data
@@ -81,6 +72,6 @@ https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
 * Code quality - Tidy up float calcs
 * Code quality - General review
 * Code quality - Memory improvements
- 
+* Code quality - formatting 
 ---
 
