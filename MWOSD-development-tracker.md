@@ -15,7 +15,7 @@
 * FIXED CHANGE - 2.0 dev - Bat % default
 
 ### Wishlist (Not in any order!):
-
+Precompiled Video modem targets
 
 ### Completed in development pending release:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
