@@ -1,7 +1,3 @@
-                                                                       ---
-
-UNDER DEVELOPMENT !!!!
-
 ## User Guide - Index 
 
 * GUI - controls
