@@ -195,21 +195,26 @@ SAVE settings to file
 LOAD settings from file
 * Loads settings from a previously backed up file
 
+Copy
+* Copies settings from currently selected screen preview - switches and positions
+
+Paste
+* Pastes copied settings to currently selected screen preview - switches and positions
 
 <hr />
 <h2>GUI - Screen Elements</h2>
 
-* ADSB : Distance/altitude/direction to nearest ADSB aircraft. Alternatively buddyflight. Mavlink only 
+* ADSB : Distance/altitude/direction to nearest ADSB aircraft. (MAVLINK) Alternatively buddyflight. 
 * AHI-horizon : Artificial horizon 
 * AHI-sidebars : Graphical Speed and Altitude indicators  
 * AIR speed : Air speed from FC 
 * Altitude : Barometric altitude relative to launch location. GPS if not available 
 * Amps : Instantaneous current draw - choice of sources 
 * Angle to home : Heading angle in degrees to launch location 
-* AP status : Status field - RTH / Waypoints.  AUTOTRIM /AUTOTUNE (iNAV) 
-* Armed Status : Armed / disarmed status. 2 line centered FC message (Mavlink FC) 
+* AP status : Status field - RTH / Waypoints.  AUTOTRIM /AUTOTUNE (iNAV/MAVLINK) 
+* Armed Status : Armed / disarmed status.  Also 2 line centered FC message (MAVLINK) 
 * Avg Efficiency : Milliamp hours used per minute of flight time 
-* Battery status : Battery capacity remaining (%) from FC (mavlink) or calculated (others) 
+* Battery status : Battery capacity remaining (%) from FC (MAVLINK) or calculated (others) 
 * Call Sign : User callsign  
 * Cell voltage : Individual cell value calculated from main battery voltage 
 * Climb Rate : Rate of climb (numerical vario) 
@@ -235,9 +240,9 @@ LOAD settings from file
 * Pitch Angle : FC pitch angle in degrees 
 * Roll Angle : FC roll angle in degrees 
 * RSSI : RSSI % value - choice of sources 
-* Sensor : Sensors active - (MSP FC) 
+* Sensor : Sensors active - (iNAV/BF/MSP) 
 * Speed : Speed in relation to ground 
-* Temperature : Temperature from direct attached OSD sensor or FC (Mavlink FC)  
+* Temperature : Temperature from direct attached OSD sensor or FC (MAVLINK autodetect)  
 * Throttle : Throttle position. % or PWM value 
 * Timer 1 : Selectable timer - on / flight / remaining 
 * Timer 2 : Selectable timer - on / flight / remaining 
@@ -245,15 +250,24 @@ LOAD settings from file
 * Vario : Graphical vario indicator 
 * Voltage - main : Main battery Voltage - choice of sources 
 * Voltage - video : Video battery voltage from OSD directly connected input 
-* VTX : VTX channel/power/band for KISS and hardware OSD VTX 
+* VTX : VTX channel/power/band (KISS and hardware OSD VTX) 
 * Watts : Instantaneous power consumption in Watts 
-* WIND Speed : Wind speed from FC (Mavlink).Wind direction (MSP/Mavlink) 
+* WIND Speed : Wind speed from FC (MAVLINK).Wind direction (MAVLINK/iNav/BF/MSP) 
+
 
 <hr />
 <h2>GUI - FC emulator</h2>
 
-* Use this to simulate a MSP class flight controller connected to your OSD (Betaflight, Cleanflight, iNav etc.)
-* Primarily used for OSD development
+* Use this to simulate a MSP class flight controller connected to your OSD (Betaflight, iNav, MSP based)
+* Primarily used for testing and OSD development
+
+
+<hr />
+<h2>GUI - LOG player</h2>
+
+* Use this to simulate any serial stream to your OSD
+* This is very useful for testing Ardupilot by replaying TLOG files
+* Primarily used for testing and OSD development
 
 
 <hr />
