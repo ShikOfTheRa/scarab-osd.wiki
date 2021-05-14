@@ -19,4 +19,5 @@ OSD visible status indicator:
 * No indicator     = ready to launch.
 
 Wiring diagram:
+
 [https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20video%20telemetry%20module.png](https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/DIAGRAMS/MWOSD%20video%20telemetry%20module.png)
