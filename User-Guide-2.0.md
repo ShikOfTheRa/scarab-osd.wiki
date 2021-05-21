@@ -93,7 +93,8 @@
 * RSSI alarm - set this to the value at which you require the RSSI value to start to flash
 * Min - minimum value with TX turned off.
 * Max - maximum value with TX turned on.
-*  !!NOTE !! - remember to select 5v reference if using direct analog RSSI
+* Autorange RSSI - set RSSI Max to zero to enable RSSI autorange. Min will be zero, Max will be max recorded RSSI value
+* !!NOTE !! - remember to select 5v reference if using direct analog RSSI
 * !! NOTE !! See guide for how to calibrate
 
 <b>Display Callsign</b>
