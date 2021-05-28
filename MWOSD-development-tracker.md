@@ -16,7 +16,6 @@
 
 ### Wishlist (Not in any order!):
 Video Modem - fixed wing / multirotor options
-Verify efficiency
 
 ### Completed in development pending release:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
