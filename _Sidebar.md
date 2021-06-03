@@ -27,7 +27,7 @@
 
 
 # Features
- - [ANtenna tracker](ShikOfTheRa/scarab-osd/wiki/AAT---Automatic-Antenna-Tracker)
+ - [Antenna tracker](/ShikOfTheRa/scarab-osd/wiki/AAT---Automatic-Antenna-Tracker)
  - [Released](/ShikOfTheRa/scarab-osd/wiki/Features)
  - [CMS](/ShikOfTheRa/scarab-osd/wiki/FC-CMS)
 
