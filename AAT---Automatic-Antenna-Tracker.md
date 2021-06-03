@@ -1,24 +1,17 @@
-Since release 3.0, iNav directly supports embedded video telemetry data to drive the VirtualPilot Sentinel antenna tracker.
+Since release 2.0, MWOSD directly supports embedded video telemetry data to drive the VirtualPilot Sentinel antenna tracker.
 
 This enables the use of directional higher gain antennas to maintain higher quality video in all directions, provide the ability to use lower video transmission power or increase the maximum reception distance over traditional omnidirectional antennas. The AAT provides the benefit of maintaining a more accurate direction over manually mounted antennas without the concern of the aircraft moving outside of the antenna’s dominant reception area. 
 
 ***
-## Configuring - iNAV 3.0 onwards (embedded support) 
-* Requires minimum of iNav 3.0 and fonts installed
-* Enable AAT telemetry in the cli: set osd_telemetry = ON
+## Configuring - MWOSD 2.0 onwards 
+* Requires minimum of MWOSD 2.0 and fonts installed
+* Enable AAT in MWOSD  GUI configurator “other” tab
 
-## Configuring - iNAV earlier versions
-* Check content at the link here: [iNAV AAT for earlier versions](https://github.com/aat-sentinel/Documentation/blob/main/Sentinel%20AAT%20lite%20User%20Guide.pdf)
-
-## Testing 
-As telemetry data is not normally visible, the telemetry data can be viewed on the OSD using a cli command:
-* Enable AAT telemetry with second test line in the cli: set osd_telemetry = TEST
-* Remember to change it back when finished: set osd_telemetry = ON (FC restart required)
 
 ***
 ## Description of operation 
-* iNAV knows its home launch position, current position and altitude
-* iNAV can calculate the pan and tilt information required by the antenna tracker
+* MWOSD knows its home launch position, current position and altitude
+* MWOSD can calculate the pan and tilt information required by the antenna tracker
 * The data is sent using video telemetry over an analogue signal
 * The video telemetry is sent on OSD row 0 with only pixel line 0 used
 * 30 bits of information are sent in each video frame which includes tilt angle, pan angle and error validation check
@@ -43,7 +36,7 @@ In the visualisation video below, you can see how the telemetry data is sent. Th
 [![Telemetry visualisation capture](https://img.youtube.com/vi/FMLUvc-tX4E/0.jpg)](https://youtu.be/FMLUvc-tX4E?t=20)
 
 ***
-## Sentinel AAT for use with iNAV 
+## Sentinel AAT for use with MWOSD 
 Further information on the Sentinel AAT is available by clicking on the image:
 
 [![Sentinel AAT](https://static.rcgroups.net/forums/attachments/2/6/9/6/2/5/a14859253-253-TrackersRCG.png)](https://www.rcgroups.com/forums/showthread.php?3815901-New-product-low-cost-antenna-tracker-for-iNav-Betaflight-Ardupilot-KISS-etc)
