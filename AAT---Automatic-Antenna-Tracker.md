@@ -1,4 +1,6 @@
-Since release 3.0, iNav directly supports embedded video telemetry data to drive the VirtualPilot Sentinel antenna tracker
+Since release 3.0, iNav directly supports embedded video telemetry data to drive the VirtualPilot Sentinel antenna tracker.
+
+This enables the use of directional higher gain antennas to maintain higher quality video in all directions, provide the ability to use lower video transmission power or increase the maximum reception distance over traditional omnidirectional antennas. The AAT provides the benefit of maintaining a more accurate direction over manually mounted antennas without the concern of the aircraft moving outside of the antenna’s dominant reception area. 
 
 ***
 ## Configuring - iNAV 3.0 onwards (embedded support) 
@@ -13,6 +15,7 @@ As telemetry data is not normally visible, the telemetry data can be viewed on t
 * Enable AAT telemetry with second test line in the cli: set osd_telemetry = TEST
 * Remember to change it back when finished: set osd_telemetry = ON (FC restart required)
 
+***
 ## Description of operation 
 * iNAV knows its home launch position, current position and altitude
 * iNAV can calculate the pan and tilt information required by the antenna tracker
@@ -38,3 +41,9 @@ Negatives of using this telemetry method:
 In the visualisation video below, you can see how the telemetry data is sent. This is a test mode as it is not usually visible in FPV goggles / recordings, however notice how the real telemetry line on pixel row zero is not visible.
 
 [![Telemetry visualisation capture](https://img.youtube.com/vi/FMLUvc-tX4E/0.jpg)](https://youtu.be/FMLUvc-tX4E?t=20)
+
+***
+## Sentinel AAT for use with iNAV 
+Further information on the Sentinel AAT is available by clicking on the image:
+
+[![Sentinel AAT](https://static.rcgroups.net/forums/attachments/2/6/9/6/2/5/a14859253-253-TrackersRCG.png)](https://www.rcgroups.com/forums/showthread.php?3815901-New-product-low-cost-antenna-tracker-for-iNav-Betaflight-Ardupilot-KISS-etc)
