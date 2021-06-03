@@ -6,11 +6,12 @@ Since release 3.0, iNav directly supports embedded video telemetry data to drive
 * Enable AAT telemetry in the cli: set osd_telemetry = ON
 
 ## Configuring - iNAV earlier versions
-* Check the link here: https://github.com/aat-sentinel/Documentation/blob/main/Sentinel%20AAT%20lite%20User%20Guide.pdf
+* Check content at the link here: [iNAV AAT for earlier versions](https://github.com/aat-sentinel/Documentation/blob/main/Sentinel%20AAT%20lite%20User%20Guide.pdf)
 
 ## Testing 
 As telemetry data is not normally visible, the telemetry data can be viewed on the OSD using a cli command:
 * Enable AAT telemetry with second test line in the cli: set osd_telemetry = TEST
+* Remember to change it back when finished: set osd_telemetry = ON (FC restart required)
 
 ## Description of operation 
 * iNAV knows its home launch position, current position and altitude
