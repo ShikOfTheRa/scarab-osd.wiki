@@ -15,10 +15,10 @@
 * FIXED CHANGE - 2.0 dev - Bat % default
 
 ### Wishlist (Not in any order!):
-* Video Modem - fixed wing / multirotor options
-* Canvas mode not working?
-* RSSI
-LTM2ADSB altitude
+* Canvas mode not working? Test in VSYNC / non VSYNC modes
+* COMPLETED RSSI 50Hz - N fault found.
+* FIXED LTM2ADSB altitude
+* COMPLETED Video Modem - close home set value for testing
 
 ### Completed in development pending release:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
