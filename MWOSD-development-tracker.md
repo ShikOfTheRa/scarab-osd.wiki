@@ -17,6 +17,7 @@
 ### Wishlist (Not in any order!):
 * Video Modem - fixed wing / multirotor options
 * Canvas mode not working?
+* RSSI
 
 ### Completed in development pending release:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
