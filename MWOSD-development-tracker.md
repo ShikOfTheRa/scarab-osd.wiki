@@ -18,6 +18,7 @@
 * Video Modem - fixed wing / multirotor options
 * Canvas mode not working?
 * RSSI
+LTM2ADSB altitude
 
 ### Completed in development pending release:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
