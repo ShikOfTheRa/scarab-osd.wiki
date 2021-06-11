@@ -233,7 +233,7 @@ HARAKIRI USERS - ensure protocol set as follows:
 ---
 29 MAVLINK / PIXHAWK / APM showing no data from FC
   * Try following setup link
-  * https://github.com/ShikOfTheRa/scarab-osd/blob/master/OTHER/DOCUMENTATION/Mavlink%20setup.md
+  * https://github.com/ShikOfTheRa/scarab-osd/wiki/MAVLINK-installation
   
 ---
 30 Unable to load MWOSD GUI configurator from the google chrome store
