@@ -29,6 +29,7 @@ https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
 ---
 ### Requests - Not yet planned:
 * Update canvas mode
+* Distance remaining
 * Display PWM value of specified channel
 * Make headtracker indicator available
 * Flight time remaining
