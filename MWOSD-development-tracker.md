@@ -13,6 +13,8 @@
 * FIXED CHANGE - 2.0 dev - ALT crosshair
 * FIXED CHANGE - 2.0 dev - Unable to move HUD in GUI for new PAL mode
 * FIXED CHANGE - 2.0 dev - Bat % default
+* MAVLINK display corruption on sats lost
+* GUI sats missing
 
 ### Wishlist (Not in any order!):
 * Canvas mode not working? Test in VSYNC / non VSYNC modes
