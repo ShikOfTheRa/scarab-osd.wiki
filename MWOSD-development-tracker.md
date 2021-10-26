@@ -3,6 +3,7 @@
 ### Reported BUG list / WIP:
 * FIXED BUG - top line / others not represented accurately. Fixed as far as possible...
 * FIXED BUG - Alt below 10m
+* FIXED BUG - MAVLINK display corruption on sats lost
 * FIXED BUG - 2.0 dev - OSD locks after saving settings.
 * FIXED BUG - 2.0 dev - mav modes incorrect (bot bug - support for 4.0 new modes
 * FIXED BUG - 2.0 dev - Slow serial when VSYNC enabled
@@ -13,8 +14,7 @@
 * FIXED CHANGE - 2.0 dev - ALT crosshair
 * FIXED CHANGE - 2.0 dev - Unable to move HUD in GUI for new PAL mode
 * FIXED CHANGE - 2.0 dev - Bat % default
-* MAVLINK display corruption on sats lost
-* GUI sats missing
+* GUI - sats missing
 
 ### Wishlist (Not in any order!):
 * Issues tracker
