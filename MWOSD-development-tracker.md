@@ -17,6 +17,10 @@
 * GUI sats missing
 
 ### Wishlist (Not in any order!):
+* Issues tracker
+* Distance remaining
+* Different battery capacities
+* Large battery capacity - 12s 64Ah
 * Canvas mode not working? Test in VSYNC / non VSYNC modes
 * COMPLETED RSSI 50Hz - N fault found.
 * FIXED LTM2ADSB altitude
