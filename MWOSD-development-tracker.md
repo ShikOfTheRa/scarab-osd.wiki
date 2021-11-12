@@ -15,6 +15,7 @@
 * FIXED CHANGE - 2.0 dev - Unable to move HUD in GUI for new PAL mode
 * FIXED CHANGE - 2.0 dev - Bat % default
 * GUI - sats missing
+* BUILD - Migrate travis CI build system
 
 ### Wishlist (Not in any order!):
 * Issues tracker
