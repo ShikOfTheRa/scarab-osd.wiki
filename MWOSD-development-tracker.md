@@ -18,6 +18,7 @@
 * BUILD - Migrate travis CI build system
 
 ### Wishlist (Not in any order!):
+* Improve speed accuracy (RocketMouse)
 * Issues tracker
 * Distance remaining
 * Different battery capacities
