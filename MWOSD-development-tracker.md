@@ -28,6 +28,7 @@
 * FIXED LTM2ADSB altitude
 * COMPLETED Video Modem - close home set value for testing
 * Selectable efficiency option via config.h
+* Selectable speed alarm option in config.h
 
 ### Completed in development pending release:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
