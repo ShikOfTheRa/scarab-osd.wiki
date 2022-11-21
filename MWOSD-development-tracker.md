@@ -1,5 +1,6 @@
 ### Work in progress for next release:
 
+
 ### Reported BUG list / WIP:
 
 
@@ -11,11 +12,10 @@
 * Selectable efficiency option via config.h
 * Selectable speed alarm option in config.h
 
+
 ### Completed in development pending release into pre-compiled:
 
 
-### Completed and released as pre-compiled:
-https://github.com/ShikOfTheRa/scarab-osd/releases
 ---
 ### Requests - Not yet planned:
 * Update canvas mode
