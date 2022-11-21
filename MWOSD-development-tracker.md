@@ -4,7 +4,6 @@
 
 
 ### Wishlist (Not in any order!):
-* Improve speed accuracy (RocketMouse)
 * Distance remaining
 * Different battery capacities
 * Large battery capacity - 12s 64Ah
@@ -14,6 +13,7 @@
 
 ### Completed in development pending release into pre-compiled:
 * OSD - Support to display airspeed in knots
+* OSD - Improve speed accuracy with mavlink
 
 ### Completed and released as pre-compiled:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
