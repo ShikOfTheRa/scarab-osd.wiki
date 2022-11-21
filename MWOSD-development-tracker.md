@@ -12,11 +12,13 @@
 * Selectable speed alarm option in config.h
 
 ### Completed in development pending release into pre-compiled:
+* OSD - Additional Ardupilot flight modes
+* OSD - ADSB AGL/ASL reference choice for coexisting with different FC operation
 * OSD - Support to display airspeed in knots
 * OSD - Improve speed accuracy with mavlink
+* FIX - Bugfix for loss of OSD elements from rare UBLOX GPS error message handling
 
 ### Completed and released as pre-compiled:
-https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
 https://github.com/ShikOfTheRa/scarab-osd/releases
 ---
 ### Requests - Not yet planned:
