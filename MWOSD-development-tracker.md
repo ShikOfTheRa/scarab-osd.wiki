@@ -5,6 +5,7 @@
 
 
 ### Wishlist (Not in any order!):
+* Selectable battery size - Alex
 * Distance remaining
 * Different battery capacities
 * Large battery capacity - 12s 64Ah
