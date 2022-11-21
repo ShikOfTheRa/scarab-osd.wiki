@@ -1,41 +1,23 @@
 ### Work in progress for next release:
 
 ### Reported BUG list / WIP:
-* FIXED BUG - top line / others not represented accurately. Fixed as far as possible...
-* FIXED BUG - Alt below 10m
-* FIXED BUG - MAVLINK display corruption on sats lost
-* FIXED BUG - 2.0 dev - OSD locks after saving settings.
-* FIXED BUG - 2.0 dev - mav modes incorrect (bot bug - support for 4.0 new modes
-* FIXED BUG - 2.0 dev - Slow serial when VSYNC enabled
-* FIXED BUG - 2.0 dev - Summary overwrite done?
-* FIXED BUG - 2.0 dev - Menu access done?
-* FIXED BUG - 2.0 dev - H MEMORY
-* FIXED BUG - 2.0 dev - flickering on top line
-* FIXED CHANGE - 2.0 dev - ALT crosshair
-* FIXED CHANGE - 2.0 dev - Unable to move HUD in GUI for new PAL mode
-* FIXED CHANGE - 2.0 dev - Bat % default
-* GUI - sats missing
-* BUILD - Migrate travis CI build system
+
 
 ### Wishlist (Not in any order!):
 * Improve speed accuracy (RocketMouse)
-* Issues tracker
 * Distance remaining
 * Different battery capacities
 * Large battery capacity - 12s 64Ah
 * Canvas mode not working? Test in VSYNC / non VSYNC modes
-* COMPLETED RSSI 50Hz - N fault found.
-* FIXED LTM2ADSB altitude
-* COMPLETED Video Modem - close home set value for testing
 * Selectable efficiency option via config.h
 * Selectable speed alarm option in config.h
 
-### Completed in development pending release:
-https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
+### Completed in development pending release into pre-compiled:
+* OSD - Support to display airspeed in knots
 
-### Completed and released:
+### Completed and released as pre-compiled:
 https://github.com/ShikOfTheRa/scarab-osd/wiki/Features
-
+https://github.com/ShikOfTheRa/scarab-osd/releases
 ---
 ### Requests - Not yet planned:
 * Update canvas mode
