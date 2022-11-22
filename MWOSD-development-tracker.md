@@ -19,7 +19,9 @@
 
 ---
 ### Requests - Not yet planned:
-* Update canvas mode
+
+* DJI OSD support stand alone
+* Update MSP_DIsplayport / Canvas mode
 * Distance remaining
 * Display PWM value of specified channel
 * Make headtracker indicator available
