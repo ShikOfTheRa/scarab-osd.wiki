@@ -5,21 +5,19 @@
 
 
 ### Wishlist (Not in any order!):
-* Selectable battery size - Alex
-* Distance remaining
-* Different battery capacities
-* Large battery capacity - 12s 64Ah
-* Canvas mode not working? Test in VSYNC / non VSYNC modes
-* Selectable efficiency option via config.h
-* Selectable speed alarm option in config.h
+
 
 
 ### Completed in development pending release into pre-compiled:
-
+* Large battery capacity - 12s 64Ah
 
 ---
 ### Requests - Not yet planned:
 
+* Different battery capacities (for now use alarm option in menu)
+* Canvas mode not working? Test in VSYNC / non VSYNC modes
+* Selectable efficiency option via config.h
+* Selectable speed alarm option in config.h
 * DJI OSD support stand alone
 * Update MSP_DIsplayport / Canvas mode
 * Distance remaining
