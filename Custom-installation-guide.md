@@ -12,7 +12,7 @@
 * A new Arduino IDE will appear. Close the other window as it it no longer needed.
 * Select the proper serial port in menu Tools > Serial Port.
 * Select File > Open.  Browse to the MW_OSD folder and select 'MW_OSD.ino'
-* Edit the config.h tab to select the correct OSD hardware, Flight controller and aircraft type.
+* **Edit the config.h tab to select the correct OSD hardware, Flight controller and aircraft type**.
 * Click on the "Upload" button and observe the serial console at the bottom of arduino. Success is noted as white text on black background stating just the binary sketch size. If messages in red letters appear, something went wrong.
 
 To test the setup, close Arduino and start MW OSD GUI. It should connect and work normally with the newly flashed OSD.
