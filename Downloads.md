@@ -13,6 +13,9 @@
 
 ---
 
+**Release 2.0 - 21/11/2022 :**
+[MW OSD R2.0](https://github.com/ShikOfTheRa/scarab-osd/archive/refs/tags/2.0.0.1.zip)
+
 ### MWOSD historic source releases
 
 **Release 1.9.1 - 15/11/2018 :**
