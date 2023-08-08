@@ -25,6 +25,7 @@ This page describes some of the methods for configuring and using MWOSD with Mav
   * OSD are normally connected to TELEM2 on Pixhawk. Others may/will vary. 
   * 57600 is default serial baud rate for Ardupilot/PX4.
   * Baud rate in OSD and Ardupilot/PX4 must match.
+  * Set port to be Mavlink V1
   * MWOSD GUI emulator currently only supports MSP - not MAVLINK.
   * Video voltage requires a direct connection to the OSD currently.
 
@@ -60,6 +61,7 @@ On the MWOSD GUI, as of version 1.8.2, there is now an option which attempts to 
 ## PX4 - Configuring the MAVLINK settings
   * Connect to QGroundControl.
   * Set SYS_COMPANION to OSD mode (157600) to enable OSD data stream.
+  * Ste port to Mavlink v1
   * A reboot is required after changing SYS_COMPANION.
   * [PX4 documentation](https://docs.px4.io/en/peripherals/mavlink_peripherals.html).
 
