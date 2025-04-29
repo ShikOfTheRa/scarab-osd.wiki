@@ -2,7 +2,7 @@
 
 # Getting Started
  - [QuickStart installation guide](/ShikOfTheRa/scarab-osd/wiki/Quick-start-guide)
- - [User guide 1.9](/ShikOfTheRa/scarab-osd/wiki/User-Guide-1.9)
+ - [User guide latest](/ShikOfTheRa/scarab-osd/wiki/User-Guide-1.9)
  - [FAQ](/ShikOfTheRa/scarab-osd/wiki/FAQ)
  - [Downloads](/ShikOfTheRa/scarab-osd/wiki/Downloads)
  - [FREE version !!](/ShikOfTheRa/scarab-osd/wiki/Free-Version)
