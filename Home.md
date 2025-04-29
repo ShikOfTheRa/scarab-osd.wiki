@@ -14,7 +14,7 @@ Before calling on their support, please help yourself and check the documentatio
 * FAQ
 * Full documentation list
 
-If you are still unable to resolve your issue, please raise your issue at the [FPV Lab community support](http://fpvlab.com/forums/showthread.php?34250-MWOSD-for-MULTIWII-NAZE32-BASEFLIGHT-HARIKIRI)
+If you are still unable to resolve your issue, please raise your issue at the [RC groups community support](https://www.rcgroups.com/forums/showthread.php?3131701-MINIM-OSD-%C2%96-MWOSD-software-for-Ardupilot-iNAV-Betaflight-KISS-GPS-OSD-PX4)
 
 ### Beta test programme
 Please join in and help by testing and providing feedback on the [latest development](https://github.com/ShikOfTheRa/scarab-osd)
